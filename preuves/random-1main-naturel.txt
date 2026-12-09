@@ -1,0 +1,4 @@
+nouvelle main
+main 952a046ee6cd4176b4b20510885ec015 : total 20, croupier 21 -> loss
+{"session_status": "truncated", "end_reason": "hand_limit", "hands_settled": 1, "bankroll": 950, "results": ["loss"]}
+bilans : état, action, N, S, Q

@@ -1,0 +1,27 @@
+{
+  "joueur": "A4-sans-dirigee-table",
+  "table": "preuves/A4-sans-dirigee-table.json",
+  "empreinte_table_sha256": "8d5396403355",
+  "visites_table": 2637643,
+  "representation": "as",
+  "graine_mesure": "1116",
+  "mains": 100000,
+  "bilan": {
+    "victoires": 43477,
+    "nulles": 8483,
+    "defaites": 48040,
+    "interruptions": 0,
+    "seances": 2003,
+    "fins_de_seance": {
+      "hand_limit": 1982,
+      "goal_reached": 1,
+      "ruin": 19,
+      "explicit_close": 1
+    }
+  },
+  "gain_par_main_credits": -2.2815,
+  "erreur_type_credits": 0.1510867220423423,
+  "table_identique": true,
+  "duree_s": 227.3,
+  "version_agent_sha256": "3a0e0a1797e0"
+}

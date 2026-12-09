@@ -1,0 +1,15 @@
+[1m══ Configuration A4-cartes · epsilon = 0.25 · récompenses {'win': 1, 'tie': 0, 'loss': -1} ══[0m
+[90m   mesures à [0, 100000, 250000, 500000, 1000000, 1500000, 2000000] · 5000 mains par mesure · agent.py 3a0e0a1797e0[0m
+  A4-cartes réf. fixe17 │       0 mains │ [32m2056 V[0m · [33m 475 N[0m · [31m2469 D[0m │ [1m 41.1 %[0m │ gain net  -4.13/main │ interruptions 0 │    0 couples │ [32mtable identique[0m
+  A4-cartes réf. strategie_base │       0 mains │ [32m2181 V[0m · [33m 430 N[0m · [31m2389 D[0m │ [1m 43.6 %[0m │ gain net  -2.08/main │ interruptions 0 │    0 couples │ [32mtable identique[0m
+  A4-cartes │       0 mains │ [32m1602 V[0m · [33m 210 N[0m · [31m3188 D[0m │ [1m 32.0 %[0m │ gain net -15.86/main │ interruptions 0 │    0 couples │ [32mtable identique[0m
+  A4-cartes │  100000 mains │ [32m2181 V[0m · [33m 401 N[0m · [31m2418 D[0m │ [1m 43.6 %[0m │ gain net  -2.37/main │ interruptions 0 │  951 couples │ [32mtable identique[0m
+  A4-cartes │  250000 mains │ [32m2206 V[0m · [33m 408 N[0m · [31m2386 D[0m │ [1m 44.1 %[0m │ gain net  -1.80/main │ interruptions 0 │  966 couples │ [32mtable identique[0m
+  A4-cartes │  500000 mains │ [32m2189 V[0m · [33m 424 N[0m · [31m2387 D[0m │ [1m 43.8 %[0m │ gain net  -1.98/main │ interruptions 0 │  977 couples │ [32mtable identique[0m
+  A4-cartes │ 1000000 mains │ [32m2201 V[0m · [33m 417 N[0m · [31m2382 D[0m │ [1m 44.0 %[0m │ gain net  -1.81/main │ interruptions 0 │  979 couples │ [32mtable identique[0m
+  A4-cartes │ 1500000 mains │ [32m2205 V[0m · [33m 416 N[0m · [31m2379 D[0m │ [1m 44.1 %[0m │ gain net  -1.74/main │ interruptions 0 │  980 couples │ [32mtable identique[0m
+  A4-cartes │ 2000000 mains │ [32m2194 V[0m · [33m 421 N[0m · [31m2385 D[0m │ [1m 43.9 %[0m │ gain net  -1.91/main │ interruptions 0 │  980 couples │ [32mtable identique[0m
+
+CSV : C:/Users/arian/AppData/Local/Temp/claude/9a8257f0c2a3aa05/c6296c9d-512d-439d-9354-cfa14f53ae60/scratchpad/A4-cartes.csv
+Trace : C:\Users\arian\VSCodeProjects\ESC Blackjack\preuves\A4-cartes-trace.json
+Table : C:\Users\arian\VSCodeProjects\ESC Blackjack\preuves\A4-cartes-table.json (+2472144 visites, 2472144 au total, 980 couples)

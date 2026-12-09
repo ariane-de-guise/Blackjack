@@ -1,0 +1,687 @@
+══ Configuration B1-court · epsilon = 0.25 · récompenses {'win': 1, 'tie': 0, 'loss': -1} ══
+   mesures à [0, 300] · 5 mains par mesure · agent.py bc6ac4c62853
+
+══ MESURE à 0 mains · séance 1 · epsilon = 0 ══
+  Main  1 │ croupier montre 10 │ (aucune décision)            │ 13 contre 21 │ DÉFAITE
+  Main  2 │ croupier montre 10 │ 10 hit → 20 hold             │ 20 contre 17 │ VICTOIRE
+  Main  3 │ croupier montre 10 │ 15 hold                      │ 15 contre 23 │ VICTOIRE
+  Main  4 │ croupier montre  4 │ 15 hold                      │ 15 contre 18 │ DÉFAITE
+  Main  5 │ croupier montre 10 │ 12 hit → 17 hit              │ 27 contre 18 │ DÉFAITE
+  ── 2 V · 0 N · 3 D  · réserve 950  · fin : explicit_close
+  B1-court │       0 mains │    2 V ·    0 N ·    3 D │  40.0 % │ gain net -10.00/main │ interruptions 0 │    0 couples │ table identique
+
+══ ENTRAÎNEMENT · séance 1 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  3 │ (aucune décision)            │ 21 contre 13 │ VICTOIRE
+  Main  2 │ croupier montre 10 │ (aucune décision)            │ 21 contre 20 │ VICTOIRE
+  Main  3 │ croupier montre  8 │ 11 hold                      │ 11 contre 25 │ VICTOIRE (R = +1)
+         ((11, 8), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main  4 │ croupier montre 10 │ 13 hit                       │ 22 contre 15 │ DÉFAITE (R = -1)
+         ((13, 10), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main  5 │ croupier montre  6 │ 16 hold                      │ 16 contre 18 │ DÉFAITE (R = -1)
+         ((16, 6), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main  6 │ croupier montre 11 │ 13 hold                      │ 13 contre 18 │ DÉFAITE (R = -1)
+         ((13, 11), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main  7 │ croupier montre 10 │ 14 hit → 16 hit → 20 hold    │ 20 contre 20 │ NUL (R = +0)
+         ((14, 10), 'hit') : N,S (0, 0) -> (1, 0.0), Q = 0
+         ((16, 10), 'hit') : N,S (0, 0) -> (1, 0.0), Q = 0
+         ((20, 10), 'hold') : N,S (0, 0) -> (1, 0), Q = 0
+  Main  8 │ croupier montre  9 │ 17 hit → 18 hold             │ 18 contre 19 │ DÉFAITE (R = -1)
+         ((17, 9), 'hit') : N,S (0, 0) -> (1, -1.0), Q = -1
+         ((18, 9), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main  9 │ croupier montre 10 │ (aucune décision)            │ 21 contre 20 │ VICTOIRE
+  Main 10 │ croupier montre 10 │ 14 hold                      │ 14 contre 20 │ DÉFAITE (R = -1)
+         ((14, 10), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 11 │ croupier montre  6 │ 19 hold                      │ 19 contre 19 │ NUL (R = +0)
+         ((19, 6), 'hold') : N,S (0, 0) -> (1, 0), Q = 0
+  Main 12 │ croupier montre 10 │ 12 hold                      │ 12 contre 18 │ DÉFAITE (R = -1)
+         ((12, 10), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 13 │ croupier montre  4 │ 7 hold                       │  7 contre 20 │ DÉFAITE (R = -1)
+         ((7, 4), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 14 │ croupier montre  2 │ 18 hold                      │ 18 contre 20 │ DÉFAITE (R = -1)
+         ((18, 2), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 15 │ croupier montre 10 │ 14 hit                       │ 22 contre 12 │ DÉFAITE (R = -1)
+         ((14, 10), 'hit') : N,S (1, 0.0) -> (2, -1.0), Q = -0.5
+  Main 16 │ croupier montre  5 │ 5 hold                       │  5 contre 25 │ VICTOIRE (R = +1)
+         ((5, 5), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 17 │ croupier montre 10 │ (aucune décision)            │ 14 contre 21 │ DÉFAITE
+  Main 18 │ croupier montre 10 │ (aucune décision)            │ 13 contre 21 │ DÉFAITE
+  Main 19 │ croupier montre 10 │ 9 hit → 15 hit               │ 25 contre 15 │ DÉFAITE (R = -1)
+         ((9, 10), 'hit') : N,S (0, 0) -> (1, -1.0), Q = -1
+         ((15, 10), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 20 │ croupier montre  9 │ 18 hit                       │ 26 contre 18 │ DÉFAITE (R = -1)
+         ((18, 9), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 21 │ croupier montre  2 │ 13 hold                      │ 13 contre 25 │ VICTOIRE (R = +1)
+         ((13, 2), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 22 │ croupier montre 11 │ (aucune décision)            │ 21 contre 20 │ VICTOIRE
+  Main 23 │ croupier montre 11 │ 17 hold                      │ 17 contre 19 │ DÉFAITE (R = -1)
+         ((17, 11), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 24 │ croupier montre  2 │ 11 hit                       │ 21 contre 26 │ VICTOIRE (R = +1)
+         ((11, 2), 'hit') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 25 │ croupier montre 10 │ 16 hold                      │ 16 contre 18 │ DÉFAITE (R = -1)
+         ((16, 10), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 26 │ croupier montre  9 │ 18 hold                      │ 18 contre 24 │ VICTOIRE (R = +1)
+         ((18, 9), 'hold') : N,S (1, -1) -> (2, 0), Q = 0
+  Main 27 │ croupier montre  4 │ 20 hold                      │ 20 contre 20 │ NUL (R = +0)
+         ((20, 4), 'hold') : N,S (0, 0) -> (1, 0), Q = 0
+  Main 28 │ croupier montre  9 │ 10 hold                      │ 10 contre 24 │ VICTOIRE (R = +1)
+         ((10, 9), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 29 │ croupier montre 10 │ 8 hold                       │  8 contre 20 │ DÉFAITE (R = -1)
+         ((8, 10), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 30 │ croupier montre  2 │ 12 hold                      │ 12 contre 24 │ VICTOIRE (R = +1)
+         ((12, 2), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 31 │ croupier montre 10 │ 10 hit                       │ 21 contre 20 │ VICTOIRE (R = +1)
+         ((10, 10), 'hit') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 32 │ croupier montre 10 │ 14 hold                      │ 14 contre 20 │ DÉFAITE (R = -1)
+         ((14, 10), 'hold') : N,S (1, -1) -> (2, -2), Q = -1
+  Main 33 │ croupier montre  7 │ 19 hold                      │ 19 contre 17 │ VICTOIRE (R = +1)
+         ((19, 7), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 34 │ croupier montre  6 │ 12 hit → 16 hit → 20 hold    │ 20 contre 20 │ NUL (R = +0)
+         ((12, 6), 'hit') : N,S (0, 0) -> (1, 0.0), Q = 0
+         ((16, 6), 'hit') : N,S (0, 0) -> (1, 0.0), Q = 0
+         ((20, 6), 'hold') : N,S (0, 0) -> (1, 0), Q = 0
+  Main 35 │ croupier montre 10 │ 14 hit                       │ 22 contre 15 │ DÉFAITE (R = -1)
+         ((14, 10), 'hit') : N,S (2, -1.0) -> (3, -2.0), Q = -0.666667
+  Main 36 │ croupier montre 10 │ 11 hold                      │ 11 contre 20 │ DÉFAITE (R = -1)
+         ((11, 10), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 37 │ croupier montre 11 │ 19 hit                       │ 26 contre 17 │ DÉFAITE (R = -1)
+         ((19, 11), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 38 │ croupier montre 10 │ 13 hold                      │ 13 contre 20 │ DÉFAITE (R = -1)
+         ((13, 10), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 39 │ croupier montre  4 │ 16 hit                       │ 26 contre 14 │ DÉFAITE (R = -1)
+         ((16, 4), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 40 │ croupier montre  6 │ 9 hold                       │  9 contre 26 │ VICTOIRE (R = +1)
+         ((9, 6), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 41 │ croupier montre  9 │ 14 hold                      │ 14 contre 20 │ DÉFAITE (R = -1)
+         ((14, 9), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 42 │ croupier montre  8 │ 12 hold                      │ 12 contre 19 │ DÉFAITE (R = -1)
+         ((12, 8), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 43 │ croupier montre 11 │ 19 hold                      │ 19 contre 18 │ VICTOIRE (R = +1)
+         ((19, 11), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 44 │ croupier montre 11 │ (aucune décision)            │ 17 contre 21 │ DÉFAITE
+  Main 45 │ croupier montre  6 │ 16 hit                       │ 26 contre 11 │ DÉFAITE (R = -1)
+         ((16, 6), 'hit') : N,S (1, 0.0) -> (2, -1.0), Q = -0.5
+  Main 46 │ croupier montre 10 │ 20 hold                      │ 20 contre 20 │ NUL (R = +0)
+         ((20, 10), 'hold') : N,S (1, 0) -> (2, 0), Q = 0
+  Main 47 │ croupier montre 10 │ 12 hit → 15 hold             │ 15 contre 25 │ VICTOIRE (R = +1)
+         ((12, 10), 'hit') : N,S (0, 0) -> (1, 1.0), Q = 1
+         ((15, 10), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 48 │ croupier montre 10 │ 17 hit → 17 hold             │ 17 contre 22 │ VICTOIRE (R = +1)
+         ((17, 10), 'hit') : N,S (0, 0) -> (1, 1.0), Q = 1
+         ((17, 10), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 49 │ croupier montre  3 │ 12 hold                      │ 12 contre 24 │ VICTOIRE (R = +1)
+         ((12, 3), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 50 │ croupier montre 10 │ 18 hold                      │ 18 contre 19 │ DÉFAITE (R = -1)
+         ((18, 10), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  ── 18 V · 5 N · 27 D  · réserve 550  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 2 · epsilon = 0.25 ══
+  Main  1 │ croupier montre 10 │ 20 hold                      │ 20 contre 19 │ VICTOIRE (R = +1)
+         ((20, 10), 'hold') : N,S (2, 0) -> (3, 1), Q = 0.333333
+  Main  2 │ croupier montre 10 │ (aucune décision)            │ 21 contre 21 │ NUL
+  Main  3 │ croupier montre  4 │ 14 hit → 20 hold             │ 20 contre 21 │ DÉFAITE (R = -1)
+         ((14, 4), 'hit') : N,S (0, 0) -> (1, -0.5), Q = -0.5
+         ((20, 4), 'hold') : N,S (1, 0) -> (2, -1), Q = -0.5
+  Main  4 │ croupier montre  7 │ 19 hold                      │ 19 contre 23 │ VICTOIRE (R = +1)
+         ((19, 7), 'hold') : N,S (1, 1) -> (2, 2), Q = 1
+  Main  5 │ croupier montre  9 │ 15 hit                       │ 23 contre 13 │ DÉFAITE (R = -1)
+         ((15, 9), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main  6 │ croupier montre 10 │ 9 hold                       │  9 contre 23 │ VICTOIRE (R = +1)
+         ((9, 10), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main  7 │ croupier montre 10 │ 18 hit                       │ 24 contre 14 │ DÉFAITE (R = -1)
+         ((18, 10), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main  8 │ croupier montre 11 │ (aucune décision)            │ 12 contre 21 │ DÉFAITE
+  Main  9 │ croupier montre  3 │ 16 hit                       │ 26 contre 10 │ DÉFAITE (R = -1)
+         ((16, 3), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 10 │ croupier montre  9 │ 11 hit → 13 hit → 15 hold    │ 15 contre 19 │ DÉFAITE (R = -1)
+         ((11, 9), 'hit') : N,S (0, 0) -> (1, -1.0), Q = -1
+         ((13, 9), 'hit') : N,S (0, 0) -> (1, -1.0), Q = -1
+         ((15, 9), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 11 │ croupier montre 10 │ 12 hit                       │ 22 contre 20 │ DÉFAITE (R = -1)
+         ((12, 10), 'hit') : N,S (1, 1.0) -> (2, 0.0), Q = 0
+  Main 12 │ croupier montre 10 │ 9 hold                       │  9 contre 20 │ DÉFAITE (R = -1)
+         ((9, 10), 'hold') : N,S (1, 1) -> (2, 0), Q = 0
+  Main 13 │ croupier montre  4 │ 18 hold                      │ 18 contre 19 │ DÉFAITE (R = -1)
+         ((18, 4), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 14 │ croupier montre 10 │ 20 hold                      │ 20 contre 18 │ VICTOIRE (R = +1)
+         ((20, 10), 'hold') : N,S (3, 1) -> (4, 2), Q = 0.5
+  Main 15 │ croupier montre  7 │ 11 hold                      │ 11 contre 26 │ VICTOIRE (R = +1)
+         ((11, 7), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 16 │ croupier montre 10 │ 20 hold                      │ 20 contre 20 │ NUL (R = +0)
+         ((20, 10), 'hold') : N,S (4, 2) -> (5, 2), Q = 0.4
+  Main 17 │ croupier montre  5 │ 10 hit → 20 hold             │ 20 contre 20 │ NUL (R = +0)
+         ((10, 5), 'hit') : N,S (0, 0) -> (1, 0.0), Q = 0
+         ((20, 5), 'hold') : N,S (0, 0) -> (1, 0), Q = 0
+  Main 18 │ croupier montre  2 │ (aucune décision)            │ 21 contre  9 │ VICTOIRE
+  Main 19 │ croupier montre  8 │ (aucune décision)            │ 21 contre 18 │ VICTOIRE
+  Main 20 │ croupier montre  4 │ 11 hit → 20 hit              │ 28 contre  8 │ DÉFAITE (R = -1)
+         ((11, 4), 'hit') : N,S (0, 0) -> (1, -0.5), Q = -0.5
+         ((20, 4), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 21 │ croupier montre  7 │ 19 hold                      │ 19 contre 18 │ VICTOIRE (R = +1)
+         ((19, 7), 'hold') : N,S (2, 2) -> (3, 3), Q = 1
+  Main 22 │ croupier montre  6 │ 15 hit → 17 hit              │ 25 contre 17 │ DÉFAITE (R = -1)
+         ((15, 6), 'hit') : N,S (0, 0) -> (1, -1.0), Q = -1
+         ((17, 6), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 23 │ croupier montre 10 │ 12 hit → 19 hit              │ 27 contre 18 │ DÉFAITE (R = -1)
+         ((12, 10), 'hit') : N,S (2, 0.0) -> (3, -1.0), Q = -0.333333
+         ((19, 10), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 24 │ croupier montre 10 │ 14 hit → 20 hold             │ 20 contre 17 │ VICTOIRE (R = +1)
+         ((14, 10), 'hit') : N,S (3, -2.0) -> (4, -1.5), Q = -0.375
+         ((20, 10), 'hold') : N,S (5, 2) -> (6, 3), Q = 0.5
+  Main 25 │ croupier montre  9 │ 20 hit                       │ 29 contre 12 │ DÉFAITE (R = -1)
+         ((20, 9), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 26 │ croupier montre 10 │ 14 hit → 15 hold             │ 15 contre 17 │ DÉFAITE (R = -1)
+         ((14, 10), 'hit') : N,S (4, -1.5) -> (5, -1.5), Q = -0.3
+         ((15, 10), 'hold') : N,S (1, 1) -> (2, 0), Q = 0
+  Main 27 │ croupier montre 10 │ 13 hit → 18 hold             │ 18 contre 26 │ VICTOIRE (R = +1)
+         ((13, 10), 'hit') : N,S (1, -1) -> (2, -1.0), Q = -0.5
+         ((18, 10), 'hold') : N,S (1, -1) -> (2, 0), Q = 0
+  Main 28 │ croupier montre  3 │ 9 hold                       │  9 contre 17 │ DÉFAITE (R = -1)
+         ((9, 3), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 29 │ croupier montre  2 │ 20 hit                       │ 30 contre 12 │ DÉFAITE (R = -1)
+         ((20, 2), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 30 │ croupier montre 11 │ 6 hold                       │  6 contre 19 │ DÉFAITE (R = -1)
+         ((6, 11), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 31 │ croupier montre  6 │ 11 hold                      │ 11 contre 21 │ DÉFAITE (R = -1)
+         ((11, 6), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 32 │ croupier montre  7 │ 17 hit                       │ 27 contre 11 │ DÉFAITE (R = -1)
+         ((17, 7), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 33 │ croupier montre 10 │ 11 hit → 16 hit              │ 23 contre 20 │ DÉFAITE (R = -1)
+         ((11, 10), 'hit') : N,S (0, 0) -> (1, -0.5), Q = -0.5
+         ((16, 10), 'hit') : N,S (1, 0.0) -> (2, -1.0), Q = -0.5
+  Main 34 │ croupier montre  7 │ 13 hit → 12 hold             │ 12 contre 18 │ DÉFAITE (R = -1)
+         ((13, 7), 'hit') : N,S (0, 0) -> (1, -1.0), Q = -1
+         ((12, 7), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 35 │ croupier montre  6 │ 12 hold                      │ 12 contre 22 │ VICTOIRE (R = +1)
+         ((12, 6), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 36 │ croupier montre  2 │ 20 hold                      │ 20 contre 25 │ VICTOIRE (R = +1)
+         ((20, 2), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 37 │ croupier montre  3 │ 16 hold                      │ 16 contre 23 │ VICTOIRE (R = +1)
+         ((16, 3), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 38 │ croupier montre 11 │ 15 hit                       │ 23 contre 13 │ DÉFAITE (R = -1)
+         ((15, 11), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 39 │ croupier montre  9 │ 19 hold                      │ 19 contre 19 │ NUL (R = +0)
+         ((19, 9), 'hold') : N,S (0, 0) -> (1, 0), Q = 0
+  Main 40 │ croupier montre  7 │ 6 hit → 9 hold               │  9 contre 22 │ VICTOIRE (R = +1)
+         ((6, 7), 'hit') : N,S (0, 0) -> (1, 1.0), Q = 1
+         ((9, 7), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 41 │ croupier montre  2 │ (aucune décision)            │ 21 contre  7 │ VICTOIRE
+  Main 42 │ croupier montre  2 │ 15 hold                      │ 15 contre 22 │ VICTOIRE (R = +1)
+         ((15, 2), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 43 │ croupier montre 10 │ 12 hit → 13 hit → 16 hit → 17 hold │ 17 contre 20 │ DÉFAITE (R = -1)
+         ((12, 10), 'hit') : N,S (3, -1.0) -> (4, -1.3333333333333333), Q = -0.333333
+         ((13, 10), 'hit') : N,S (2, -1.0) -> (3, -1.0), Q = -0.333333
+         ((16, 10), 'hit') : N,S (2, -1.0) -> (3, 0.0), Q = 0
+         ((17, 10), 'hold') : N,S (1, 1) -> (2, 0), Q = 0
+  Main 44 │ croupier montre  5 │ 16 hit                       │ 23 contre 15 │ DÉFAITE (R = -1)
+         ((16, 5), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 45 │ croupier montre  9 │ 20 hold                      │ 20 contre 17 │ VICTOIRE (R = +1)
+         ((20, 9), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 46 │ croupier montre  4 │ 13 hold                      │ 13 contre 18 │ DÉFAITE (R = -1)
+         ((13, 4), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 47 │ croupier montre 10 │ (aucune décision)            │ 21 contre 16 │ VICTOIRE
+  Main 48 │ croupier montre  7 │ 12 hold                      │ 12 contre 21 │ DÉFAITE (R = -1)
+         ((12, 7), 'hold') : N,S (1, -1) -> (2, -2), Q = -1
+  Main 49 │ croupier montre  5 │ 18 hold                      │ 18 contre 26 │ VICTOIRE (R = +1)
+         ((18, 5), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 50 │ croupier montre  8 │ 20 hit                       │ 28 contre 18 │ DÉFAITE (R = -1)
+         ((20, 8), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  ── 19 V · 4 N · 27 D  · réserve 600  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 3 · epsilon = 0.25 ══
+  Main  1 │ croupier montre 11 │ 18 hit                       │ 23 contre 13 │ DÉFAITE (R = -1)
+         ((18, 11), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main  2 │ croupier montre 11 │ 19 hit                       │ 25 contre 12 │ DÉFAITE (R = -1)
+         ((19, 11), 'hit') : N,S (1, -1) -> (2, -2), Q = -1
+  Main  3 │ croupier montre  7 │ 20 hold                      │ 20 contre 19 │ VICTOIRE (R = +1)
+         ((20, 7), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main  4 │ croupier montre  5 │ 16 hold                      │ 16 contre 23 │ VICTOIRE (R = +1)
+         ((16, 5), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main  5 │ croupier montre  7 │ 20 hold                      │ 20 contre 26 │ VICTOIRE (R = +1)
+         ((20, 7), 'hold') : N,S (1, 1) -> (2, 2), Q = 1
+  Main  6 │ croupier montre 10 │ 12 hit → 15 hold             │ 15 contre 17 │ DÉFAITE (R = -1)
+         ((12, 10), 'hit') : N,S (4, -1.3333333333333333) -> (5, -1.6666666666666665), Q = -0.333333
+         ((15, 10), 'hold') : N,S (2, 0) -> (3, -1), Q = -0.333333
+  Main  7 │ croupier montre  8 │ 11 hold                      │ 11 contre 26 │ VICTOIRE (R = +1)
+         ((11, 8), 'hold') : N,S (1, 1) -> (2, 2), Q = 1
+  Main  8 │ croupier montre 10 │ 20 hold                      │ 20 contre 17 │ VICTOIRE (R = +1)
+         ((20, 10), 'hold') : N,S (6, 3) -> (7, 4), Q = 0.571429
+  Main  9 │ croupier montre  7 │ 15 hold                      │ 15 contre 18 │ DÉFAITE (R = -1)
+         ((15, 7), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 10 │ croupier montre  8 │ 8 hold                       │  8 contre 19 │ DÉFAITE (R = -1)
+         ((8, 8), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 11 │ croupier montre  3 │ 19 hold                      │ 19 contre 17 │ VICTOIRE (R = +1)
+         ((19, 3), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 12 │ croupier montre 10 │ 16 hit                       │ 21 contre 20 │ VICTOIRE (R = +1)
+         ((16, 10), 'hit') : N,S (3, 0.0) -> (4, 1.0), Q = 0.25
+  Main 13 │ croupier montre 10 │ 19 hold                      │ 19 contre 25 │ VICTOIRE (R = +1)
+         ((19, 10), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 14 │ croupier montre  6 │ (aucune décision)            │ 21 contre 10 │ VICTOIRE
+  Main 15 │ croupier montre 10 │ 10 hit → 12 hit → 19 hold    │ 19 contre 21 │ DÉFAITE (R = -1)
+         ((10, 10), 'hit') : N,S (1, 1) -> (2, 0.7222222222222223), Q = 0.361111
+         ((12, 10), 'hit') : N,S (5, -1.6666666666666665) -> (6, -1.6666666666666665), Q = -0.277778
+         ((19, 10), 'hold') : N,S (1, 1) -> (2, 0), Q = 0
+  Main 16 │ croupier montre 10 │ 20 hit                       │ 29 contre 20 │ DÉFAITE (R = -1)
+         ((20, 10), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 17 │ croupier montre  2 │ 14 hit                       │ 24 contre  5 │ DÉFAITE (R = -1)
+         ((14, 2), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 18 │ croupier montre  5 │ 6 hit → 16 hit               │ 26 contre 11 │ DÉFAITE (R = -1)
+         ((6, 5), 'hit') : N,S (0, 0) -> (1, 1.0), Q = 1
+         ((16, 5), 'hit') : N,S (1, -1) -> (2, -2), Q = -1
+  Main 19 │ croupier montre 10 │ 13 hit                       │ 21 contre 17 │ VICTOIRE (R = +1)
+         ((13, 10), 'hit') : N,S (3, -1.0) -> (4, 0.0), Q = 0
+  Main 20 │ croupier montre  6 │ 13 hit → 20 hold             │ 20 contre 17 │ VICTOIRE (R = +1)
+         ((13, 6), 'hit') : N,S (0, 0) -> (1, 0.5), Q = 0.5
+         ((20, 6), 'hold') : N,S (1, 0) -> (2, 1), Q = 0.5
+  Main 21 │ croupier montre 11 │ 19 hold                      │ 19 contre 19 │ NUL (R = +0)
+         ((19, 11), 'hold') : N,S (1, 1) -> (2, 1), Q = 0.5
+  Main 22 │ croupier montre  6 │ 14 hit                       │ 24 contre  9 │ DÉFAITE (R = -1)
+         ((14, 6), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 23 │ croupier montre 10 │ 13 hit → 20 hold             │ 20 contre 20 │ NUL (R = +0)
+         ((13, 10), 'hit') : N,S (4, 0.0) -> (5, 0.5), Q = 0.1
+         ((20, 10), 'hold') : N,S (7, 4) -> (8, 4), Q = 0.5
+  Main 24 │ croupier montre 11 │ 11 hit                       │ 21 contre 17 │ VICTOIRE (R = +1)
+         ((11, 11), 'hit') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 25 │ croupier montre  9 │ 16 hit                       │ 23 contre 15 │ DÉFAITE (R = -1)
+         ((16, 9), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 26 │ croupier montre 10 │ 17 hit                       │ 21 contre 24 │ VICTOIRE (R = +1)
+         ((17, 10), 'hit') : N,S (1, 1.0) -> (2, 2.0), Q = 1
+  Main 27 │ croupier montre  5 │ 12 hold                      │ 12 contre 24 │ VICTOIRE (R = +1)
+         ((12, 5), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 28 │ croupier montre  3 │ 14 hit → 20 hit              │ 30 contre 13 │ DÉFAITE (R = -1)
+         ((14, 3), 'hit') : N,S (0, 0) -> (1, -1.0), Q = -1
+         ((20, 3), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 29 │ croupier montre  6 │ 19 hold                      │ 19 contre 21 │ DÉFAITE (R = -1)
+         ((19, 6), 'hold') : N,S (1, 0) -> (2, -1), Q = -0.5
+  Main 30 │ croupier montre 11 │ (aucune décision)            │ 12 contre 21 │ DÉFAITE
+  Main 31 │ croupier montre  9 │ 7 hold                       │  7 contre 20 │ DÉFAITE (R = -1)
+         ((7, 9), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 32 │ croupier montre 10 │ 13 hit                       │ 22 contre 20 │ DÉFAITE (R = -1)
+         ((13, 10), 'hit') : N,S (5, 0.5) -> (6, -0.5), Q = -0.0833333
+  Main 33 │ croupier montre  8 │ 17 hit                       │ 21 contre 21 │ NUL (R = +0)
+         ((17, 8), 'hit') : N,S (0, 0) -> (1, 0), Q = 0
+  Main 34 │ croupier montre  4 │ 8 hit → 10 hit → 20 hold     │ 20 contre 17 │ VICTOIRE (R = +1)
+         ((8, 4), 'hit') : N,S (0, 0) -> (1, 0.0), Q = 0
+         ((10, 4), 'hit') : N,S (0, 0) -> (1, 0.0), Q = 0
+         ((20, 4), 'hold') : N,S (2, -1) -> (3, 0), Q = 0
+  Main 35 │ croupier montre  8 │ (aucune décision)            │ 21 contre 14 │ VICTOIRE
+  Main 36 │ croupier montre  3 │ 13 hold                      │ 13 contre 17 │ DÉFAITE (R = -1)
+         ((13, 3), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 37 │ croupier montre  3 │ 16 hold                      │ 16 contre 23 │ VICTOIRE (R = +1)
+         ((16, 3), 'hold') : N,S (1, 1) -> (2, 2), Q = 1
+  Main 38 │ croupier montre  5 │ 13 hold                      │ 13 contre 18 │ DÉFAITE (R = -1)
+         ((13, 5), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 39 │ croupier montre  2 │ 13 hold                      │ 13 contre 20 │ DÉFAITE (R = -1)
+         ((13, 2), 'hold') : N,S (1, 1) -> (2, 0), Q = 0
+  Main 40 │ croupier montre  6 │ 17 hold                      │ 17 contre 21 │ DÉFAITE (R = -1)
+         ((17, 6), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 41 │ croupier montre  4 │ 12 hold                      │ 12 contre 20 │ DÉFAITE (R = -1)
+         ((12, 4), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 42 │ croupier montre 10 │ 19 hold                      │ 19 contre 17 │ VICTOIRE (R = +1)
+         ((19, 10), 'hold') : N,S (2, 0) -> (3, 1), Q = 0.333333
+  Main 43 │ croupier montre  5 │ 19 hold                      │ 19 contre 25 │ VICTOIRE (R = +1)
+         ((19, 5), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 44 │ croupier montre  2 │ 20 hit                       │ 24 contre 13 │ DÉFAITE (R = -1)
+         ((20, 2), 'hit') : N,S (1, -1) -> (2, -2), Q = -1
+  Main 45 │ croupier montre  8 │ 12 hit                       │ 22 contre 12 │ DÉFAITE (R = -1)
+         ((12, 8), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 46 │ croupier montre 10 │ (aucune décision)            │ 21 contre 19 │ VICTOIRE
+  Main 47 │ croupier montre  7 │ (aucune décision)            │ 21 contre 17 │ VICTOIRE
+  Main 48 │ croupier montre  3 │ 20 hold                      │ 20 contre 21 │ DÉFAITE (R = -1)
+         ((20, 3), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 49 │ croupier montre  5 │ 8 hold                       │  8 contre 23 │ VICTOIRE (R = +1)
+         ((8, 5), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 50 │ croupier montre 10 │ 11 hit → 18 hit              │ 24 contre 12 │ DÉFAITE (R = -1)
+         ((11, 10), 'hit') : N,S (1, -0.5) -> (2, -0.5), Q = -0.25
+         ((18, 10), 'hit') : N,S (1, -1) -> (2, -2), Q = -1
+  ── 22 V · 3 N · 25 D  · réserve 850  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 4 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  9 │ 15 hit                       │ 23 contre 13 │ DÉFAITE (R = -1)
+         ((15, 9), 'hit') : N,S (1, -1) -> (2, -2), Q = -1
+  Main  2 │ croupier montre 11 │ (aucune décision)            │ 21 contre 21 │ NUL
+  Main  3 │ croupier montre  3 │ 12 hold                      │ 12 contre 17 │ DÉFAITE (R = -1)
+         ((12, 3), 'hold') : N,S (1, 1) -> (2, 0), Q = 0
+  Main  4 │ croupier montre  8 │ 20 hold                      │ 20 contre 23 │ VICTOIRE (R = +1)
+         ((20, 8), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main  5 │ croupier montre 10 │ 13 hit → 18 hold             │ 18 contre 19 │ DÉFAITE (R = -1)
+         ((13, 10), 'hit') : N,S (6, -0.5) -> (7, -0.8333333333333333), Q = -0.119048
+         ((18, 10), 'hold') : N,S (2, 0) -> (3, -1), Q = -0.333333
+  Main  6 │ croupier montre  7 │ 11 hold                      │ 11 contre 17 │ DÉFAITE (R = -1)
+         ((11, 7), 'hold') : N,S (1, 1) -> (2, 0), Q = 0
+  Main  7 │ croupier montre  3 │ 9 hit → 14 hold              │ 14 contre 18 │ DÉFAITE (R = -1)
+         ((9, 3), 'hit') : N,S (0, 0) -> (1, -1.0), Q = -1
+         ((14, 3), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main  8 │ croupier montre  7 │ (aucune décision)            │ 21 contre 14 │ VICTOIRE
+  Main  9 │ croupier montre 10 │ 16 hold                      │ 16 contre 19 │ DÉFAITE (R = -1)
+         ((16, 10), 'hold') : N,S (1, -1) -> (2, -2), Q = -1
+  Main 10 │ croupier montre  7 │ 14 hold                      │ 14 contre 17 │ DÉFAITE (R = -1)
+         ((14, 7), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 11 │ croupier montre 10 │ 8 hit → 13 hit               │ 23 contre 18 │ DÉFAITE (R = -1)
+         ((8, 10), 'hit') : N,S (0, 0) -> (1, -0.22916666666666666), Q = -0.229167
+         ((13, 10), 'hit') : N,S (7, -0.8333333333333333) -> (8, -1.8333333333333333), Q = -0.229167
+  Main 12 │ croupier montre  3 │ 5 hold                       │  5 contre 23 │ VICTOIRE (R = +1)
+         ((5, 3), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 13 │ croupier montre  5 │ 7 hold                       │  7 contre 19 │ DÉFAITE (R = -1)
+         ((7, 5), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 14 │ croupier montre  9 │ (aucune décision)            │ 21 contre 15 │ VICTOIRE
+  Main 15 │ croupier montre  8 │ 17 hit → 17 hit              │ 27 contre 18 │ DÉFAITE (R = -1)
+         ((17, 8), 'hit') : N,S (1, 0) -> (3, -1.5), Q = -0.5
+  Main 16 │ croupier montre 10 │ 15 hit                       │ 21 contre 18 │ VICTOIRE (R = +1)
+         ((15, 10), 'hit') : N,S (1, -1) -> (2, 0), Q = 0
+  Main 17 │ croupier montre 10 │ 16 hit                       │ 26 contre 17 │ DÉFAITE (R = -1)
+         ((16, 10), 'hit') : N,S (4, 1.0) -> (5, 0.0), Q = 0
+  Main 18 │ croupier montre  9 │ 12 hit → 13 hold             │ 13 contre 23 │ VICTOIRE (R = +1)
+         ((12, 9), 'hit') : N,S (0, 0) -> (1, 1.0), Q = 1
+         ((13, 9), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 19 │ croupier montre 10 │ 12 hit → 13 hit → 15 hold    │ 15 contre 20 │ DÉFAITE (R = -1)
+         ((12, 10), 'hit') : N,S (6, -1.6666666666666665) -> (7, -1.8703703703703702), Q = -0.267196
+         ((13, 10), 'hit') : N,S (8, -1.8333333333333333) -> (9, -1.8333333333333333), Q = -0.203704
+         ((15, 10), 'hold') : N,S (3, -1) -> (4, -2), Q = -0.5
+  Main 20 │ croupier montre  8 │ 14 hit                       │ 24 contre 19 │ DÉFAITE (R = -1)
+         ((14, 8), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 21 │ croupier montre 10 │ 13 hit → 16 hit              │ 21 contre 24 │ VICTOIRE (R = +1)
+         ((13, 10), 'hit') : N,S (9, -1.8333333333333333) -> (10, -1.6666666666666665), Q = -0.166667
+         ((16, 10), 'hit') : N,S (5, 0.0) -> (6, 1.0), Q = 0.166667
+  Main 22 │ croupier montre  3 │ 19 hold                      │ 19 contre 21 │ DÉFAITE (R = -1)
+         ((19, 3), 'hold') : N,S (1, 1) -> (2, 0), Q = 0
+  Main 23 │ croupier montre  3 │ 20 hit                       │ 30 contre 14 │ DÉFAITE (R = -1)
+         ((20, 3), 'hit') : N,S (1, -1) -> (2, -2), Q = -1
+  Main 24 │ croupier montre 10 │ 16 hit                       │ 25 contre 13 │ DÉFAITE (R = -1)
+         ((16, 10), 'hit') : N,S (6, 1.0) -> (7, 0.0), Q = 0
+  Main 25 │ croupier montre  4 │ 16 hold                      │ 16 contre 21 │ DÉFAITE (R = -1)
+         ((16, 4), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 26 │ croupier montre 10 │ (aucune décision)            │  9 contre 21 │ DÉFAITE
+  Main 27 │ croupier montre 11 │ 15 hit                       │ 22 contre 15 │ DÉFAITE (R = -1)
+         ((15, 11), 'hit') : N,S (1, -1) -> (2, -2), Q = -1
+  Main 28 │ croupier montre 10 │ 15 hit                       │ 24 contre 20 │ DÉFAITE (R = -1)
+         ((15, 10), 'hit') : N,S (2, 0) -> (3, -1), Q = -0.333333
+  Main 29 │ croupier montre  5 │ 20 hit                       │ 29 contre 15 │ DÉFAITE (R = -1)
+         ((20, 5), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 30 │ croupier montre 10 │ 13 hold                      │ 13 contre 18 │ DÉFAITE (R = -1)
+         ((13, 10), 'hold') : N,S (1, -1) -> (2, -2), Q = -1
+  Main 31 │ croupier montre  7 │ 8 hold                       │  8 contre 21 │ DÉFAITE (R = -1)
+         ((8, 7), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 32 │ croupier montre  4 │ 13 hit → 19 hit → 19 hold    │ 19 contre 23 │ VICTOIRE (R = +1)
+         ((13, 4), 'hit') : N,S (0, 0) -> (1, 1.0), Q = 1
+         ((19, 4), 'hit') : N,S (0, 0) -> (1, 1.0), Q = 1
+         ((19, 4), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 33 │ croupier montre  8 │ 15 hold                      │ 15 contre 18 │ DÉFAITE (R = -1)
+         ((15, 8), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 34 │ croupier montre 10 │ 20 hold                      │ 20 contre 20 │ NUL (R = +0)
+         ((20, 10), 'hold') : N,S (8, 4) -> (9, 4), Q = 0.444444
+  Main 35 │ croupier montre  4 │ 11 hold                      │ 11 contre 23 │ VICTOIRE (R = +1)
+         ((11, 4), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 36 │ croupier montre  9 │ 19 hold                      │ 19 contre 19 │ NUL (R = +0)
+         ((19, 9), 'hold') : N,S (1, 0) -> (2, 0), Q = 0
+  Main 37 │ croupier montre  3 │ 15 hit                       │ 21 contre 18 │ VICTOIRE (R = +1)
+         ((15, 3), 'hit') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 38 │ croupier montre 10 │ 9 hold                       │  9 contre 19 │ DÉFAITE (R = -1)
+         ((9, 10), 'hold') : N,S (2, 0) -> (3, -1), Q = -0.333333
+  Main 39 │ croupier montre  8 │ 17 hold                      │ 17 contre 17 │ NUL (R = +0)
+         ((17, 8), 'hold') : N,S (0, 0) -> (1, 0), Q = 0
+  Main 40 │ croupier montre  2 │ 19 hold                      │ 19 contre 22 │ VICTOIRE (R = +1)
+         ((19, 2), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 41 │ croupier montre  2 │ 11 hit                       │ 21 contre 19 │ VICTOIRE (R = +1)
+         ((11, 2), 'hit') : N,S (1, 1) -> (2, 2), Q = 1
+  Main 42 │ croupier montre 10 │ 18 hit                       │ 28 contre 13 │ DÉFAITE (R = -1)
+         ((18, 10), 'hit') : N,S (2, -2) -> (3, -3), Q = -1
+  Main 43 │ croupier montre  6 │ 18 hit                       │ 28 contre  8 │ DÉFAITE (R = -1)
+         ((18, 6), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 44 │ croupier montre  9 │ 6 hold                       │  6 contre 19 │ DÉFAITE (R = -1)
+         ((6, 9), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 45 │ croupier montre  7 │ 20 hold                      │ 20 contre 17 │ VICTOIRE (R = +1)
+         ((20, 7), 'hold') : N,S (2, 2) -> (3, 3), Q = 1
+  Main 46 │ croupier montre  7 │ 18 hold                      │ 18 contre 21 │ DÉFAITE (R = -1)
+         ((18, 7), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 47 │ croupier montre 10 │ (aucune décision)            │  7 contre 21 │ DÉFAITE
+  Main 48 │ croupier montre 10 │ 14 hit                       │ 24 contre 13 │ DÉFAITE (R = -1)
+         ((14, 10), 'hit') : N,S (5, -1.5) -> (6, -2.5), Q = -0.416667
+  Main 49 │ croupier montre 11 │ 19 hold                      │ 19 contre 19 │ NUL (R = +0)
+         ((19, 11), 'hold') : N,S (2, 1) -> (3, 1), Q = 0.333333
+  Main 50 │ croupier montre 10 │ 15 hit → 19 hold             │ 19 contre 20 │ DÉFAITE (R = -1)
+         ((15, 10), 'hit') : N,S (3, -1) -> (4, -1.0), Q = -0.25
+         ((19, 10), 'hold') : N,S (3, 1) -> (4, 0), Q = 0
+  ── 13 V · 5 N · 32 D  · réserve 50  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 5 · epsilon = 0.25 ══
+  Main  1 │ croupier montre 11 │ 13 hold                      │ 13 contre 24 │ VICTOIRE (R = +1)
+         ((13, 11), 'hold') : N,S (1, -1) -> (2, 0), Q = 0
+  Main  2 │ croupier montre 10 │ 8 hit → 10 hit → 20 hold     │ 20 contre 19 │ VICTOIRE (R = +1)
+         ((8, 10), 'hit') : N,S (1, -0.22916666666666666) -> (2, 0.17824074074074078), Q = 0.0891204
+         ((10, 10), 'hit') : N,S (2, 0.7222222222222223) -> (3, 1.2222222222222223), Q = 0.407407
+         ((20, 10), 'hold') : N,S (9, 4) -> (10, 5), Q = 0.5
+  Main  3 │ croupier montre 10 │ (aucune décision)            │ 21 contre 20 │ VICTOIRE
+  Main  4 │ croupier montre  4 │ 12 hit → 18 hit              │ 28 contre 14 │ DÉFAITE (R = -1)
+         ((12, 4), 'hit') : N,S (0, 0) -> (1, -1.0), Q = -1
+         ((18, 4), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main  5 │ croupier montre  5 │ 14 hit                       │ 24 contre 13 │ DÉFAITE (R = -1)
+         ((14, 5), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main  6 │ croupier montre  4 │ 6 hit → 16 hold              │ 16 contre 22 │ VICTOIRE (R = +1)
+         ((6, 4), 'hit') : N,S (0, 0) -> (1, 0.0), Q = 0
+         ((16, 4), 'hold') : N,S (1, -1) -> (2, 0), Q = 0
+  Main  7 │ croupier montre  8 │ 17 hold                      │ 17 contre 23 │ VICTOIRE (R = +1)
+         ((17, 8), 'hold') : N,S (1, 0) -> (2, 1), Q = 0.5
+  Main  8 │ croupier montre 10 │ 19 hold                      │ 19 contre 19 │ NUL (R = +0)
+         ((19, 10), 'hold') : N,S (4, 0) -> (5, 0), Q = 0
+  Main  9 │ croupier montre  5 │ 13 hit → 15 hit → 14 hold    │ 14 contre 20 │ DÉFAITE (R = -1)
+         ((13, 5), 'hit') : N,S (0, 0) -> (1, -1.0), Q = -1
+         ((15, 5), 'hit') : N,S (0, 0) -> (1, -1.0), Q = -1
+         ((14, 5), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 10 │ croupier montre  8 │ (aucune décision)            │ 21 contre 18 │ VICTOIRE
+  Main 11 │ croupier montre  9 │ 18 hold                      │ 18 contre 19 │ DÉFAITE (R = -1)
+         ((18, 9), 'hold') : N,S (2, 0) -> (3, -1), Q = -0.333333
+  Main 12 │ croupier montre  6 │ (aucune décision)            │ 21 contre  8 │ VICTOIRE
+  Main 13 │ croupier montre  3 │ 14 hit → 19 hit              │ 27 contre 13 │ DÉFAITE (R = -1)
+         ((14, 3), 'hit') : N,S (1, -1.0) -> (2, -1.0), Q = -0.5
+         ((19, 3), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 14 │ croupier montre  3 │ 17 hit                       │ 27 contre 13 │ DÉFAITE (R = -1)
+         ((17, 3), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 15 │ croupier montre  6 │ 4 hit → 11 hit → 12 hold     │ 12 contre 22 │ VICTOIRE (R = +1)
+         ((4, 6), 'hit') : N,S (0, 0) -> (1, 1.0), Q = 1
+         ((11, 6), 'hit') : N,S (0, 0) -> (1, 1.0), Q = 1
+         ((12, 6), 'hold') : N,S (1, 1) -> (2, 2), Q = 1
+  Main 16 │ croupier montre  2 │ 19 hold                      │ 19 contre 19 │ NUL (R = +0)
+         ((19, 2), 'hold') : N,S (1, 1) -> (2, 1), Q = 0.5
+  Main 17 │ croupier montre  8 │ 10 hit → 20 hold             │ 20 contre 25 │ VICTOIRE (R = +1)
+         ((10, 8), 'hit') : N,S (0, 0) -> (1, 1.0), Q = 1
+         ((20, 8), 'hold') : N,S (1, 1) -> (2, 2), Q = 1
+  Main 18 │ croupier montre  4 │ 13 hit                       │ 22 contre 14 │ DÉFAITE (R = -1)
+         ((13, 4), 'hit') : N,S (1, 1.0) -> (2, 0.0), Q = 0
+  Main 19 │ croupier montre 10 │ 13 hit                       │ 22 contre 15 │ DÉFAITE (R = -1)
+         ((13, 10), 'hit') : N,S (10, -1.6666666666666665) -> (11, -2.6666666666666665), Q = -0.242424
+  Main 20 │ croupier montre 10 │ 17 hit → 19 hold             │ 19 contre 18 │ VICTOIRE (R = +1)
+         ((17, 10), 'hit') : N,S (2, 2.0) -> (3, 2.1666666666666665), Q = 0.722222
+         ((19, 10), 'hold') : N,S (5, 0) -> (6, 1), Q = 0.166667
+  Main 21 │ croupier montre 10 │ (aucune décision)            │ 21 contre 17 │ VICTOIRE
+  Main 22 │ croupier montre 10 │ 15 hit                       │ 25 contre 20 │ DÉFAITE (R = -1)
+         ((15, 10), 'hit') : N,S (4, -1.0) -> (5, -2.0), Q = -0.4
+  Main 23 │ croupier montre  2 │ 5 hit → 15 hold              │ 15 contre 18 │ DÉFAITE (R = -1)
+         ((5, 2), 'hit') : N,S (0, 0) -> (1, 0.0), Q = 0
+         ((15, 2), 'hold') : N,S (1, 1) -> (2, 0), Q = 0
+  Main 24 │ croupier montre  9 │ 17 hold                      │ 17 contre 26 │ VICTOIRE (R = +1)
+         ((17, 9), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 25 │ croupier montre  3 │ 15 hold                      │ 15 contre 24 │ VICTOIRE (R = +1)
+         ((15, 3), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 26 │ croupier montre 10 │ 20 hold                      │ 20 contre 25 │ VICTOIRE (R = +1)
+         ((20, 10), 'hold') : N,S (10, 5) -> (11, 6), Q = 0.545455
+  Main 27 │ croupier montre 10 │ 20 hold                      │ 20 contre 19 │ VICTOIRE (R = +1)
+         ((20, 10), 'hold') : N,S (11, 6) -> (12, 7), Q = 0.583333
+  Main 28 │ croupier montre  7 │ 15 hit → 13 hold             │ 13 contre 18 │ DÉFAITE (R = -1)
+         ((15, 7), 'hit') : N,S (0, 0) -> (1, -1.0), Q = -1
+         ((13, 7), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 29 │ croupier montre  5 │ 17 hit → 19 hold             │ 19 contre 22 │ VICTOIRE (R = +1)
+         ((17, 5), 'hit') : N,S (0, 0) -> (1, 1.0), Q = 1
+         ((19, 5), 'hold') : N,S (1, 1) -> (2, 2), Q = 1
+  Main 30 │ croupier montre  5 │ 15 hold                      │ 15 contre 17 │ DÉFAITE (R = -1)
+         ((15, 5), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 31 │ croupier montre  2 │ 17 hit                       │ 26 contre 11 │ DÉFAITE (R = -1)
+         ((17, 2), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 32 │ croupier montre 11 │ (aucune décision)            │ 13 contre 21 │ DÉFAITE
+  Main 33 │ croupier montre  8 │ 16 hit → 20 hold             │ 20 contre 17 │ VICTOIRE (R = +1)
+         ((16, 8), 'hit') : N,S (0, 0) -> (1, 1.0), Q = 1
+         ((20, 8), 'hold') : N,S (2, 2) -> (3, 3), Q = 1
+  Main 34 │ croupier montre 10 │ (aucune décision)            │ 21 contre 20 │ VICTOIRE
+  Main 35 │ croupier montre  5 │ 19 hold                      │ 19 contre 20 │ DÉFAITE (R = -1)
+         ((19, 5), 'hold') : N,S (2, 2) -> (3, 1), Q = 0.333333
+  Main 36 │ croupier montre  2 │ 14 hit                       │ 24 contre  6 │ DÉFAITE (R = -1)
+         ((14, 2), 'hit') : N,S (1, -1) -> (2, -2), Q = -1
+  Main 37 │ croupier montre 10 │ 13 hit                       │ 23 contre 16 │ DÉFAITE (R = -1)
+         ((13, 10), 'hit') : N,S (11, -2.6666666666666665) -> (12, -3.6666666666666665), Q = -0.305556
+  Main 38 │ croupier montre  7 │ 7 hold                       │  7 contre 21 │ DÉFAITE (R = -1)
+         ((7, 7), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 39 │ croupier montre  3 │ 13 hit → 18 hold             │ 18 contre 22 │ VICTOIRE (R = +1)
+         ((13, 3), 'hit') : N,S (0, 0) -> (1, 1.0), Q = 1
+         ((18, 3), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 40 │ croupier montre  7 │ 17 hold                      │ 17 contre 18 │ DÉFAITE (R = -1)
+         ((17, 7), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 41 │ croupier montre 11 │ (aucune décision)            │ 15 contre 21 │ DÉFAITE
+  Main 42 │ croupier montre  8 │ 16 hit → 18 hit              │ 21 contre 21 │ NUL (R = +0)
+         ((16, 8), 'hit') : N,S (1, 1.0) -> (2, 1.0), Q = 0.5
+         ((18, 8), 'hit') : N,S (0, 0) -> (1, 0), Q = 0
+  Main 43 │ croupier montre  4 │ 5 hit → 16 hold              │ 16 contre 26 │ VICTOIRE (R = +1)
+         ((5, 4), 'hit') : N,S (0, 0) -> (1, 0.3333333333333333), Q = 0.333333
+         ((16, 4), 'hold') : N,S (2, 0) -> (3, 1), Q = 0.333333
+  Main 44 │ croupier montre 10 │ 19 hold                      │ 19 contre 20 │ DÉFAITE (R = -1)
+         ((19, 10), 'hold') : N,S (6, 1) -> (7, 0), Q = 0
+  Main 45 │ croupier montre  6 │ 20 hold                      │ 20 contre 23 │ VICTOIRE (R = +1)
+         ((20, 6), 'hold') : N,S (2, 1) -> (3, 2), Q = 0.666667
+  Main 46 │ croupier montre  7 │ 17 hit → 18 hold             │ 18 contre 17 │ VICTOIRE (R = +1)
+         ((17, 7), 'hit') : N,S (1, -1) -> (2, -1.0), Q = -0.5
+         ((18, 7), 'hold') : N,S (1, -1) -> (2, 0), Q = 0
+  Main 47 │ croupier montre  8 │ 7 hit → 11 hit               │ 21 contre 17 │ VICTOIRE (R = +1)
+         ((7, 8), 'hit') : N,S (0, 0) -> (1, 1.0), Q = 1
+         ((11, 8), 'hit') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 48 │ croupier montre  6 │ 20 hold                      │ 20 contre 18 │ VICTOIRE (R = +1)
+         ((20, 6), 'hold') : N,S (3, 2) -> (4, 3), Q = 0.75
+  Main 49 │ croupier montre  8 │ 18 hold                      │ 18 contre 25 │ VICTOIRE (R = +1)
+         ((18, 8), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 50 │ croupier montre  4 │ 19 hit → 20 hold             │ 20 contre 19 │ VICTOIRE (R = +1)
+         ((19, 4), 'hit') : N,S (1, 1.0) -> (2, 1.25), Q = 0.625
+         ((20, 4), 'hold') : N,S (3, 0) -> (4, 1), Q = 0.25
+  ── 26 V · 3 N · 21 D  · réserve 1250  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 6 · epsilon = 0.25 ══
+  Main  1 │ croupier montre 11 │ 19 hold                      │ 19 contre 21 │ DÉFAITE (R = -1)
+         ((19, 11), 'hold') : N,S (3, 1) -> (4, 0), Q = 0
+  Main  2 │ croupier montre  7 │ 18 hold                      │ 18 contre 17 │ VICTOIRE (R = +1)
+         ((18, 7), 'hold') : N,S (2, 0) -> (3, 1), Q = 0.333333
+  Main  3 │ croupier montre 11 │ (aucune décision)            │ 20 contre 21 │ DÉFAITE
+  Main  4 │ croupier montre  6 │ 18 hold                      │ 18 contre 18 │ NUL (R = +0)
+         ((18, 6), 'hold') : N,S (0, 0) -> (1, 0), Q = 0
+  Main  5 │ croupier montre  4 │ 16 hit                       │ 22 contre 14 │ DÉFAITE (R = -1)
+         ((16, 4), 'hit') : N,S (1, -1) -> (2, -2), Q = -1
+  Main  6 │ croupier montre  7 │ 19 hold                      │ 19 contre 20 │ DÉFAITE (R = -1)
+         ((19, 7), 'hold') : N,S (3, 3) -> (4, 2), Q = 0.5
+  Main  7 │ croupier montre  4 │ 12 hold                      │ 12 contre 19 │ DÉFAITE (R = -1)
+         ((12, 4), 'hold') : N,S (1, -1) -> (2, -2), Q = -1
+  Main  8 │ croupier montre  3 │ 14 hit → 20 hit              │ 30 contre 13 │ DÉFAITE (R = -1)
+         ((14, 3), 'hit') : N,S (2, -1.0) -> (3, -2.0), Q = -0.666667
+         ((20, 3), 'hit') : N,S (2, -2) -> (3, -3), Q = -1
+  Main  9 │ croupier montre 10 │ 16 hit → 20 hold             │ 20 contre 20 │ NUL (R = +0)
+         ((16, 10), 'hit') : N,S (7, 0.0) -> (8, 0.5384615384615384), Q = 0.0673077
+         ((20, 10), 'hold') : N,S (12, 7) -> (13, 7), Q = 0.538462
+  Main 10 │ croupier montre  8 │ 13 hit → 18 hold             │ 18 contre 18 │ NUL (R = +0)
+         ((13, 8), 'hit') : N,S (0, 0) -> (1, 0.5), Q = 0.5
+         ((18, 8), 'hold') : N,S (1, 1) -> (2, 1), Q = 0.5
+  Main 11 │ croupier montre  9 │ 12 hit → 13 hold             │ 13 contre 26 │ VICTOIRE (R = +1)
+         ((12, 9), 'hit') : N,S (1, 1.0) -> (2, 2.0), Q = 1
+         ((13, 9), 'hold') : N,S (1, 1) -> (2, 2), Q = 1
+  Main 12 │ croupier montre 10 │ (aucune décision)            │ 20 contre 21 │ DÉFAITE
+  Main 13 │ croupier montre  3 │ 15 hold                      │ 15 contre 18 │ DÉFAITE (R = -1)
+         ((15, 3), 'hold') : N,S (1, 1) -> (2, 0), Q = 0
+  Main 14 │ croupier montre  7 │ 8 hit → 19 hold              │ 19 contre 26 │ VICTOIRE (R = +1)
+         ((8, 7), 'hit') : N,S (0, 0) -> (1, 0.6), Q = 0.6
+         ((19, 7), 'hold') : N,S (4, 2) -> (5, 3), Q = 0.6
+  Main 15 │ croupier montre  8 │ 6 hold                       │  6 contre 18 │ DÉFAITE (R = -1)
+         ((6, 8), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 16 │ croupier montre  2 │ 15 hit → 16 hit              │ 26 contre 12 │ DÉFAITE (R = -1)
+         ((15, 2), 'hit') : N,S (0, 0) -> (1, -1.0), Q = -1
+         ((16, 2), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 17 │ croupier montre 11 │ 16 hold                      │ 16 contre 19 │ DÉFAITE (R = -1)
+         ((16, 11), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 18 │ croupier montre 10 │ 12 hit → 19 hit              │ 28 contre 20 │ DÉFAITE (R = -1)
+         ((12, 10), 'hit') : N,S (7, -1.8703703703703702) -> (8, -1.8703703703703702), Q = -0.233796
+         ((19, 10), 'hit') : N,S (1, -1) -> (2, -2), Q = -1
+  Main 19 │ croupier montre  8 │ 18 hold                      │ 18 contre 18 │ NUL (R = +0)
+         ((18, 8), 'hold') : N,S (2, 1) -> (3, 1), Q = 0.333333
+  Main 20 │ croupier montre  5 │ 14 hold                      │ 14 contre 17 │ DÉFAITE (R = -1)
+         ((14, 5), 'hold') : N,S (1, -1) -> (2, -2), Q = -1
+  Main 21 │ croupier montre 10 │ (aucune décision)            │ 21 contre 14 │ VICTOIRE
+  Main 22 │ croupier montre  4 │ 18 hit                       │ 28 contre 15 │ DÉFAITE (R = -1)
+         ((18, 4), 'hit') : N,S (1, -1) -> (2, -2), Q = -1
+  Main 23 │ croupier montre  4 │ 13 hit → 13 hit → 15 hold    │ 15 contre 17 │ DÉFAITE (R = -1)
+         ((13, 4), 'hit') : N,S (2, 0.0) -> (4, -1.3333333333333333), Q = -0.333333
+         ((15, 4), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 24 │ croupier montre  7 │ 13 hold                      │ 13 contre 20 │ DÉFAITE (R = -1)
+         ((13, 7), 'hold') : N,S (1, -1) -> (2, -2), Q = -1
+  Main 25 │ croupier montre  6 │ 12 hold                      │ 12 contre 22 │ VICTOIRE (R = +1)
+         ((12, 6), 'hold') : N,S (2, 2) -> (3, 3), Q = 1
+  Main 26 │ croupier montre  6 │ 14 hold                      │ 14 contre 26 │ VICTOIRE (R = +1)
+         ((14, 6), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 27 │ croupier montre  5 │ 9 hit → 19 hold              │ 19 contre 24 │ VICTOIRE (R = +1)
+         ((9, 5), 'hit') : N,S (0, 0) -> (1, 0.5), Q = 0.5
+         ((19, 5), 'hold') : N,S (3, 1) -> (4, 2), Q = 0.5
+  Main 28 │ croupier montre 10 │ (aucune décision)            │ 18 contre 21 │ DÉFAITE
+  Main 29 │ croupier montre  6 │ 12 hold                      │ 12 contre 19 │ DÉFAITE (R = -1)
+         ((12, 6), 'hold') : N,S (3, 3) -> (4, 2), Q = 0.5
+  Main 30 │ croupier montre  4 │ 12 hold                      │ 12 contre 23 │ VICTOIRE (R = +1)
+         ((12, 4), 'hold') : N,S (2, -2) -> (3, -1), Q = -0.333333
+  Main 31 │ croupier montre  9 │ 17 hold                      │ 17 contre 19 │ DÉFAITE (R = -1)
+         ((17, 9), 'hold') : N,S (1, 1) -> (2, 0), Q = 0
+  Main 32 │ croupier montre  3 │ 14 hit → 18 hold             │ 18 contre 23 │ VICTOIRE (R = +1)
+         ((14, 3), 'hit') : N,S (3, -2.0) -> (4, -1.0), Q = -0.25
+         ((18, 3), 'hold') : N,S (1, 1) -> (2, 2), Q = 1
+  Main 33 │ croupier montre 10 │ 13 hit → 20 hit → 15 hold    │ 15 contre 17 │ DÉFAITE (R = -1)
+         ((13, 10), 'hit') : N,S (12, -3.6666666666666665) -> (13, -3.128205128205128), Q = -0.240631
+         ((20, 10), 'hit') : N,S (1, -1) -> (2, -1.4), Q = -0.7
+         ((15, 10), 'hold') : N,S (4, -2) -> (5, -3), Q = -0.6
+  Main 34 │ croupier montre 10 │ 15 hit                       │ 22 contre 16 │ DÉFAITE (R = -1)
+         ((15, 10), 'hit') : N,S (5, -2.0) -> (6, -3.0), Q = -0.5
+  Main 35 │ croupier montre  4 │ 16 hold                      │ 16 contre 24 │ VICTOIRE (R = +1)
+         ((16, 4), 'hold') : N,S (3, 1) -> (4, 2), Q = 0.5
+  Main 36 │ croupier montre  2 │ 20 hold                      │ 20 contre 20 │ NUL (R = +0)
+         ((20, 2), 'hold') : N,S (1, 1) -> (2, 1), Q = 0.5
+  Main 37 │ croupier montre  7 │ 18 hold                      │ 18 contre 17 │ VICTOIRE (R = +1)
+         ((18, 7), 'hold') : N,S (3, 1) -> (4, 2), Q = 0.5
+  Main 38 │ croupier montre 11 │ 16 hit                       │ 26 contre 16 │ DÉFAITE (R = -1)
+         ((16, 11), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 39 │ croupier montre  4 │ 17 hit                       │ 27 contre  9 │ DÉFAITE (R = -1)
+         ((17, 4), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 40 │ croupier montre 10 │ 11 hit → 18 hit              │ 21 contre 20 │ VICTOIRE (R = +1)
+         ((11, 10), 'hit') : N,S (2, -0.5) -> (3, -0.8333333333333333), Q = -0.277778
+         ((18, 10), 'hit') : N,S (3, -3) -> (4, -2), Q = -0.5
+  Main 41 │ croupier montre 10 │ (aucune décision)            │ 21 contre 20 │ VICTOIRE
+  Main 42 │ croupier montre 10 │ 9 hold                       │  9 contre 20 │ DÉFAITE (R = -1)
+         ((9, 10), 'hold') : N,S (3, -1) -> (4, -2), Q = -0.5
+  Main 43 │ croupier montre  4 │ 14 hold                      │ 14 contre 26 │ VICTOIRE (R = +1)
+         ((14, 4), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 44 │ croupier montre  7 │ 16 hold                      │ 16 contre 17 │ DÉFAITE (R = -1)
+         ((16, 7), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 45 │ croupier montre 11 │ 11 hit → 17 hit              │ 23 contre 15 │ DÉFAITE (R = -1)
+         ((11, 11), 'hit') : N,S (1, 1) -> (2, 0.0), Q = 0
+         ((17, 11), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main 46 │ croupier montre  7 │ 13 hold                      │ 13 contre 17 │ DÉFAITE (R = -1)
+         ((13, 7), 'hold') : N,S (2, -2) -> (3, -3), Q = -1
+  Main 47 │ croupier montre  5 │ 10 hold                      │ 10 contre 23 │ VICTOIRE (R = +1)
+         ((10, 5), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main 48 │ croupier montre  9 │ 14 hold                      │ 14 contre 22 │ VICTOIRE (R = +1)
+         ((14, 9), 'hold') : N,S (1, -1) -> (2, 0), Q = 0
+  Main 49 │ croupier montre 10 │ 18 hold                      │ 18 contre 22 │ VICTOIRE (R = +1)
+         ((18, 10), 'hold') : N,S (3, -1) -> (4, 0), Q = 0
+  Main 50 │ croupier montre  8 │ 9 hit → 18 hold              │ 18 contre 23 │ VICTOIRE (R = +1)
+         ((9, 8), 'hit') : N,S (0, 0) -> (1, 0.5), Q = 0.5
+         ((18, 8), 'hold') : N,S (3, 1) -> (4, 2), Q = 0.5
+  ── 18 V · 5 N · 27 D  · réserve 550  · fin : hand_limit
+
+══ MESURE à 300 mains · séance 1 · epsilon = 0 ══
+  Main  1 │ croupier montre  3 │ 12 hold                      │ 12 contre 17 │ DÉFAITE
+  Main  2 │ croupier montre  5 │ 10 hold                      │ 10 contre 20 │ DÉFAITE
+  Main  3 │ croupier montre 10 │ 14 hit → 17 hit              │ 22 contre 12 │ DÉFAITE
+  Main  4 │ croupier montre  8 │ 15 hit                       │ 25 contre 18 │ DÉFAITE
+  Main  5 │ croupier montre  3 │ 10 hold                      │ 10 contre 22 │ VICTOIRE
+  ── 1 V · 0 N · 4 D  · réserve 850  · fin : explicit_close
+  B1-court │     300 mains │    1 V ·    0 N ·    4 D │  20.0 % │ gain net -30.00/main │ interruptions 0 │  184 couples │ table identique
+
+CSV : C:/Users/arian/AppData/Local/Temp/claude/570d7dca6c19c0f7/8f5cc8a8-1ae3-487a-a4cc-2e04d78578b8/scratchpad/court/csv.csv
+Trace : C:\Users\arian\AppData\Local\Temp\claude\570d7dca6c19c0f7\8f5cc8a8-1ae3-487a-a4cc-2e04d78578b8\scratchpad\court\B1-court-trace.json
+Table : C:\Users\arian\AppData\Local\Temp\claude\570d7dca6c19c0f7\8f5cc8a8-1ae3-487a-a4cc-2e04d78578b8\scratchpad\court\B1-court-table.json (+347 visites, 347 au total, 184 couples)

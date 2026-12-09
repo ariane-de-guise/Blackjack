@@ -1,0 +1,15 @@
+[1m══ Configuration A5 · epsilon = 0 · récompenses {'win': 1, 'tie': 0, 'loss': -1} ══[0m
+[90m   mesures à [0, 1000, 10000, 50000, 100000, 250000, 500000] · 5000 mains par mesure · agent.py bc6ac4c62853[0m
+  A5 réf. fixe17 │       0 mains │ [32m2056 V[0m · [33m 475 N[0m · [31m2469 D[0m │ [1m 41.1 %[0m │ gain net  -4.13/main │ interruptions 0 │    0 couples │ [32mtable identique[0m
+  A5 réf. strategie_base │       0 mains │ [32m2181 V[0m · [33m 430 N[0m · [31m2389 D[0m │ [1m 43.6 %[0m │ gain net  -2.08/main │ interruptions 0 │    0 couples │ [32mtable identique[0m
+  A5 │       0 mains │ [32m2116 V[0m · [33m 314 N[0m · [31m2570 D[0m │ [1m 42.3 %[0m │ gain net  -4.54/main │ interruptions 0 │    0 couples │ [32mtable identique[0m
+  A5 │    1000 mains │ [32m2188 V[0m · [33m 418 N[0m · [31m2394 D[0m │ [1m 43.8 %[0m │ gain net  -2.06/main │ interruptions 0 │  180 couples │ [32mtable identique[0m
+  A5 │   10000 mains │ [32m2204 V[0m · [33m 431 N[0m · [31m2365 D[0m │ [1m 44.1 %[0m │ gain net  -1.61/main │ interruptions 0 │  180 couples │ [32mtable identique[0m
+  A5 │   50000 mains │ [32m2200 V[0m · [33m 427 N[0m · [31m2373 D[0m │ [1m 44.0 %[0m │ gain net  -1.73/main │ interruptions 0 │  180 couples │ [32mtable identique[0m
+  A5 │  100000 mains │ [32m2201 V[0m · [33m 425 N[0m · [31m2374 D[0m │ [1m 44.0 %[0m │ gain net  -1.73/main │ interruptions 0 │  180 couples │ [32mtable identique[0m
+  A5 │  250000 mains │ [32m2211 V[0m · [33m 426 N[0m · [31m2363 D[0m │ [1m 44.2 %[0m │ gain net  -1.52/main │ interruptions 0 │  180 couples │ [32mtable identique[0m
+  A5 │  500000 mains │ [32m2212 V[0m · [33m 427 N[0m · [31m2361 D[0m │ [1m 44.2 %[0m │ gain net  -1.49/main │ interruptions 0 │  180 couples │ [32mtable identique[0m
+
+CSV : C:\Users\arian\VSCodeProjects\ESC Blackjack\mes-resultats.csv
+Trace : C:\Users\arian\VSCodeProjects\ESC Blackjack\preuves\A5-trace.json
+Table : C:\Users\arian\VSCodeProjects\ESC Blackjack\preuves\A5-table.json (+6825744 visites, 6825744 au total, 180 couples)

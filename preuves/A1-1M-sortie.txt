@@ -1,0 +1,14 @@
+[1m══ Configuration A1-1M · epsilon = 0.25 · récompenses {'win': 1, 'tie': 0, 'loss': -1} ══[0m
+[90m   mesures à [0, 10000, 50000, 100000, 250000, 500000, 750000, 1000000] · 2000 mains par mesure · agent.py c5923c002d1b[0m
+  A1-1M │      0 mains │ [32m660 V[0m · [33m 85 N[0m · [31m1255 D[0m │ [1m 33.0 %[0m │ interruptions 0 │   0 couples │ [32mtable identique[0m
+  A1-1M │  10000 mains │ [32m821 V[0m · [33m163 N[0m · [31m1016 D[0m │ [1m 41.0 %[0m │ interruptions 0 │ 336 couples │ [32mtable identique[0m
+  A1-1M │  50000 mains │ [32m842 V[0m · [33m167 N[0m · [31m991 D[0m │ [1m 42.1 %[0m │ interruptions 0 │ 340 couples │ [32mtable identique[0m
+  A1-1M │ 100000 mains │ [32m877 V[0m · [33m166 N[0m · [31m957 D[0m │ [1m 43.9 %[0m │ interruptions 0 │ 340 couples │ [32mtable identique[0m
+  A1-1M │ 250000 mains │ [32m886 V[0m · [33m157 N[0m · [31m957 D[0m │ [1m 44.3 %[0m │ interruptions 0 │ 340 couples │ [32mtable identique[0m
+  A1-1M │ 500000 mains │ [32m882 V[0m · [33m156 N[0m · [31m962 D[0m │ [1m 44.1 %[0m │ interruptions 0 │ 340 couples │ [32mtable identique[0m
+  A1-1M │ 750000 mains │ [32m867 V[0m · [33m181 N[0m · [31m952 D[0m │ [1m 43.4 %[0m │ interruptions 0 │ 340 couples │ [32mtable identique[0m
+  A1-1M │ 1000000 mains │ [32m839 V[0m · [33m206 N[0m · [31m955 D[0m │ [1m 42.0 %[0m │ interruptions 0 │ 340 couples │ [32mtable identique[0m
+
+CSV : C:\Users\arian\VSCodeProjects\ESC Blackjack\mes-resultats.csv
+Trace : C:\Users\arian\VSCodeProjects\ESC Blackjack\preuves\A1-1M-trace.json
+Table : C:\Users\arian\VSCodeProjects\ESC Blackjack\preuves\A1-1M-table.json (+1265062 visites, 1265062 au total, 340 couples)

@@ -1,0 +1,12 @@
+{
+  "protocole": "esc-a26-protocole-v2",
+  "description": "Comparaison finale des consignes (p. 3) : 5 répétitions neuves de 80 séances d'entraînement (au plus 100 mains), un lot de 24 séances de mesure par modèle (au plus 300 mains), références sur 5 blocs de 24 séances. Graines : B + 100000 r + i (entraînement moteur), + 10000000 (entraînement politique), + 20000000 (mesure moteur), + 30000000 (mesure politique).",
+  "base": 2026,
+  "repetitions": 5,
+  "seances_entrainement": 80,
+  "max_mains_entrainement": 100,
+  "seances_mesure": 24,
+  "max_mains_mesure": 300,
+  "bornes_temps": {"max_seconds": 120, "idle_seconds": 30, "retention_seconds": 60},
+  "references": ["aleatoire", "fixe17"]
+}

@@ -1,0 +1,36 @@
+{
+  "configuration": "A4-cartes",
+  "description": "Variante de A4 : état + main de plus de deux cartes (paquet unique de 52 cartes). A4-cartes − A4 = effet de cet indicateur.",
+  "etat": "as+cartes",
+  "methode": "q_learning",
+  "exploration_min_visites": 2000,
+  "epsilon": 0.25,
+  "recompenses": {
+    "win": 1,
+    "tie": 0,
+    "loss": -1
+  },
+  "points_mesure": [
+    0,
+    100000,
+    250000,
+    500000,
+    1000000,
+    1500000,
+    2000000
+  ],
+  "mains_mesure": 5000,
+  "paquets_mesure_communs": true,
+  "references": [
+    "fixe17",
+    "strategie_base"
+  ],
+  "graine": 2026,
+  "graine_mesure": 1116,
+  "bornes_seance": {
+    "max_hands": 50,
+    "max_seconds": 60,
+    "idle_seconds": 30,
+    "retention_seconds": 60
+  }
+}

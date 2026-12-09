@@ -1,0 +1,12 @@
+{
+  "configuration": "B1",
+  "description": "Système B : identique à A1 sauf l'attribution. Chaque hit suivi d'une autre décision vise max Q de l'état suivant (Q-learning, alpha = 1/N, sans escompte); la dernière décision reçoit la récompense terminale. Epsilon = 0,25, +1/0/-1, état (total, croupier), mêmes graines et budgets que A1.",
+  "methode": "q_learning",
+  "epsilon": 0.25,
+  "recompenses": {"win": 1, "tie": 0, "loss": -1},
+  "points_mesure": [0, 2000, 4000, 6000, 8000, 10000],
+  "mains_mesure": 500,
+  "graine": 2026,
+  "graine_mesure": 1116,
+  "bornes_seance": {"max_hands": 50, "max_seconds": 60, "idle_seconds": 30, "retention_seconds": 60}
+}

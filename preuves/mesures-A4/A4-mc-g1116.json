@@ -1,0 +1,27 @@
+{
+  "joueur": "A4-mc-table",
+  "table": "preuves/A4-mc-table.json",
+  "empreinte_table_sha256": "7d66473ec14d",
+  "visites_table": 2394502,
+  "representation": "as",
+  "graine_mesure": "1116",
+  "mains": 100000,
+  "bilan": {
+    "victoires": 43502,
+    "nulles": 7657,
+    "defaites": 48841,
+    "interruptions": 0,
+    "seances": 2004,
+    "fins_de_seance": {
+      "hand_limit": 1983,
+      "ruin": 19,
+      "goal_reached": 1,
+      "explicit_close": 1
+    }
+  },
+  "gain_par_main_credits": -2.6695,
+  "erreur_type_credits": 0.15170526588586172,
+  "table_identique": true,
+  "duree_s": 220.0,
+  "version_agent_sha256": "3a0e0a1797e0"
+}

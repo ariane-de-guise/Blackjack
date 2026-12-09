@@ -1,0 +1,11 @@
+{
+  "configuration": "A2",
+  "description": "Variante de A1 : seul epsilon change en entraînement (0,25 → 0,10); récompenses +1/0/-1 inchangées.",
+  "epsilon": 0.10,
+  "recompenses": {"win": 1, "tie": 0, "loss": -1},
+  "points_mesure": [0, 2000, 4000, 6000, 8000, 10000],
+  "mains_mesure": 500,
+  "graine": 2026,
+  "graine_mesure": 1116,
+  "bornes_seance": {"max_hands": 50, "max_seconds": 60, "idle_seconds": 30, "retention_seconds": 60}
+}

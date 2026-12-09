@@ -1,0 +1,28 @@
+{
+  "joueur": "A5-table-fin-entrainement",
+  "table": "preuves/A5-table-fin-entrainement.json",
+  "empreinte_table_sha256": "a59469c01786",
+  "visites_table": 6825744,
+  "representation": "base",
+  "methode": "anticipation",
+  "graine_mesure": "3033",
+  "mains": 100000,
+  "bilan": {
+    "victoires": 43949,
+    "nulles": 8379,
+    "defaites": 47672,
+    "interruptions": 0,
+    "seances": 2002,
+    "fins_de_seance": {
+      "hand_limit": 1990,
+      "ruin": 10,
+      "goal_reached": 1,
+      "explicit_close": 1
+    }
+  },
+  "gain_par_main_credits": -1.8615,
+  "erreur_type_credits": 0.15123028194611024,
+  "table_identique": true,
+  "duree_s": 309.2,
+  "version_agent_sha256": "bc6ac4c62853"
+}

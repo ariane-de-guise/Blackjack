@@ -1,0 +1,26 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Moteur local ESC Blackjack</title><style>body{margin:0;padding:20px;font-family:Aptos,Arial,sans-serif;color:#172033;line-height:1.6;overflow-wrap:anywhere}main{max-width:960px;margin:auto}h1{font-size:1.8rem}h2{font-size:1.4rem;border-bottom:2px solid #2F9E99;padding-bottom:.35rem;margin-top:2rem}h3{font-size:1.1rem}a{color:#176f70}pre{overflow:auto;padding:1rem;background:#223451;color:white}pre code{white-space:pre}code{font-family:Consolas,monospace}table{border-collapse:collapse;width:100%;min-width:560px}th,td{padding:.6rem;border:1px solid #ddd;text-align:left;vertical-align:top}th{background:#223451;color:white}.table{overflow-x:auto}.note{background:#eaf5f4;border-left:4px solid #2F9E99;padding:1rem}</style></head><body><main><h1 id="utiliser-le-moteur-local-blackjack">Utiliser le moteur local Blackjack</h1>
+<p>Mise à jour du 23 novembre 2026. Extrais le dossier <code>jeu-fourni</code> à la racine de ton projet pour actualiser le moteur. Si tu as des fichiers personnels dans ce dossier, garde-en une copie avant la mise à jour. Tes appels existants misent toujours 50 GP. L’argument <code>stake</code> permet de choisir une mise entière de 25 à 100 GP avant de distribuer une main, dans la limite de ta réserve.</p>
+<p>Le moteur fourni gère les cartes, les règles, les actions légales et les résultats. Le joueur, son apprentissage, ses récompenses, ses expériences et ses propres tests restent à programmer. Le parcours de travail est regroupé dans le <a href="https://cstjean.moodle.decclic.qc.ca/mod/page/view.php?id=113020">guide central</a>.</p>
+<h2 id="travailler-depuis-la-racine-du-projet">1. Travailler depuis la racine du projet</h2>
+<p>Ouvrir PowerShell dans le dossier qui contient <code>jeu-fourni</code>, puis vérifier Python 3.13 et préparer l’import :</p>
+<pre><code class="language-powershell">py -3.13 -c &quot;import sys; print(sys.version); print(sys.executable)&quot;
+$env:PYTHONPATH = (Resolve-Path .\jeu-fourni\src).Path
+py -3.13 -c &quot;from blackjack import LocalClient, Limits; print('Moteur accessible')&quot;
+</code></pre>
+<p>Le jeu cible CPython 3.13 Windows x64; les vérifications locales utilisent 3.13.16. La bibliothèque standard suffit. Le guide explique le repli avec un exécutable explicite si le lanceur <code>py</code> ne trouve pas cette version. Refaire la préparation de <code>PYTHONPATH</code> dans chaque nouveau terminal.</p>
+<h2 id="verifier-une-commande-fournie">2. Vérifier une commande fournie</h2>
+<pre><code class="language-powershell">py -3.13 .\jeu-fourni\examples\cycle_commandes.py `
+  --max-hands 1 --max-seconds 60 `
+  --idle-seconds 30 --retention-seconds 60 `
+  --actions hold
+</code></pre>
+<p>La sortie est une observation JSON avec le résultat d’une main. Un naturel peut régler la main dès la distribution. Ce lancement impose une action : il vérifie l’accès au moteur, sans construire Fixed-17 ni entraîner un joueur. Les quatre bornes de cet essai sont distinctes du protocole final décrit dans le guide.</p>
+<h2 id="retrouver-les-operations-et-les-regles">3. Retrouver les opérations et les règles</h2>
+<p><code>from blackjack import LocalClient, Limits</code> donne accès au moteur en mémoire, sur le poste. Créer le client avec les quatre limites explicites. Les cinq méthodes sont <code>create_session</code>, <code>start_hand</code>, <code>act</code>, <code>observe</code> et <code>close_session</code>; leurs signatures, les champs et les reprises sont dans le <a href="docs/INTERFACE.html">contrat local</a>. Les <a href="docs/REGLES.html">règles</a> décrivent le règlement et les fins de séance.</p>
+<p>Seules les observations publiques sont des entrées autorisées de l’agent. Carte cachée avant révélation, paquet restant, ordre du paquet, graine, état aléatoire et champs privés sont exclus.</p>
+<h2 id="distinguer-les-tests-fournis-des-tests-du-joueur">4. Distinguer les tests fournis des tests du joueur</h2>
+<p>Depuis la même racine, avec <code>PYTHONPATH</code> déjà préparé :</p>
+<pre><code class="language-powershell">py -3.13 -m unittest discover -s .\jeu-fourni\tests -p test_engine.py -v
+</code></pre>
+<p>Cette suite vérifie le moteur fourni. Conçois et exécute aussi les tests de ton joueur, de tes trajectoires, de tes calculs et du gel de tes modèles.</p>
+</main></body></html>

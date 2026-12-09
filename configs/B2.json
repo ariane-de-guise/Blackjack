@@ -1,0 +1,29 @@
+{
+  "configuration": "B2",
+  "description": "Ajustement de B1 pour R14 : seul changement, l'état ajoute l'as utilisable (total, croupier, as utilisable). Attribution Q-learning, epsilon = 0,25, +1/0/-1, mêmes graines et budgets que A1 et B1.",
+  "methode": "q_learning",
+  "etat": "as",
+  "epsilon": 0.25,
+  "recompenses": {
+    "win": 1,
+    "tie": 0,
+    "loss": -1
+  },
+  "points_mesure": [
+    0,
+    2000,
+    4000,
+    6000,
+    8000,
+    10000
+  ],
+  "mains_mesure": 500,
+  "graine": 2026,
+  "graine_mesure": 1116,
+  "bornes_seance": {
+    "max_hands": 50,
+    "max_seconds": 60,
+    "idle_seconds": 30,
+    "retention_seconds": 60
+  }
+}

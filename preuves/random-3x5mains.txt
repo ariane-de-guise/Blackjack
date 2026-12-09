@@ -1,0 +1,97 @@
+nouvelle main
+état (20, 10) -> hit
+main a1ec7122f88945079bd58b9976a2b5bb : total 24, croupier 18 -> loss
+  trajectoire [((20, 10), 'hit')], R = -1
+  ((20, 10), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+nouvelle main
+main 7368b12ec1804b4dab773034669de53a : total 12, croupier 21 -> loss
+nouvelle main
+état (16, 3) -> hit
+main 0d71fdb4046e4c7f819339e6e2997cee : total 26, croupier 7 -> loss
+  trajectoire [((16, 3), 'hit')], R = -1
+  ((16, 3), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+nouvelle main
+état (20, 6) -> hold
+main 158d4028e56e4a81bf9622ba2b42741c : total 20, croupier 19 -> win
+  trajectoire [((20, 6), 'hold')], R = 1
+  ((20, 6), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+nouvelle main
+état (20, 4) -> hit
+main 756fee8abe3240e09323d96e6ea9ce62 : total 30, croupier 6 -> loss
+  trajectoire [((20, 4), 'hit')], R = -1
+  ((20, 4), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+{"session_status": "truncated", "end_reason": "hand_limit", "hands_settled": 5, "bankroll": 850, "results": ["loss", "loss", "loss", "win", "loss"]}
+nouvelle main
+état (17, 5) -> hold
+main db30f4db2bc246cc8a0ee8b7df3f7c4e : total 17, croupier 17 -> tie
+  trajectoire [((17, 5), 'hold')], R = 0
+  ((17, 5), 'hold') : N,S (0, 0) -> (1, 0), Q = 0
+nouvelle main
+main ec866987b5e346caa64d074a8ea43cc0 : total 21, croupier 20 -> win
+nouvelle main
+état (20, 7) -> hold
+main db8f2c25ed4e4fa6b11494321106c958 : total 20, croupier 17 -> win
+  trajectoire [((20, 7), 'hold')], R = 1
+  ((20, 7), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+nouvelle main
+état (17, 6) -> hit
+main 943e570508504b36975c559009a43254 : total 27, croupier 13 -> loss
+  trajectoire [((17, 6), 'hit')], R = -1
+  ((17, 6), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+nouvelle main
+état (13, 6) -> hold
+main 07a2ce6a32824b22b04f890c08d568b1 : total 13, croupier 20 -> loss
+  trajectoire [((13, 6), 'hold')], R = -1
+  ((13, 6), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+{"session_status": "truncated", "end_reason": "hand_limit", "hands_settled": 5, "bankroll": 1000, "results": ["tie", "win", "win", "loss", "loss"]}
+nouvelle main
+état (11, 10) -> hit
+état (13, 10) -> hold
+main 104a5fe0c50e46c28b9e4ea039da0fcd : total 13, croupier 24 -> win
+  trajectoire [((11, 10), 'hit'), ((13, 10), 'hold')], R = 1
+  ((11, 10), 'hit') : N,S (0, 0) -> (1, 1), Q = 1
+  ((13, 10), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+nouvelle main
+état (15, 7) -> hit
+état (18, 7) -> hit
+main 3ee69975b905410abcf5958eff77b3b2 : total 22, croupier 12 -> loss
+  trajectoire [((15, 7), 'hit'), ((18, 7), 'hit')], R = -1
+  ((15, 7), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  ((18, 7), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+nouvelle main
+état (12, 5) -> hit
+état (15, 5) -> hit
+état (17, 5) -> hold
+main 1200d0da68044792b921aa4fb703c676 : total 17, croupier 23 -> win
+  trajectoire [((12, 5), 'hit'), ((15, 5), 'hit'), ((17, 5), 'hold')], R = 1
+  ((12, 5), 'hit') : N,S (0, 0) -> (1, 1), Q = 1
+  ((15, 5), 'hit') : N,S (0, 0) -> (1, 1), Q = 1
+  ((17, 5), 'hold') : N,S (1, 0) -> (2, 1), Q = 0.5
+nouvelle main
+état (19, 6) -> hold
+main 8be77888f08e45b6891517f1300ec8f1 : total 19, croupier 25 -> win
+  trajectoire [((19, 6), 'hold')], R = 1
+  ((19, 6), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+nouvelle main
+état (20, 10) -> hold
+main dafae4c1a69e44c9b656d05fd6e7861f : total 20, croupier 25 -> win
+  trajectoire [((20, 10), 'hold')], R = 1
+  ((20, 10), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+{"session_status": "truncated", "end_reason": "hand_limit", "hands_settled": 5, "bankroll": 1150, "results": ["win", "loss", "win", "win", "win"]}
+bilans : état, action, N, S, Q
+  (11, 10) hit  N=1 S=1 Q=1
+  (12, 5) hit  N=1 S=1 Q=1
+  (13, 6) hold N=1 S=-1 Q=-1
+  (13, 10) hold N=1 S=1 Q=1
+  (15, 5) hit  N=1 S=1 Q=1
+  (15, 7) hit  N=1 S=-1 Q=-1
+  (16, 3) hit  N=1 S=-1 Q=-1
+  (17, 5) hold N=2 S=1 Q=0.5
+  (17, 6) hit  N=1 S=-1 Q=-1
+  (18, 7) hit  N=1 S=-1 Q=-1
+  (19, 6) hold N=1 S=1 Q=1
+  (20, 4) hit  N=1 S=-1 Q=-1
+  (20, 6) hold N=1 S=1 Q=1
+  (20, 7) hold N=1 S=1 Q=1
+  (20, 10) hit  N=1 S=-1 Q=-1
+  (20, 10) hold N=1 S=1 Q=1

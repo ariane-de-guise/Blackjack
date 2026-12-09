@@ -1,0 +1,33 @@
+══ Protocole esc-a26-protocole-v2 · A1 · base 2026 · 5 répétitions ══
+  r0 │ entraînement   6893 mains, 335 couples │ mesure H =  4506 │ gain/main   -4.08 │ victoires  42.3 % │ G/A 1/24 │ incidents 0 │ modèle identique
+  r1 │ entraînement   6923 mains, 333 couples │ mesure H =  4348 │ gain/main   -5.19 │ victoires  41.4 % │ G/A 0/24 │ incidents 0 │ modèle identique
+  r2 │ entraînement   7129 mains, 335 couples │ mesure H =  4456 │ gain/main   -3.85 │ victoires  42.6 % │ G/A 1/24 │ incidents 0 │ modèle identique
+  r3 │ entraînement   7269 mains, 332 couples │ mesure H =  3938 │ gain/main   -4.76 │ victoires  41.1 % │ G/A 1/24 │ incidents 0 │ modèle identique
+  r4 │ entraînement   7040 mains, 328 couples │ mesure H =  4741 │ gain/main   -3.63 │ victoires  42.7 % │ G/A 1/24 │ incidents 0 │ modèle identique
+Résumé : C:\Users\arian\VSCodeProjects\ESC Blackjack\protocole\A1\resume.json (65.2 s)
+══ Protocole esc-a26-protocole-v2 · A2 · base 2026 · 5 répétitions ══
+  r0 │ entraînement   7366 mains, 332 couples │ mesure H =  4150 │ gain/main   -5.02 │ victoires  41.3 % │ G/A 0/24 │ incidents 0 │ modèle identique
+  r1 │ entraînement   6820 mains, 327 couples │ mesure H =  5374 │ gain/main   -3.81 │ victoires  42.3 % │ G/A 0/24 │ incidents 0 │ modèle identique
+  r2 │ entraînement   7198 mains, 332 couples │ mesure H =  4127 │ gain/main   -5.50 │ victoires  40.8 % │ G/A 0/24 │ incidents 0 │ modèle identique
+  r3 │ entraînement   7543 mains, 330 couples │ mesure H =  4179 │ gain/main   -4.45 │ victoires  41.6 % │ G/A 0/24 │ incidents 0 │ modèle identique
+  r4 │ entraînement   7175 mains, 329 couples │ mesure H =  4339 │ gain/main   -4.99 │ victoires  41.3 % │ G/A 0/24 │ incidents 0 │ modèle identique
+Résumé : C:\Users\arian\VSCodeProjects\ESC Blackjack\protocole\A2\resume.json (66.5 s)
+══ Protocole esc-a26-protocole-v2 · B1 · base 2026 · 5 répétitions ══
+  r0 │ entraînement   7031 mains, 336 couples │ mesure H =  5309 │ gain/main   -3.06 │ victoires  43.0 % │ G/A 1/24 │ incidents 0 │ modèle identique
+  r1 │ entraînement   6734 mains, 332 couples │ mesure H =  4921 │ gain/main   -3.41 │ victoires  42.4 % │ G/A 1/24 │ incidents 0 │ modèle identique
+  r2 │ entraînement   6971 mains, 334 couples │ mesure H =  4930 │ gain/main   -3.88 │ victoires  42.3 % │ G/A 0/24 │ incidents 0 │ modèle identique
+  r3 │ entraînement   7318 mains, 331 couples │ mesure H =  4899 │ gain/main   -4.05 │ victoires  41.8 % │ G/A 0/24 │ incidents 0 │ modèle identique
+  r4 │ entraînement   7080 mains, 331 couples │ mesure H =  5577 │ gain/main   -3.00 │ victoires  42.9 % │ G/A 0/24 │ incidents 0 │ modèle identique
+Résumé : C:\Users\arian\VSCodeProjects\ESC Blackjack\protocole\B1\resume.json (71.3 s)
+  réf. aleatoire │ H =   7598 │ gain/main  -15.79 │ victoires  32.1 % │ G/A   0.0 % │ 8.5 s
+  réf. fixe17    │ H =  24220 │ gain/main   -3.75 │ victoires  41.4 % │ G/A   2.5 % │ 29.9 s
+Joueur        │ moyenne gain/main ± é.-t. (min, max) │ global gain/main │ victoires │ G/A global
+A1            │   -4.30 ± 0.65 (  -5.19,   -3.63) │   -4.28 │  42.0 % │   3.3 %
+A2            │   -4.75 ± 0.65 (  -5.50,   -3.81) │   -4.70 │  41.5 % │   0.0 %
+B1            │   -3.48 ± 0.47 (  -4.05,   -3.00) │   -3.46 │  42.5 % │   1.7 %
+ref-aleatoire │  -15.81 ± 0.58 ( -16.62,  -14.99) │  -15.79 │  32.1 % │   0.0 %
+ref-fixe17    │   -3.77 ± 0.69 (  -4.89,   -3.13) │   -3.75 │  41.4 % │   2.5 %
+Contraste B1-A1 (gain/main) : [+1.02, +1.77, -0.04, +0.71, +0.62] · moyenne   +0.82 ± 0.66
+Contraste A2-A1 (gain/main) : [-0.94, +1.38, -1.65, +0.31, -1.36] · moyenne   -0.45 ± 1.27
+Contraste B2-B1 : absent (configuration manquante)
+Comparaison : C:\Users\arian\VSCodeProjects\ESC Blackjack\protocole\comparaison.json et C:\Users\arian\VSCodeProjects\ESC Blackjack\protocole\comparaison.csv

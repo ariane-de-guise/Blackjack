@@ -1,0 +1,29 @@
+{
+  "configuration": "A2-1M",
+  "description": "A2 prolongé à 1 000 000 de mains d'entraînement (epsilon = 0,10, récompenses +1/0/-1). Mesures de 2 000 mains (environ ±2 points) au lieu de 500. Hors protocole A1/A2 des consignes.",
+  "epsilon": 0.1,
+  "recompenses": {
+    "win": 1,
+    "tie": 0,
+    "loss": -1
+  },
+  "points_mesure": [
+    0,
+    10000,
+    50000,
+    100000,
+    250000,
+    500000,
+    750000,
+    1000000
+  ],
+  "mains_mesure": 2000,
+  "graine": 2026,
+  "graine_mesure": 1116,
+  "bornes_seance": {
+    "max_hands": 50,
+    "max_seconds": 60,
+    "idle_seconds": 30,
+    "retention_seconds": 60
+  }
+}

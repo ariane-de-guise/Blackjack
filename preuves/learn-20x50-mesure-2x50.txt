@@ -1,0 +1,1397 @@
+
+══ ENTRAÎNEMENT · séance 1/20 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  7 │ 20 hit                       │ 30 contre 17 │ DÉFAITE (R = -1)
+  Main  2 │ croupier montre  2 │ 13 hit → 14 hit → 20 hit     │ 28 contre  5 │ DÉFAITE (R = -1)
+  Main  3 │ croupier montre  8 │ 12 hit → 18 hit              │ 28 contre 16 │ DÉFAITE (R = -1)
+  Main  4 │ croupier montre  6 │ 12 hit → 17 hold             │ 17 contre 18 │ DÉFAITE (R = -1)
+  Main  5 │ croupier montre 10 │ 12 hold                      │ 12 contre 22 │ VICTOIRE (R = +1)
+  Main  6 │ croupier montre  6 │ (aucune décision)            │ 21 contre 17 │ VICTOIRE
+  Main  7 │ croupier montre  4 │ 11 hold                      │ 11 contre 23 │ VICTOIRE (R = +1)
+  Main  8 │ croupier montre 10 │ 13 hit → 19 hold             │ 19 contre 20 │ DÉFAITE (R = -1)
+  Main  9 │ croupier montre  2 │ 18 hold                      │ 18 contre 21 │ DÉFAITE (R = -1)
+  Main 10 │ croupier montre  7 │ 15 hit → 15 hit              │ 25 contre 12 │ DÉFAITE (R = -1)
+  Main 11 │ croupier montre  6 │ 12 hold                      │ 12 contre 21 │ DÉFAITE (R = -1)
+  Main 12 │ croupier montre 11 │ 10 hit → 20 hold             │ 20 contre 20 │ NUL (R = +0)
+  Main 13 │ croupier montre 10 │ 13 hold                      │ 13 contre 17 │ DÉFAITE (R = -1)
+  Main 14 │ croupier montre 10 │ 14 hold                      │ 14 contre 25 │ VICTOIRE (R = +1)
+  Main 15 │ croupier montre  2 │ 14 hold                      │ 14 contre 23 │ VICTOIRE (R = +1)
+  Main 16 │ croupier montre  4 │ 19 hit                       │ 25 contre 14 │ DÉFAITE (R = -1)
+  Main 17 │ croupier montre 11 │ (aucune décision)            │ 21 contre 13 │ VICTOIRE
+  Main 18 │ croupier montre  7 │ 12 hit → 19 hit              │ 21 contre 20 │ VICTOIRE (R = +1)
+  Main 19 │ croupier montre  8 │ 5 hold                       │  5 contre 17 │ DÉFAITE (R = -1)
+  Main 20 │ croupier montre  7 │ (aucune décision)            │ 21 contre 10 │ VICTOIRE
+  Main 21 │ croupier montre  6 │ 15 hit                       │ 25 contre 12 │ DÉFAITE (R = -1)
+  Main 22 │ croupier montre 10 │ 9 hold                       │  9 contre 24 │ VICTOIRE (R = +1)
+  Main 23 │ croupier montre 10 │ 12 hold                      │ 12 contre 26 │ VICTOIRE (R = +1)
+  Main 24 │ croupier montre  6 │ 13 hit                       │ 23 contre 17 │ DÉFAITE (R = -1)
+  Main 25 │ croupier montre  3 │ 10 hold                      │ 10 contre 17 │ DÉFAITE (R = -1)
+  Main 26 │ croupier montre  3 │ 16 hit → 16 hold             │ 16 contre 20 │ DÉFAITE (R = -1)
+  Main 27 │ croupier montre 10 │ 19 hit                       │ 23 contre 20 │ DÉFAITE (R = -1)
+  Main 28 │ croupier montre  9 │ 12 hold                      │ 12 contre 17 │ DÉFAITE (R = -1)
+  Main 29 │ croupier montre  8 │ 20 hit                       │ 21 contre 17 │ VICTOIRE (R = +1)
+  Main 30 │ croupier montre  5 │ 14 hit → 16 hold             │ 16 contre 18 │ DÉFAITE (R = -1)
+  Main 31 │ croupier montre 10 │ 13 hit                       │ 23 contre 20 │ DÉFAITE (R = -1)
+  Main 32 │ croupier montre  6 │ 8 hold                       │  8 contre 17 │ DÉFAITE (R = -1)
+  Main 33 │ croupier montre  6 │ 20 hold                      │ 20 contre 17 │ VICTOIRE (R = +1)
+  Main 34 │ croupier montre 10 │ 17 hit                       │ 26 contre 17 │ DÉFAITE (R = -1)
+  Main 35 │ croupier montre 10 │ 20 hit                       │ 21 contre 24 │ VICTOIRE (R = +1)
+  Main 36 │ croupier montre 10 │ 12 hit                       │ 22 contre 12 │ DÉFAITE (R = -1)
+  Main 37 │ croupier montre  9 │ 12 hit → 14 hold             │ 14 contre 20 │ DÉFAITE (R = -1)
+  Main 38 │ croupier montre  9 │ 6 hit → 16 hit               │ 26 contre 17 │ DÉFAITE (R = -1)
+  Main 39 │ croupier montre  6 │ 16 hit → 20 hold             │ 20 contre 22 │ VICTOIRE (R = +1)
+  Main 40 │ croupier montre  6 │ 12 hit → 17 hit → 18 hit     │ 28 contre 15 │ DÉFAITE (R = -1)
+  Main 41 │ croupier montre  4 │ 14 hold                      │ 14 contre 24 │ VICTOIRE (R = +1)
+  Main 42 │ croupier montre  2 │ 16 hold                      │ 16 contre 26 │ VICTOIRE (R = +1)
+  Main 43 │ croupier montre  8 │ 15 hold                      │ 15 contre 18 │ DÉFAITE (R = -1)
+  Main 44 │ croupier montre  7 │ 12 hit                       │ 21 contre 18 │ VICTOIRE (R = +1)
+  Main 45 │ croupier montre 10 │ 13 hit → 19 hit              │ 23 contre 20 │ DÉFAITE (R = -1)
+  Main 46 │ croupier montre  2 │ 12 hit → 15 hold             │ 15 contre 21 │ DÉFAITE (R = -1)
+  Main 47 │ croupier montre  7 │ 10 hit → 20 hit              │ 30 contre 13 │ DÉFAITE (R = -1)
+  Main 48 │ croupier montre  4 │ 6 hold                       │  6 contre 26 │ VICTOIRE (R = +1)
+  Main 49 │ croupier montre 10 │ (aucune décision)            │ 16 contre 21 │ DÉFAITE
+  Main 50 │ croupier montre 10 │ 13 hold                      │ 13 contre 20 │ DÉFAITE (R = -1)
+  ── 18 V · 1 N · 31 D  · réserve 350  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 2/20 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  8 │ (aucune décision)            │ 21 contre 13 │ VICTOIRE
+  Main  2 │ croupier montre  2 │ 17 hold                      │ 17 contre 23 │ VICTOIRE (R = +1)
+  Main  3 │ croupier montre  7 │ 20 hold                      │ 20 contre 22 │ VICTOIRE (R = +1)
+  Main  4 │ croupier montre  4 │ 16 hold                      │ 16 contre 17 │ DÉFAITE (R = -1)
+  Main  5 │ croupier montre  5 │ 11 hit → 14 hold             │ 14 contre 19 │ DÉFAITE (R = -1)
+  Main  6 │ croupier montre 10 │ 13 hold                      │ 13 contre 20 │ DÉFAITE (R = -1)
+  Main  7 │ croupier montre  2 │ (aucune décision)            │ 21 contre 12 │ VICTOIRE
+  Main  8 │ croupier montre 10 │ 16 hold                      │ 16 contre 20 │ DÉFAITE (R = -1)
+  Main  9 │ croupier montre  6 │ 16 hit → 19 hold             │ 19 contre 19 │ NUL (R = +0)
+  Main 10 │ croupier montre 10 │ 10 hit → 20 hit              │ 29 contre 17 │ DÉFAITE (R = -1)
+  Main 11 │ croupier montre 10 │ 20 hold                      │ 20 contre 17 │ VICTOIRE (R = +1)
+  Main 12 │ croupier montre 10 │ (aucune décision)            │ 18 contre 21 │ DÉFAITE
+  Main 13 │ croupier montre  6 │ 7 hold                       │  7 contre 25 │ VICTOIRE (R = +1)
+  Main 14 │ croupier montre  5 │ 12 hold                      │ 12 contre 25 │ VICTOIRE (R = +1)
+  Main 15 │ croupier montre 10 │ 9 hold                       │  9 contre 20 │ DÉFAITE (R = -1)
+  Main 16 │ croupier montre 10 │ 13 hit → 15 hold             │ 15 contre 18 │ DÉFAITE (R = -1)
+  Main 17 │ croupier montre  3 │ 13 hold                      │ 13 contre 18 │ DÉFAITE (R = -1)
+  Main 18 │ croupier montre 10 │ 8 hold                       │  8 contre 20 │ DÉFAITE (R = -1)
+  Main 19 │ croupier montre 11 │ 19 hit                       │ 29 contre 18 │ DÉFAITE (R = -1)
+  Main 20 │ croupier montre 10 │ 12 hold                      │ 12 contre 20 │ DÉFAITE (R = -1)
+  Main 21 │ croupier montre  2 │ 18 hit                       │ 28 contre  6 │ DÉFAITE (R = -1)
+  Main 22 │ croupier montre  9 │ 20 hold                      │ 20 contre 25 │ VICTOIRE (R = +1)
+  Main 23 │ croupier montre  2 │ 15 hit → 18 hold             │ 18 contre 20 │ DÉFAITE (R = -1)
+  Main 24 │ croupier montre  6 │ 18 hold                      │ 18 contre 17 │ VICTOIRE (R = +1)
+  Main 25 │ croupier montre 10 │ 19 hit → 19 hit              │ 26 contre 14 │ DÉFAITE (R = -1)
+  Main 26 │ croupier montre  9 │ 15 hold                      │ 15 contre 17 │ DÉFAITE (R = -1)
+  Main 27 │ croupier montre  2 │ 20 hold                      │ 20 contre 22 │ VICTOIRE (R = +1)
+  Main 28 │ croupier montre 10 │ 20 hold                      │ 20 contre 17 │ VICTOIRE (R = +1)
+  Main 29 │ croupier montre  4 │ 16 hit → 19 hold             │ 19 contre 17 │ VICTOIRE (R = +1)
+  Main 30 │ croupier montre 11 │ (aucune décision)            │ 16 contre 21 │ DÉFAITE
+  Main 31 │ croupier montre 10 │ 19 hold                      │ 19 contre 20 │ DÉFAITE (R = -1)
+  Main 32 │ croupier montre  6 │ (aucune décision)            │ 21 contre 11 │ VICTOIRE
+  Main 33 │ croupier montre  9 │ 9 hit → 13 hold              │ 13 contre 24 │ VICTOIRE (R = +1)
+  Main 34 │ croupier montre  9 │ 17 hold                      │ 17 contre 23 │ VICTOIRE (R = +1)
+  Main 35 │ croupier montre  2 │ 13 hit → 19 hit              │ 22 contre  7 │ DÉFAITE (R = -1)
+  Main 36 │ croupier montre  4 │ 13 hit → 14 hold             │ 14 contre 19 │ DÉFAITE (R = -1)
+  Main 37 │ croupier montre  3 │ 15 hit                       │ 25 contre 11 │ DÉFAITE (R = -1)
+  Main 38 │ croupier montre  2 │ 5 hold                       │  5 contre 19 │ DÉFAITE (R = -1)
+  Main 39 │ croupier montre 10 │ 12 hold                      │ 12 contre 23 │ VICTOIRE (R = +1)
+  Main 40 │ croupier montre  7 │ 10 hold                      │ 10 contre 26 │ VICTOIRE (R = +1)
+  Main 41 │ croupier montre  3 │ 20 hold                      │ 20 contre 23 │ VICTOIRE (R = +1)
+  Main 42 │ croupier montre  8 │ 17 hit                       │ 21 contre 23 │ VICTOIRE (R = +1)
+  Main 43 │ croupier montre 11 │ 17 hold                      │ 17 contre 23 │ VICTOIRE (R = +1)
+  Main 44 │ croupier montre  6 │ 8 hit → 10 hit → 20 hold     │ 20 contre 24 │ VICTOIRE (R = +1)
+  Main 45 │ croupier montre  4 │ 19 hold                      │ 19 contre 24 │ VICTOIRE (R = +1)
+  Main 46 │ croupier montre 10 │ 12 hold                      │ 12 contre 26 │ VICTOIRE (R = +1)
+  Main 47 │ croupier montre  9 │ 16 hold                      │ 16 contre 20 │ DÉFAITE (R = -1)
+  Main 48 │ croupier montre  5 │ 17 hold                      │ 17 contre 23 │ VICTOIRE (R = +1)
+  Main 49 │ croupier montre  4 │ 11 hold                      │ 11 contre 22 │ VICTOIRE (R = +1)
+  Main 50 │ croupier montre  2 │ 16 hold                      │ 16 contre 20 │ DÉFAITE (R = -1)
+  ── 25 V · 1 N · 24 D  · réserve 1050  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 3/20 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  4 │ 15 hit                       │ 23 contre 14 │ DÉFAITE (R = -1)
+  Main  2 │ croupier montre 11 │ 15 hold                      │ 15 contre 19 │ DÉFAITE (R = -1)
+  Main  3 │ croupier montre 10 │ 15 hit → 18 hold             │ 18 contre 23 │ VICTOIRE (R = +1)
+  Main  4 │ croupier montre  2 │ 16 hit → 16 hold             │ 16 contre 20 │ DÉFAITE (R = -1)
+  Main  5 │ croupier montre 11 │ 8 hit → 18 hit               │ 28 contre 13 │ DÉFAITE (R = -1)
+  Main  6 │ croupier montre 10 │ 9 hold                       │  9 contre 18 │ DÉFAITE (R = -1)
+  Main  7 │ croupier montre  6 │ 17 hit → 17 hold             │ 17 contre 25 │ VICTOIRE (R = +1)
+  Main  8 │ croupier montre  3 │ 13 hit                       │ 22 contre  5 │ DÉFAITE (R = -1)
+  Main  9 │ croupier montre  5 │ 18 hit                       │ 21 contre 19 │ VICTOIRE (R = +1)
+  Main 10 │ croupier montre  2 │ 14 hold                      │ 14 contre 18 │ DÉFAITE (R = -1)
+  Main 11 │ croupier montre  9 │ (aucune décision)            │ 21 contre 18 │ VICTOIRE
+  Main 12 │ croupier montre 10 │ 13 hold                      │ 13 contre 20 │ DÉFAITE (R = -1)
+  Main 13 │ croupier montre 10 │ 20 hold                      │ 20 contre 20 │ NUL (R = +0)
+  Main 14 │ croupier montre  8 │ 11 hit                       │ 21 contre 23 │ VICTOIRE (R = +1)
+  Main 15 │ croupier montre 10 │ 13 hold                      │ 13 contre 17 │ DÉFAITE (R = -1)
+  Main 16 │ croupier montre  7 │ (aucune décision)            │ 21 contre 10 │ VICTOIRE
+  Main 17 │ croupier montre  6 │ 20 hold                      │ 20 contre 23 │ VICTOIRE (R = +1)
+  Main 18 │ croupier montre  5 │ 4 hit → 11 hold              │ 11 contre 20 │ DÉFAITE (R = -1)
+  Main 19 │ croupier montre  4 │ 17 hit → 19 hold             │ 19 contre 19 │ NUL (R = +0)
+  Main 20 │ croupier montre 10 │ 16 hit                       │ 25 contre 17 │ DÉFAITE (R = -1)
+  Main 21 │ croupier montre 11 │ 14 hold                      │ 14 contre 19 │ DÉFAITE (R = -1)
+  Main 22 │ croupier montre  3 │ 18 hit → 20 hold             │ 20 contre 18 │ VICTOIRE (R = +1)
+  Main 23 │ croupier montre  4 │ 19 hold                      │ 19 contre 21 │ DÉFAITE (R = -1)
+  Main 24 │ croupier montre 10 │ 20 hold                      │ 20 contre 23 │ VICTOIRE (R = +1)
+  Main 25 │ croupier montre 11 │ 16 hold                      │ 16 contre 21 │ DÉFAITE (R = -1)
+  Main 26 │ croupier montre 10 │ 18 hold                      │ 18 contre 17 │ VICTOIRE (R = +1)
+  Main 27 │ croupier montre  8 │ 18 hold                      │ 18 contre 18 │ NUL (R = +0)
+  Main 28 │ croupier montre  3 │ 17 hold                      │ 17 contre 20 │ DÉFAITE (R = -1)
+  Main 29 │ croupier montre  2 │ 14 hold                      │ 14 contre 22 │ VICTOIRE (R = +1)
+  Main 30 │ croupier montre 10 │ (aucune décision)            │ 16 contre 21 │ DÉFAITE
+  Main 31 │ croupier montre 10 │ 13 hold                      │ 13 contre 25 │ VICTOIRE (R = +1)
+  Main 32 │ croupier montre  9 │ 13 hold                      │ 13 contre 17 │ DÉFAITE (R = -1)
+  Main 33 │ croupier montre 10 │ 19 hit → 13 hold             │ 13 contre 20 │ DÉFAITE (R = -1)
+  Main 34 │ croupier montre 10 │ 10 hold                      │ 10 contre 20 │ DÉFAITE (R = -1)
+  Main 35 │ croupier montre  6 │ 8 hit → 13 hold              │ 13 contre 22 │ VICTOIRE (R = +1)
+  Main 36 │ croupier montre  4 │ 13 hit                       │ 23 contre  6 │ DÉFAITE (R = -1)
+  Main 37 │ croupier montre  7 │ 7 hit → 16 hit               │ 24 contre 17 │ DÉFAITE (R = -1)
+  Main 38 │ croupier montre 11 │ 20 hit                       │ 30 contre 15 │ DÉFAITE (R = -1)
+  Main 39 │ croupier montre  5 │ 17 hold                      │ 17 contre 17 │ NUL (R = +0)
+  Main 40 │ croupier montre 10 │ 19 hold                      │ 19 contre 22 │ VICTOIRE (R = +1)
+  Main 41 │ croupier montre  4 │ 12 hit → 19 hold             │ 19 contre 24 │ VICTOIRE (R = +1)
+  Main 42 │ croupier montre  5 │ 20 hit                       │ 30 contre  7 │ DÉFAITE (R = -1)
+  Main 43 │ croupier montre 10 │ (aucune décision)            │ 21 contre 20 │ VICTOIRE
+  Main 44 │ croupier montre  4 │ 16 hit                       │ 25 contre 14 │ DÉFAITE (R = -1)
+  Main 45 │ croupier montre  5 │ 15 hit → 17 hold             │ 17 contre 22 │ VICTOIRE (R = +1)
+  Main 46 │ croupier montre 11 │ (aucune décision)            │ 20 contre 21 │ DÉFAITE
+  Main 47 │ croupier montre  7 │ 8 hold                       │  8 contre 17 │ DÉFAITE (R = -1)
+  Main 48 │ croupier montre 10 │ 9 hit → 12 hold              │ 12 contre 24 │ VICTOIRE (R = +1)
+  Main 49 │ croupier montre  3 │ 17 hit → 19 hold             │ 19 contre 17 │ VICTOIRE (R = +1)
+  Main 50 │ croupier montre  7 │ 17 hold                      │ 17 contre 17 │ NUL (R = +0)
+  ── 19 V · 5 N · 26 D  · réserve 650  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 4/20 · epsilon = 0.25 ══
+  Main  1 │ croupier montre 10 │ 20 hold                      │ 20 contre 24 │ VICTOIRE (R = +1)
+  Main  2 │ croupier montre 11 │ 13 hit                       │ 23 contre 14 │ DÉFAITE (R = -1)
+  Main  3 │ croupier montre  9 │ 13 hit                       │ 21 contre 19 │ VICTOIRE (R = +1)
+  Main  4 │ croupier montre  3 │ 12 hit → 20 hold             │ 20 contre 25 │ VICTOIRE (R = +1)
+  Main  5 │ croupier montre  7 │ 18 hold                      │ 18 contre 17 │ VICTOIRE (R = +1)
+  Main  6 │ croupier montre  8 │ 17 hit                       │ 27 contre 12 │ DÉFAITE (R = -1)
+  Main  7 │ croupier montre  4 │ 6 hold                       │  6 contre 17 │ DÉFAITE (R = -1)
+  Main  8 │ croupier montre  9 │ 14 hit → 15 hit → 19 hold    │ 19 contre 17 │ VICTOIRE (R = +1)
+  Main  9 │ croupier montre  4 │ 15 hold                      │ 15 contre 17 │ DÉFAITE (R = -1)
+  Main 10 │ croupier montre 10 │ 19 hold                      │ 19 contre 17 │ VICTOIRE (R = +1)
+  Main 11 │ croupier montre  8 │ 19 hit                       │ 29 contre 18 │ DÉFAITE (R = -1)
+  Main 12 │ croupier montre  7 │ 16 hold                      │ 16 contre 17 │ DÉFAITE (R = -1)
+  Main 13 │ croupier montre  3 │ 16 hold                      │ 16 contre 20 │ DÉFAITE (R = -1)
+  Main 14 │ croupier montre  5 │ 6 hold                       │  6 contre 22 │ VICTOIRE (R = +1)
+  Main 15 │ croupier montre 10 │ 7 hold                       │  7 contre 20 │ DÉFAITE (R = -1)
+  Main 16 │ croupier montre  7 │ 14 hit                       │ 24 contre 16 │ DÉFAITE (R = -1)
+  Main 17 │ croupier montre 10 │ 20 hit                       │ 30 contre 12 │ DÉFAITE (R = -1)
+  Main 18 │ croupier montre  4 │ 20 hit → 18 hold             │ 18 contre 18 │ NUL (R = +0)
+  Main 19 │ croupier montre 10 │ 9 hold                       │  9 contre 21 │ DÉFAITE (R = -1)
+  Main 20 │ croupier montre  3 │ 20 hit                       │ 27 contre 11 │ DÉFAITE (R = -1)
+  Main 21 │ croupier montre  6 │ 16 hold                      │ 16 contre 23 │ VICTOIRE (R = +1)
+  Main 22 │ croupier montre  6 │ 20 hold                      │ 20 contre 23 │ VICTOIRE (R = +1)
+  Main 23 │ croupier montre  5 │ 10 hold                      │ 10 contre 22 │ VICTOIRE (R = +1)
+  Main 24 │ croupier montre  6 │ 12 hit → 13 hold             │ 13 contre 19 │ DÉFAITE (R = -1)
+  Main 25 │ croupier montre 11 │ 14 hit → 19 hold             │ 19 contre 17 │ VICTOIRE (R = +1)
+  Main 26 │ croupier montre 10 │ 9 hit → 17 hold              │ 17 contre 17 │ NUL (R = +0)
+  Main 27 │ croupier montre 10 │ 19 hold                      │ 19 contre 18 │ VICTOIRE (R = +1)
+  Main 28 │ croupier montre  2 │ 12 hold                      │ 12 contre 21 │ DÉFAITE (R = -1)
+  Main 29 │ croupier montre 11 │ (aucune décision)            │  8 contre 21 │ DÉFAITE
+  Main 30 │ croupier montre  7 │ 15 hold                      │ 15 contre 17 │ DÉFAITE (R = -1)
+  Main 31 │ croupier montre  8 │ (aucune décision)            │ 21 contre 10 │ VICTOIRE
+  Main 32 │ croupier montre  4 │ 14 hit → 16 hit              │ 23 contre 10 │ DÉFAITE (R = -1)
+  Main 33 │ croupier montre  3 │ 15 hold                      │ 15 contre 19 │ DÉFAITE (R = -1)
+  Main 34 │ croupier montre 10 │ 15 hit                       │ 23 contre 15 │ DÉFAITE (R = -1)
+  Main 35 │ croupier montre  4 │ 19 hit                       │ 26 contre  7 │ DÉFAITE (R = -1)
+  Main 36 │ croupier montre 10 │ 16 hold                      │ 16 contre 20 │ DÉFAITE (R = -1)
+  Main 37 │ croupier montre 10 │ 20 hold                      │ 20 contre 21 │ DÉFAITE (R = -1)
+  Main 38 │ croupier montre  6 │ 12 hit → 19 hit              │ 21 contre 22 │ VICTOIRE (R = +1)
+  Main 39 │ croupier montre 10 │ 16 hit                       │ 24 contre 15 │ DÉFAITE (R = -1)
+  Main 40 │ croupier montre  4 │ 14 hit → 13 hold             │ 13 contre 18 │ DÉFAITE (R = -1)
+  Main 41 │ croupier montre 10 │ (aucune décision)            │ 16 contre 21 │ DÉFAITE
+  Main 42 │ croupier montre 10 │ 18 hold                      │ 18 contre 21 │ DÉFAITE (R = -1)
+  Main 43 │ croupier montre  9 │ 13 hit → 12 hit → 20 hold    │ 20 contre 26 │ VICTOIRE (R = +1)
+  Main 44 │ croupier montre 10 │ 14 hold                      │ 14 contre 20 │ DÉFAITE (R = -1)
+  Main 45 │ croupier montre 11 │ 16 hit → 19 hold             │ 19 contre 18 │ VICTOIRE (R = +1)
+  Main 46 │ croupier montre  5 │ 15 hit                       │ 25 contre 14 │ DÉFAITE (R = -1)
+  Main 47 │ croupier montre 10 │ 12 hold                      │ 12 contre 18 │ DÉFAITE (R = -1)
+  Main 48 │ croupier montre 10 │ 17 hold                      │ 17 contre 20 │ DÉFAITE (R = -1)
+  Main 49 │ croupier montre  5 │ 11 hit                       │ 21 contre 22 │ VICTOIRE (R = +1)
+  Main 50 │ croupier montre 11 │ 18 hold                      │ 18 contre 18 │ NUL (R = +0)
+  ── 17 V · 3 N · 30 D  · réserve 350  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 5/20 · epsilon = 0.25 ══
+  Main  1 │ croupier montre 10 │ 16 hit                       │ 26 contre 13 │ DÉFAITE (R = -1)
+  Main  2 │ croupier montre  7 │ 10 hold                      │ 10 contre 21 │ DÉFAITE (R = -1)
+  Main  3 │ croupier montre  6 │ 20 hold                      │ 20 contre 26 │ VICTOIRE (R = +1)
+  Main  4 │ croupier montre  5 │ 20 hold                      │ 20 contre 19 │ VICTOIRE (R = +1)
+  Main  5 │ croupier montre 10 │ 13 hold                      │ 13 contre 20 │ DÉFAITE (R = -1)
+  Main  6 │ croupier montre  3 │ 18 hit                       │ 22 contre 14 │ DÉFAITE (R = -1)
+  Main  7 │ croupier montre  5 │ 9 hold                       │  9 contre 21 │ DÉFAITE (R = -1)
+  Main  8 │ croupier montre  8 │ 13 hit → 20 hit → 20 hit     │ 30 contre 13 │ DÉFAITE (R = -1)
+  Main  9 │ croupier montre  3 │ 15 hold                      │ 15 contre 18 │ DÉFAITE (R = -1)
+  Main 10 │ croupier montre 10 │ 12 hold                      │ 12 contre 23 │ VICTOIRE (R = +1)
+  Main 11 │ croupier montre 10 │ 20 hold                      │ 20 contre 17 │ VICTOIRE (R = +1)
+  Main 12 │ croupier montre 10 │ 20 hold                      │ 20 contre 20 │ NUL (R = +0)
+  Main 13 │ croupier montre  2 │ 12 hold                      │ 12 contre 17 │ DÉFAITE (R = -1)
+  Main 14 │ croupier montre  4 │ 13 hit → 14 hold             │ 14 contre 22 │ VICTOIRE (R = +1)
+  Main 15 │ croupier montre  6 │ 12 hit → 14 hold             │ 14 contre 22 │ VICTOIRE (R = +1)
+  Main 16 │ croupier montre  9 │ 14 hit                       │ 24 contre 19 │ DÉFAITE (R = -1)
+  Main 17 │ croupier montre  9 │ 8 hit → 16 hold              │ 16 contre 24 │ VICTOIRE (R = +1)
+  Main 18 │ croupier montre 10 │ 17 hit                       │ 24 contre 20 │ DÉFAITE (R = -1)
+  Main 19 │ croupier montre  5 │ 14 hit                       │ 24 contre 15 │ DÉFAITE (R = -1)
+  Main 20 │ croupier montre  4 │ 13 hit → 16 hit              │ 24 contre 15 │ DÉFAITE (R = -1)
+  Main 21 │ croupier montre 10 │ (aucune décision)            │ 12 contre 21 │ DÉFAITE
+  Main 22 │ croupier montre  5 │ 12 hold                      │ 12 contre 18 │ DÉFAITE (R = -1)
+  Main 23 │ croupier montre  4 │ 15 hit                       │ 25 contre 14 │ DÉFAITE (R = -1)
+  Main 24 │ croupier montre  4 │ 20 hit                       │ 21 contre 21 │ NUL (R = +0)
+  Main 25 │ croupier montre  6 │ 15 hit → 17 hold             │ 17 contre 18 │ DÉFAITE (R = -1)
+  Main 26 │ croupier montre 10 │ 11 hit → 18 hold             │ 18 contre 20 │ DÉFAITE (R = -1)
+  Main 27 │ croupier montre  5 │ 14 hold                      │ 14 contre 24 │ VICTOIRE (R = +1)
+  Main 28 │ croupier montre  7 │ 12 hit                       │ 22 contre 17 │ DÉFAITE (R = -1)
+  Main 29 │ croupier montre  3 │ (aucune décision)            │ 21 contre  7 │ VICTOIRE
+  Main 30 │ croupier montre 10 │ (aucune décision)            │ 21 contre 13 │ VICTOIRE
+  Main 31 │ croupier montre 11 │ 12 hold                      │ 12 contre 17 │ DÉFAITE (R = -1)
+  Main 32 │ croupier montre  3 │ 16 hold                      │ 16 contre 19 │ DÉFAITE (R = -1)
+  Main 33 │ croupier montre  8 │ 18 hold                      │ 18 contre 23 │ VICTOIRE (R = +1)
+  Main 34 │ croupier montre  9 │ 10 hit → 20 hold             │ 20 contre 23 │ VICTOIRE (R = +1)
+  Main 35 │ croupier montre  7 │ 6 hold                       │  6 contre 17 │ DÉFAITE (R = -1)
+  Main 36 │ croupier montre  6 │ 10 hold                      │ 10 contre 25 │ VICTOIRE (R = +1)
+  Main 37 │ croupier montre 10 │ 16 hit → 19 hold             │ 19 contre 20 │ DÉFAITE (R = -1)
+  Main 38 │ croupier montre  9 │ 19 hold                      │ 19 contre 21 │ DÉFAITE (R = -1)
+  Main 39 │ croupier montre  8 │ 19 hold                      │ 19 contre 18 │ VICTOIRE (R = +1)
+  Main 40 │ croupier montre 10 │ (aucune décision)            │ 21 contre 18 │ VICTOIRE
+  Main 41 │ croupier montre  6 │ 13 hold                      │ 13 contre 23 │ VICTOIRE (R = +1)
+  Main 42 │ croupier montre  8 │ (aucune décision)            │ 21 contre 18 │ VICTOIRE
+  Main 43 │ croupier montre  4 │ 15 hit → 12 hit → 17 hold    │ 17 contre 18 │ DÉFAITE (R = -1)
+  Main 44 │ croupier montre  7 │ 18 hold                      │ 18 contre 17 │ VICTOIRE (R = +1)
+  Main 45 │ croupier montre 11 │ 16 hit → 16 hit              │ 26 contre 12 │ DÉFAITE (R = -1)
+  Main 46 │ croupier montre  9 │ 15 hit                       │ 24 contre 18 │ DÉFAITE (R = -1)
+  Main 47 │ croupier montre  6 │ 12 hit                       │ 22 contre 13 │ DÉFAITE (R = -1)
+  Main 48 │ croupier montre  8 │ 15 hit → 18 hit              │ 26 contre 18 │ DÉFAITE (R = -1)
+  Main 49 │ croupier montre  4 │ 16 hold                      │ 16 contre 19 │ DÉFAITE (R = -1)
+  Main 50 │ croupier montre 10 │ 12 hold                      │ 12 contre 20 │ DÉFAITE (R = -1)
+  ── 18 V · 2 N · 30 D  · réserve 400  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 6/20 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  4 │ 7 hit → 17 hold              │ 17 contre 18 │ DÉFAITE (R = -1)
+  Main  2 │ croupier montre  3 │ 15 hold                      │ 15 contre 23 │ VICTOIRE (R = +1)
+  Main  3 │ croupier montre  7 │ 19 hit                       │ 21 contre 20 │ VICTOIRE (R = +1)
+  Main  4 │ croupier montre 10 │ 14 hit                       │ 24 contre 13 │ DÉFAITE (R = -1)
+  Main  5 │ croupier montre  9 │ (aucune décision)            │ 21 contre 19 │ VICTOIRE
+  Main  6 │ croupier montre  8 │ 18 hold                      │ 18 contre 18 │ NUL (R = +0)
+  Main  7 │ croupier montre  9 │ 19 hit                       │ 24 contre 20 │ DÉFAITE (R = -1)
+  Main  8 │ croupier montre 10 │ 12 hold                      │ 12 contre 17 │ DÉFAITE (R = -1)
+  Main  9 │ croupier montre  3 │ 20 hold                      │ 20 contre 17 │ VICTOIRE (R = +1)
+  Main 10 │ croupier montre 11 │ 14 hit                       │ 24 contre 20 │ DÉFAITE (R = -1)
+  Main 11 │ croupier montre  4 │ 16 hit                       │ 26 contre 14 │ DÉFAITE (R = -1)
+  Main 12 │ croupier montre  3 │ 10 hit → 17 hit              │ 24 contre 13 │ DÉFAITE (R = -1)
+  Main 13 │ croupier montre 10 │ 14 hold                      │ 14 contre 19 │ DÉFAITE (R = -1)
+  Main 14 │ croupier montre  9 │ 6 hold                       │  6 contre 19 │ DÉFAITE (R = -1)
+  Main 15 │ croupier montre  2 │ 20 hold                      │ 20 contre 19 │ VICTOIRE (R = +1)
+  Main 16 │ croupier montre  8 │ 15 hold                      │ 15 contre 19 │ DÉFAITE (R = -1)
+  Main 17 │ croupier montre  7 │ 15 hold                      │ 15 contre 19 │ DÉFAITE (R = -1)
+  Main 18 │ croupier montre  2 │ 13 hold                      │ 13 contre 18 │ DÉFAITE (R = -1)
+  Main 19 │ croupier montre  9 │ 20 hold                      │ 20 contre 17 │ VICTOIRE (R = +1)
+  Main 20 │ croupier montre  4 │ 13 hit                       │ 21 contre 19 │ VICTOIRE (R = +1)
+  Main 21 │ croupier montre 11 │ 13 hold                      │ 13 contre 18 │ DÉFAITE (R = -1)
+  Main 22 │ croupier montre 11 │ 20 hold                      │ 20 contre 17 │ VICTOIRE (R = +1)
+  Main 23 │ croupier montre 10 │ 12 hold                      │ 12 contre 18 │ DÉFAITE (R = -1)
+  Main 24 │ croupier montre  6 │ 19 hit                       │ 29 contre 13 │ DÉFAITE (R = -1)
+  Main 25 │ croupier montre  9 │ 16 hold                      │ 16 contre 17 │ DÉFAITE (R = -1)
+  Main 26 │ croupier montre 10 │ 8 hit → 10 hit → 13 hold     │ 13 contre 20 │ DÉFAITE (R = -1)
+  Main 27 │ croupier montre 10 │ 19 hold                      │ 19 contre 24 │ VICTOIRE (R = +1)
+  Main 28 │ croupier montre 10 │ 14 hold                      │ 14 contre 23 │ VICTOIRE (R = +1)
+  Main 29 │ croupier montre 10 │ 16 hold                      │ 16 contre 17 │ DÉFAITE (R = -1)
+  Main 30 │ croupier montre  8 │ 17 hit                       │ 26 contre 18 │ DÉFAITE (R = -1)
+  Main 31 │ croupier montre  6 │ 16 hit                       │ 26 contre 12 │ DÉFAITE (R = -1)
+  Main 32 │ croupier montre 10 │ 14 hold                      │ 14 contre 17 │ DÉFAITE (R = -1)
+  Main 33 │ croupier montre  3 │ 13 hit → 16 hit              │ 26 contre  7 │ DÉFAITE (R = -1)
+  Main 34 │ croupier montre  8 │ 18 hit → 17 hold             │ 17 contre 18 │ DÉFAITE (R = -1)
+  Main 35 │ croupier montre  5 │ 12 hold                      │ 12 contre 21 │ DÉFAITE (R = -1)
+  Main 36 │ croupier montre 10 │ 14 hold                      │ 14 contre 20 │ DÉFAITE (R = -1)
+  Main 37 │ croupier montre  7 │ 13 hit → 15 hold             │ 15 contre 23 │ VICTOIRE (R = +1)
+  Main 38 │ croupier montre  4 │ 15 hold                      │ 15 contre 19 │ DÉFAITE (R = -1)
+  Main 39 │ croupier montre 10 │ 13 hold                      │ 13 contre 20 │ DÉFAITE (R = -1)
+  Main 40 │ croupier montre 10 │ 13 hold                      │ 13 contre 18 │ DÉFAITE (R = -1)
+  Main 41 │ croupier montre  3 │ 16 hit → 12 hit              │ 22 contre  9 │ DÉFAITE (R = -1)
+  Main 42 │ croupier montre  8 │ 14 hit                       │ 24 contre 10 │ DÉFAITE (R = -1)
+  Main 43 │ croupier montre  9 │ 20 hold                      │ 20 contre 24 │ VICTOIRE (R = +1)
+  Main 44 │ croupier montre 11 │ 10 hold                      │ 10 contre 20 │ DÉFAITE (R = -1)
+  Main 45 │ croupier montre 10 │ 15 hit                       │ 24 contre 12 │ DÉFAITE (R = -1)
+  ── 12 V · 1 N · 32 D  · réserve 0  · fin : ruin
+
+══ ENTRAÎNEMENT · séance 7/20 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  5 │ 15 hold                      │ 15 contre 17 │ DÉFAITE (R = -1)
+  Main  2 │ croupier montre  8 │ 20 hit                       │ 23 contre 14 │ DÉFAITE (R = -1)
+  Main  3 │ croupier montre  2 │ 12 hold                      │ 12 contre 20 │ DÉFAITE (R = -1)
+  Main  4 │ croupier montre  5 │ 19 hit → 19 hit              │ 24 contre 15 │ DÉFAITE (R = -1)
+  Main  5 │ croupier montre  9 │ 20 hold                      │ 20 contre 18 │ VICTOIRE (R = +1)
+  Main  6 │ croupier montre 10 │ 12 hold                      │ 12 contre 23 │ VICTOIRE (R = +1)
+  Main  7 │ croupier montre  4 │ 13 hit                       │ 23 contre 14 │ DÉFAITE (R = -1)
+  Main  8 │ croupier montre  6 │ 19 hit                       │ 22 contre 17 │ DÉFAITE (R = -1)
+  Main  9 │ croupier montre  8 │ 11 hit → 18 hit              │ 24 contre 17 │ DÉFAITE (R = -1)
+  Main 10 │ croupier montre  2 │ 18 hit                       │ 28 contre 13 │ DÉFAITE (R = -1)
+  Main 11 │ croupier montre 10 │ 15 hit → 20 hold             │ 20 contre 17 │ VICTOIRE (R = +1)
+  Main 12 │ croupier montre 10 │ 14 hold                      │ 14 contre 20 │ DÉFAITE (R = -1)
+  Main 13 │ croupier montre  8 │ 19 hold                      │ 19 contre 17 │ VICTOIRE (R = +1)
+  Main 14 │ croupier montre  6 │ 9 hold                       │  9 contre 19 │ DÉFAITE (R = -1)
+  Main 15 │ croupier montre  2 │ 9 hit → 16 hit               │ 26 contre 13 │ DÉFAITE (R = -1)
+  Main 16 │ croupier montre  9 │ 17 hold                      │ 17 contre 18 │ DÉFAITE (R = -1)
+  Main 17 │ croupier montre  6 │ 19 hold                      │ 19 contre 19 │ NUL (R = +0)
+  Main 18 │ croupier montre  2 │ 15 hold                      │ 15 contre 23 │ VICTOIRE (R = +1)
+  Main 19 │ croupier montre 11 │ (aucune décision)            │ 21 contre 20 │ VICTOIRE
+  Main 20 │ croupier montre  8 │ 16 hit                       │ 26 contre 18 │ DÉFAITE (R = -1)
+  Main 21 │ croupier montre  2 │ 16 hold                      │ 16 contre 23 │ VICTOIRE (R = +1)
+  Main 22 │ croupier montre  4 │ 15 hold                      │ 15 contre 21 │ DÉFAITE (R = -1)
+  Main 23 │ croupier montre 10 │ 20 hold                      │ 20 contre 18 │ VICTOIRE (R = +1)
+  Main 24 │ croupier montre  5 │ 16 hit                       │ 26 contre 15 │ DÉFAITE (R = -1)
+  Main 25 │ croupier montre  5 │ 12 hit → 19 hold             │ 19 contre 17 │ VICTOIRE (R = +1)
+  Main 26 │ croupier montre  8 │ 17 hold                      │ 17 contre 19 │ DÉFAITE (R = -1)
+  Main 27 │ croupier montre  4 │ 13 hit → 19 hold             │ 19 contre 22 │ VICTOIRE (R = +1)
+  Main 28 │ croupier montre  9 │ 12 hit → 16 hit              │ 26 contre 11 │ DÉFAITE (R = -1)
+  Main 29 │ croupier montre 11 │ 12 hit                       │ 22 contre 18 │ DÉFAITE (R = -1)
+  Main 30 │ croupier montre  8 │ 14 hit → 17 hold             │ 17 contre 17 │ NUL (R = +0)
+  Main 31 │ croupier montre 10 │ 12 hold                      │ 12 contre 20 │ DÉFAITE (R = -1)
+  Main 32 │ croupier montre  6 │ 19 hold                      │ 19 contre 20 │ DÉFAITE (R = -1)
+  Main 33 │ croupier montre  7 │ (aucune décision)            │ 21 contre 18 │ VICTOIRE
+  Main 34 │ croupier montre  8 │ 7 hold                       │  7 contre 26 │ VICTOIRE (R = +1)
+  Main 35 │ croupier montre  4 │ 12 hold                      │ 12 contre 24 │ VICTOIRE (R = +1)
+  Main 36 │ croupier montre  7 │ 13 hit → 15 hit              │ 21 contre 19 │ VICTOIRE (R = +1)
+  Main 37 │ croupier montre  8 │ 9 hold                       │  9 contre 19 │ DÉFAITE (R = -1)
+  Main 38 │ croupier montre 10 │ 15 hit                       │ 24 contre 20 │ DÉFAITE (R = -1)
+  Main 39 │ croupier montre  3 │ 13 hit → 15 hold             │ 15 contre 22 │ VICTOIRE (R = +1)
+  Main 40 │ croupier montre 10 │ 11 hold                      │ 11 contre 20 │ DÉFAITE (R = -1)
+  Main 41 │ croupier montre  5 │ (aucune décision)            │ 21 contre 15 │ VICTOIRE
+  Main 42 │ croupier montre 10 │ 18 hold                      │ 18 contre 20 │ DÉFAITE (R = -1)
+  Main 43 │ croupier montre 10 │ 13 hold                      │ 13 contre 20 │ DÉFAITE (R = -1)
+  Main 44 │ croupier montre  5 │ 17 hold                      │ 17 contre 26 │ VICTOIRE (R = +1)
+  Main 45 │ croupier montre 10 │ 16 hit → 19 hit              │ 23 contre 15 │ DÉFAITE (R = -1)
+  Main 46 │ croupier montre  5 │ 18 hit                       │ 28 contre 12 │ DÉFAITE (R = -1)
+  Main 47 │ croupier montre  3 │ 18 hold                      │ 18 contre 22 │ VICTOIRE (R = +1)
+  Main 48 │ croupier montre  2 │ 19 hold                      │ 19 contre 22 │ VICTOIRE (R = +1)
+  Main 49 │ croupier montre  9 │ 11 hold                      │ 11 contre 24 │ VICTOIRE (R = +1)
+  Main 50 │ croupier montre 11 │ 18 hit                       │ 28 contre 17 │ DÉFAITE (R = -1)
+  ── 20 V · 2 N · 28 D  · réserve 600  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 8/20 · epsilon = 0.25 ══
+  Main  1 │ croupier montre 10 │ 14 hold                      │ 14 contre 26 │ VICTOIRE (R = +1)
+  Main  2 │ croupier montre 10 │ 14 hold                      │ 14 contre 19 │ DÉFAITE (R = -1)
+  Main  3 │ croupier montre 10 │ 19 hold                      │ 19 contre 20 │ DÉFAITE (R = -1)
+  Main  4 │ croupier montre 10 │ 14 hold                      │ 14 contre 19 │ DÉFAITE (R = -1)
+  Main  5 │ croupier montre  5 │ 8 hit → 18 hold              │ 18 contre 21 │ DÉFAITE (R = -1)
+  Main  6 │ croupier montre  4 │ 20 hit                       │ 30 contre 12 │ DÉFAITE (R = -1)
+  Main  7 │ croupier montre  2 │ 11 hit → 18 hold             │ 18 contre 17 │ VICTOIRE (R = +1)
+  Main  8 │ croupier montre 10 │ 10 hold                      │ 10 contre 20 │ DÉFAITE (R = -1)
+  Main  9 │ croupier montre 11 │ 18 hold                      │ 18 contre 17 │ VICTOIRE (R = +1)
+  Main 10 │ croupier montre 11 │ (aucune décision)            │ 18 contre 21 │ DÉFAITE
+  Main 11 │ croupier montre  4 │ 9 hit → 19 hold              │ 19 contre 19 │ NUL (R = +0)
+  Main 12 │ croupier montre  5 │ 18 hit                       │ 28 contre 14 │ DÉFAITE (R = -1)
+  Main 13 │ croupier montre  5 │ 16 hit                       │ 26 contre 12 │ DÉFAITE (R = -1)
+  Main 14 │ croupier montre  2 │ 14 hit                       │ 24 contre 10 │ DÉFAITE (R = -1)
+  Main 15 │ croupier montre  3 │ 13 hit → 15 hold             │ 15 contre 18 │ DÉFAITE (R = -1)
+  Main 16 │ croupier montre 10 │ 18 hit → 17 hold             │ 17 contre 20 │ DÉFAITE (R = -1)
+  Main 17 │ croupier montre  3 │ 14 hold                      │ 14 contre 23 │ VICTOIRE (R = +1)
+  Main 18 │ croupier montre  2 │ 12 hold                      │ 12 contre 23 │ VICTOIRE (R = +1)
+  Main 19 │ croupier montre 10 │ 18 hold                      │ 18 contre 23 │ VICTOIRE (R = +1)
+  Main 20 │ croupier montre  4 │ 15 hold                      │ 15 contre 20 │ DÉFAITE (R = -1)
+  Main 21 │ croupier montre  2 │ 18 hold                      │ 18 contre 26 │ VICTOIRE (R = +1)
+  Main 22 │ croupier montre  4 │ 20 hold                      │ 20 contre 20 │ NUL (R = +0)
+  Main 23 │ croupier montre 10 │ 15 hit                       │ 25 contre 16 │ DÉFAITE (R = -1)
+  Main 24 │ croupier montre 10 │ 14 hold                      │ 14 contre 17 │ DÉFAITE (R = -1)
+  Main 25 │ croupier montre  2 │ 15 hold                      │ 15 contre 25 │ VICTOIRE (R = +1)
+  Main 26 │ croupier montre 10 │ 19 hit → 13 hit              │ 21 contre 18 │ VICTOIRE (R = +1)
+  Main 27 │ croupier montre  7 │ 17 hit → 20 hold             │ 20 contre 23 │ VICTOIRE (R = +1)
+  Main 28 │ croupier montre  4 │ 5 hit → 15 hit               │ 22 contre  9 │ DÉFAITE (R = -1)
+  Main 29 │ croupier montre 10 │ 12 hold                      │ 12 contre 19 │ DÉFAITE (R = -1)
+  Main 30 │ croupier montre  5 │ 16 hit                       │ 23 contre 16 │ DÉFAITE (R = -1)
+  Main 31 │ croupier montre  9 │ 8 hit → 18 hit               │ 28 contre 19 │ DÉFAITE (R = -1)
+  Main 32 │ croupier montre 10 │ 12 hold                      │ 12 contre 26 │ VICTOIRE (R = +1)
+  Main 33 │ croupier montre  2 │ (aucune décision)            │ 21 contre  7 │ VICTOIRE
+  Main 34 │ croupier montre  4 │ 18 hit → 18 hold             │ 18 contre 24 │ VICTOIRE (R = +1)
+  Main 35 │ croupier montre 10 │ 14 hold                      │ 14 contre 20 │ DÉFAITE (R = -1)
+  Main 36 │ croupier montre  3 │ 17 hit                       │ 25 contre 11 │ DÉFAITE (R = -1)
+  Main 37 │ croupier montre  3 │ 20 hold                      │ 20 contre 20 │ NUL (R = +0)
+  Main 38 │ croupier montre 10 │ 15 hit                       │ 25 contre 20 │ DÉFAITE (R = -1)
+  Main 39 │ croupier montre  5 │ 20 hit                       │ 26 contre 16 │ DÉFAITE (R = -1)
+  Main 40 │ croupier montre  6 │ 17 hit                       │ 21 contre 26 │ VICTOIRE (R = +1)
+  Main 41 │ croupier montre  8 │ (aucune décision)            │ 21 contre 12 │ VICTOIRE
+  Main 42 │ croupier montre  3 │ 18 hold                      │ 18 contre 24 │ VICTOIRE (R = +1)
+  Main 43 │ croupier montre 10 │ 20 hold                      │ 20 contre 18 │ VICTOIRE (R = +1)
+  Main 44 │ croupier montre 11 │ 15 hit                       │ 25 contre 17 │ DÉFAITE (R = -1)
+  Main 45 │ croupier montre 10 │ 14 hit → 18 hold             │ 18 contre 18 │ NUL (R = +0)
+  Main 46 │ croupier montre  4 │ 20 hold                      │ 20 contre 17 │ VICTOIRE (R = +1)
+  Main 47 │ croupier montre  8 │ 12 hold                      │ 12 contre 21 │ DÉFAITE (R = -1)
+  Main 48 │ croupier montre  2 │ 12 hold                      │ 12 contre 21 │ DÉFAITE (R = -1)
+  Main 49 │ croupier montre 10 │ 11 hold                      │ 11 contre 20 │ DÉFAITE (R = -1)
+  Main 50 │ croupier montre 11 │ (aucune décision)            │ 12 contre 21 │ DÉFAITE
+  ── 18 V · 4 N · 28 D  · réserve 500  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 9/20 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  5 │ 20 hold                      │ 20 contre 23 │ VICTOIRE (R = +1)
+  Main  2 │ croupier montre 11 │ 13 hit → 19 hold             │ 19 contre 24 │ VICTOIRE (R = +1)
+  Main  3 │ croupier montre  9 │ 11 hold                      │ 11 contre 26 │ VICTOIRE (R = +1)
+  Main  4 │ croupier montre 10 │ 13 hit                       │ 23 contre 20 │ DÉFAITE (R = -1)
+  Main  5 │ croupier montre  3 │ (aucune décision)            │ 21 contre  5 │ VICTOIRE
+  Main  6 │ croupier montre  7 │ 13 hit                       │ 23 contre 15 │ DÉFAITE (R = -1)
+  Main  7 │ croupier montre  3 │ 8 hit → 12 hit               │ 21 contre 22 │ VICTOIRE (R = +1)
+  Main  8 │ croupier montre  2 │ 16 hold                      │ 16 contre 17 │ DÉFAITE (R = -1)
+  Main  9 │ croupier montre 11 │ 16 hit                       │ 23 contre 15 │ DÉFAITE (R = -1)
+  Main 10 │ croupier montre 10 │ 19 hold                      │ 19 contre 24 │ VICTOIRE (R = +1)
+  Main 11 │ croupier montre  4 │ 7 hold                       │  7 contre 19 │ DÉFAITE (R = -1)
+  Main 12 │ croupier montre  3 │ 16 hit                       │ 26 contre 13 │ DÉFAITE (R = -1)
+  Main 13 │ croupier montre  2 │ 8 hit → 16 hold              │ 16 contre 19 │ DÉFAITE (R = -1)
+  Main 14 │ croupier montre 11 │ (aucune décision)            │ 18 contre 21 │ DÉFAITE
+  Main 15 │ croupier montre  4 │ 13 hold                      │ 13 contre 17 │ DÉFAITE (R = -1)
+  Main 16 │ croupier montre  4 │ 14 hold                      │ 14 contre 19 │ DÉFAITE (R = -1)
+  Main 17 │ croupier montre  6 │ 20 hold                      │ 20 contre 20 │ NUL (R = +0)
+  Main 18 │ croupier montre 10 │ 13 hit → 16 hit → 14 hit     │ 24 contre 20 │ DÉFAITE (R = -1)
+  Main 19 │ croupier montre 11 │ (aucune décision)            │ 17 contre 21 │ DÉFAITE
+  Main 20 │ croupier montre 10 │ 15 hit                       │ 25 contre 16 │ DÉFAITE (R = -1)
+  Main 21 │ croupier montre  9 │ 20 hold                      │ 20 contre 24 │ VICTOIRE (R = +1)
+  Main 22 │ croupier montre 10 │ 19 hold                      │ 19 contre 25 │ VICTOIRE (R = +1)
+  Main 23 │ croupier montre  9 │ 12 hit                       │ 22 contre 19 │ DÉFAITE (R = -1)
+  Main 24 │ croupier montre 10 │ 14 hold                      │ 14 contre 23 │ VICTOIRE (R = +1)
+  Main 25 │ croupier montre  9 │ 13 hit → 16 hold             │ 16 contre 19 │ DÉFAITE (R = -1)
+  Main 26 │ croupier montre 10 │ 13 hit                       │ 23 contre 20 │ DÉFAITE (R = -1)
+  Main 27 │ croupier montre  8 │ 9 hold                       │  9 contre 22 │ VICTOIRE (R = +1)
+  Main 28 │ croupier montre  5 │ 11 hit → 16 hit              │ 26 contre 14 │ DÉFAITE (R = -1)
+  Main 29 │ croupier montre 11 │ (aucune décision)            │ 13 contre 21 │ DÉFAITE
+  Main 30 │ croupier montre 10 │ 12 hold                      │ 12 contre 19 │ DÉFAITE (R = -1)
+  Main 31 │ croupier montre 10 │ 12 hold                      │ 12 contre 24 │ VICTOIRE (R = +1)
+  Main 32 │ croupier montre 11 │ 8 hold                       │  8 contre 22 │ VICTOIRE (R = +1)
+  Main 33 │ croupier montre  7 │ 14 hold                      │ 14 contre 17 │ DÉFAITE (R = -1)
+  Main 34 │ croupier montre 10 │ (aucune décision)            │  8 contre 21 │ DÉFAITE
+  Main 35 │ croupier montre  8 │ 12 hit → 16 hit              │ 26 contre 15 │ DÉFAITE (R = -1)
+  Main 36 │ croupier montre  6 │ 20 hit                       │ 27 contre  8 │ DÉFAITE (R = -1)
+  Main 37 │ croupier montre  8 │ 14 hit                       │ 24 contre 18 │ DÉFAITE (R = -1)
+  Main 38 │ croupier montre 10 │ 9 hit → 18 hold              │ 18 contre 18 │ NUL (R = +0)
+  Main 39 │ croupier montre  7 │ 16 hold                      │ 16 contre 17 │ DÉFAITE (R = -1)
+  Main 40 │ croupier montre 10 │ 16 hit                       │ 23 contre 20 │ DÉFAITE (R = -1)
+  Main 41 │ croupier montre 11 │ 16 hit                       │ 26 contre 19 │ DÉFAITE (R = -1)
+  Main 42 │ croupier montre  9 │ 20 hold                      │ 20 contre 19 │ VICTOIRE (R = +1)
+  Main 43 │ croupier montre  6 │ 6 hit → 14 hold              │ 14 contre 26 │ VICTOIRE (R = +1)
+  Main 44 │ croupier montre  3 │ 12 hit → 18 hold             │ 18 contre 20 │ DÉFAITE (R = -1)
+  Main 45 │ croupier montre  4 │ 12 hold                      │ 12 contre 19 │ DÉFAITE (R = -1)
+  Main 46 │ croupier montre 10 │ 16 hit                       │ 21 contre 26 │ VICTOIRE (R = +1)
+  Main 47 │ croupier montre  9 │ 15 hit → 12 hit → 20 hold    │ 20 contre 19 │ VICTOIRE (R = +1)
+  Main 48 │ croupier montre 10 │ 10 hit → 18 hold             │ 18 contre 17 │ VICTOIRE (R = +1)
+  Main 49 │ croupier montre  9 │ 20 hold                      │ 20 contre 19 │ VICTOIRE (R = +1)
+  Main 50 │ croupier montre 11 │ (aucune décision)            │ 20 contre 21 │ DÉFAITE
+  ── 18 V · 2 N · 30 D  · réserve 400  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 10/20 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  8 │ 14 hit                       │ 22 contre 14 │ DÉFAITE (R = -1)
+  Main  2 │ croupier montre  2 │ 13 hit → 20 hold             │ 20 contre 17 │ VICTOIRE (R = +1)
+  Main  3 │ croupier montre  8 │ 14 hold                      │ 14 contre 19 │ DÉFAITE (R = -1)
+  Main  4 │ croupier montre  5 │ 14 hold                      │ 14 contre 18 │ DÉFAITE (R = -1)
+  Main  5 │ croupier montre  9 │ 14 hit                       │ 24 contre 15 │ DÉFAITE (R = -1)
+  Main  6 │ croupier montre  4 │ 17 hit                       │ 22 contre 14 │ DÉFAITE (R = -1)
+  Main  7 │ croupier montre  8 │ 19 hold                      │ 19 contre 25 │ VICTOIRE (R = +1)
+  Main  8 │ croupier montre  3 │ 15 hit                       │ 25 contre  9 │ DÉFAITE (R = -1)
+  Main  9 │ croupier montre 10 │ 20 hold                      │ 20 contre 20 │ NUL (R = +0)
+  Main 10 │ croupier montre 10 │ (aucune décision)            │ 16 contre 21 │ DÉFAITE
+  Main 11 │ croupier montre  8 │ 20 hold                      │ 20 contre 18 │ VICTOIRE (R = +1)
+  Main 12 │ croupier montre 10 │ 16 hit → 20 hit              │ 27 contre 12 │ DÉFAITE (R = -1)
+  Main 13 │ croupier montre  5 │ 4 hold                       │  4 contre 19 │ DÉFAITE (R = -1)
+  Main 14 │ croupier montre 10 │ (aucune décision)            │ 14 contre 21 │ DÉFAITE
+  Main 15 │ croupier montre  2 │ 10 hold                      │ 10 contre 17 │ DÉFAITE (R = -1)
+  Main 16 │ croupier montre 10 │ 9 hit → 19 hold              │ 19 contre 20 │ DÉFAITE (R = -1)
+  Main 17 │ croupier montre  8 │ 19 hold                      │ 19 contre 21 │ DÉFAITE (R = -1)
+  Main 18 │ croupier montre  2 │ 9 hold                       │  9 contre 20 │ DÉFAITE (R = -1)
+  Main 19 │ croupier montre 10 │ 18 hold                      │ 18 contre 20 │ DÉFAITE (R = -1)
+  Main 20 │ croupier montre  5 │ 14 hold                      │ 14 contre 17 │ DÉFAITE (R = -1)
+  Main 21 │ croupier montre  2 │ 16 hold                      │ 16 contre 17 │ DÉFAITE (R = -1)
+  Main 22 │ croupier montre  3 │ 12 hit → 13 hit → 18 hold    │ 18 contre 25 │ VICTOIRE (R = +1)
+  Main 23 │ croupier montre 10 │ 9 hit → 19 hold              │ 19 contre 20 │ DÉFAITE (R = -1)
+  Main 24 │ croupier montre  9 │ 9 hit → 12 hit               │ 22 contre 11 │ DÉFAITE (R = -1)
+  Main 25 │ croupier montre  7 │ (aucune décision)            │ 21 contre 17 │ VICTOIRE
+  Main 26 │ croupier montre 10 │ 18 hold                      │ 18 contre 20 │ DÉFAITE (R = -1)
+  Main 27 │ croupier montre  9 │ (aucune décision)            │ 21 contre 20 │ VICTOIRE
+  Main 28 │ croupier montre 10 │ 7 hold                       │  7 contre 19 │ DÉFAITE (R = -1)
+  Main 29 │ croupier montre  6 │ 19 hold                      │ 19 contre 17 │ VICTOIRE (R = +1)
+  Main 30 │ croupier montre  6 │ 13 hold                      │ 13 contre 22 │ VICTOIRE (R = +1)
+  Main 31 │ croupier montre 11 │ 20 hold                      │ 20 contre 17 │ VICTOIRE (R = +1)
+  Main 32 │ croupier montre  7 │ 11 hit → 16 hit              │ 26 contre 12 │ DÉFAITE (R = -1)
+  Main 33 │ croupier montre 10 │ 17 hold                      │ 17 contre 20 │ DÉFAITE (R = -1)
+  Main 34 │ croupier montre  8 │ 7 hold                       │  7 contre 18 │ DÉFAITE (R = -1)
+  Main 35 │ croupier montre  7 │ 19 hit                       │ 28 contre 10 │ DÉFAITE (R = -1)
+  Main 36 │ croupier montre  4 │ 15 hit                       │ 25 contre  6 │ DÉFAITE (R = -1)
+  Main 37 │ croupier montre  6 │ 12 hit                       │ 22 contre 17 │ DÉFAITE (R = -1)
+  Main 38 │ croupier montre  9 │ 11 hold                      │ 11 contre 17 │ DÉFAITE (R = -1)
+  Main 39 │ croupier montre  8 │ 14 hit → 17 hit → 19 hold    │ 19 contre 18 │ VICTOIRE (R = +1)
+  Main 40 │ croupier montre 10 │ 15 hit                       │ 25 contre 20 │ DÉFAITE (R = -1)
+  Main 41 │ croupier montre 10 │ 17 hold                      │ 17 contre 17 │ NUL (R = +0)
+  Main 42 │ croupier montre  2 │ 10 hit → 15 hold             │ 15 contre 18 │ DÉFAITE (R = -1)
+  ── 10 V · 2 N · 30 D  · réserve 0  · fin : ruin
+
+══ ENTRAÎNEMENT · séance 11/20 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  3 │ 20 hold                      │ 20 contre 23 │ VICTOIRE (R = +1)
+  Main  2 │ croupier montre  2 │ 19 hit                       │ 29 contre 13 │ DÉFAITE (R = -1)
+  Main  3 │ croupier montre  5 │ 13 hit → 19 hold             │ 19 contre 20 │ DÉFAITE (R = -1)
+  Main  4 │ croupier montre 11 │ (aucune décision)            │ 17 contre 21 │ DÉFAITE
+  Main  5 │ croupier montre 10 │ (aucune décision)            │ 17 contre 21 │ DÉFAITE
+  Main  6 │ croupier montre  7 │ 12 hit                       │ 22 contre 14 │ DÉFAITE (R = -1)
+  Main  7 │ croupier montre  6 │ 13 hold                      │ 13 contre 25 │ VICTOIRE (R = +1)
+  Main  8 │ croupier montre  7 │ 18 hold                      │ 18 contre 17 │ VICTOIRE (R = +1)
+  Main  9 │ croupier montre 10 │ 14 hold                      │ 14 contre 19 │ DÉFAITE (R = -1)
+  Main 10 │ croupier montre  2 │ 16 hold                      │ 16 contre 18 │ DÉFAITE (R = -1)
+  Main 11 │ croupier montre  2 │ 14 hold                      │ 14 contre 19 │ DÉFAITE (R = -1)
+  Main 12 │ croupier montre  8 │ 12 hit                       │ 22 contre 17 │ DÉFAITE (R = -1)
+  Main 13 │ croupier montre 10 │ 12 hit → 15 hit              │ 23 contre 20 │ DÉFAITE (R = -1)
+  Main 14 │ croupier montre 10 │ 10 hit → 17 hold             │ 17 contre 19 │ DÉFAITE (R = -1)
+  Main 15 │ croupier montre  5 │ 9 hit → 15 hit               │ 25 contre 15 │ DÉFAITE (R = -1)
+  Main 16 │ croupier montre  2 │ 20 hold                      │ 20 contre 21 │ DÉFAITE (R = -1)
+  Main 17 │ croupier montre  9 │ 20 hold                      │ 20 contre 21 │ DÉFAITE (R = -1)
+  Main 18 │ croupier montre 10 │ 13 hit                       │ 23 contre 12 │ DÉFAITE (R = -1)
+  Main 19 │ croupier montre  9 │ 18 hold                      │ 18 contre 22 │ VICTOIRE (R = +1)
+  Main 20 │ croupier montre  7 │ 18 hold                      │ 18 contre 18 │ NUL (R = +0)
+  Main 21 │ croupier montre 10 │ 19 hold                      │ 19 contre 20 │ DÉFAITE (R = -1)
+  Main 22 │ croupier montre  4 │ 16 hit → 19 hold             │ 19 contre 19 │ NUL (R = +0)
+  Main 23 │ croupier montre  2 │ 20 hold                      │ 20 contre 21 │ DÉFAITE (R = -1)
+  Main 24 │ croupier montre 10 │ 16 hold                      │ 16 contre 18 │ DÉFAITE (R = -1)
+  Main 25 │ croupier montre 11 │ 11 hold                      │ 11 contre 18 │ DÉFAITE (R = -1)
+  Main 26 │ croupier montre  6 │ 13 hold                      │ 13 contre 20 │ DÉFAITE (R = -1)
+  Main 27 │ croupier montre  9 │ 13 hit → 20 hold             │ 20 contre 17 │ VICTOIRE (R = +1)
+  Main 28 │ croupier montre  5 │ 19 hold                      │ 19 contre 19 │ NUL (R = +0)
+  Main 29 │ croupier montre 10 │ (aucune décision)            │ 21 contre 19 │ VICTOIRE
+  Main 30 │ croupier montre 10 │ 17 hold                      │ 17 contre 18 │ DÉFAITE (R = -1)
+  Main 31 │ croupier montre 10 │ 9 hit → 18 hit               │ 28 contre 20 │ DÉFAITE (R = -1)
+  Main 32 │ croupier montre  2 │ 12 hold                      │ 12 contre 17 │ DÉFAITE (R = -1)
+  Main 33 │ croupier montre  6 │ 9 hit → 13 hold              │ 13 contre 18 │ DÉFAITE (R = -1)
+  Main 34 │ croupier montre  5 │ 9 hit → 15 hit → 18 hit      │ 26 contre  8 │ DÉFAITE (R = -1)
+  Main 35 │ croupier montre  5 │ 12 hit                       │ 22 contre 16 │ DÉFAITE (R = -1)
+  ── 6 V · 3 N · 26 D  · réserve 0  · fin : ruin
+
+══ ENTRAÎNEMENT · séance 12/20 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  6 │ 9 hit → 14 hold              │ 14 contre 17 │ DÉFAITE (R = -1)
+  Main  2 │ croupier montre  9 │ 6 hit → 15 hit               │ 22 contre 20 │ DÉFAITE (R = -1)
+  Main  3 │ croupier montre  4 │ 18 hit                       │ 26 contre 14 │ DÉFAITE (R = -1)
+  Main  4 │ croupier montre 10 │ 12 hold                      │ 12 contre 20 │ DÉFAITE (R = -1)
+  Main  5 │ croupier montre  4 │ 15 hit → 20 hold             │ 20 contre 17 │ VICTOIRE (R = +1)
+  Main  6 │ croupier montre 10 │ 20 hold                      │ 20 contre 17 │ VICTOIRE (R = +1)
+  Main  7 │ croupier montre 11 │ (aucune décision)            │ 13 contre 21 │ DÉFAITE
+  Main  8 │ croupier montre 10 │ 9 hold                       │  9 contre 26 │ VICTOIRE (R = +1)
+  Main  9 │ croupier montre  6 │ 16 hold                      │ 16 contre 24 │ VICTOIRE (R = +1)
+  Main 10 │ croupier montre  6 │ 8 hit → 11 hold              │ 11 contre 17 │ DÉFAITE (R = -1)
+  Main 11 │ croupier montre 11 │ (aucune décision)            │ 12 contre 21 │ DÉFAITE
+  Main 12 │ croupier montre  5 │ 20 hold                      │ 20 contre 18 │ VICTOIRE (R = +1)
+  Main 13 │ croupier montre 10 │ 19 hit                       │ 21 contre 20 │ VICTOIRE (R = +1)
+  Main 14 │ croupier montre  4 │ 17 hold                      │ 17 contre 23 │ VICTOIRE (R = +1)
+  Main 15 │ croupier montre 11 │ 13 hit                       │ 21 contre 17 │ VICTOIRE (R = +1)
+  Main 16 │ croupier montre  3 │ 14 hold                      │ 14 contre 19 │ DÉFAITE (R = -1)
+  Main 17 │ croupier montre  5 │ 20 hit                       │ 27 contre 16 │ DÉFAITE (R = -1)
+  Main 18 │ croupier montre 10 │ 19 hit → 14 hit → 18 hold    │ 18 contre 18 │ NUL (R = +0)
+  Main 19 │ croupier montre  7 │ 12 hold                      │ 12 contre 17 │ DÉFAITE (R = -1)
+  Main 20 │ croupier montre  7 │ 13 hold                      │ 13 contre 17 │ DÉFAITE (R = -1)
+  Main 21 │ croupier montre 10 │ (aucune décision)            │ 20 contre 21 │ DÉFAITE
+  Main 22 │ croupier montre  2 │ 12 hit → 17 hold             │ 17 contre 17 │ NUL (R = +0)
+  Main 23 │ croupier montre 10 │ 18 hit                       │ 28 contre 15 │ DÉFAITE (R = -1)
+  Main 24 │ croupier montre  9 │ 19 hold                      │ 19 contre 19 │ NUL (R = +0)
+  Main 25 │ croupier montre  4 │ 14 hold                      │ 14 contre 25 │ VICTOIRE (R = +1)
+  Main 26 │ croupier montre 10 │ 17 hit                       │ 23 contre 13 │ DÉFAITE (R = -1)
+  Main 27 │ croupier montre  7 │ 11 hold                      │ 11 contre 17 │ DÉFAITE (R = -1)
+  Main 28 │ croupier montre 11 │ (aucune décision)            │ 12 contre 21 │ DÉFAITE
+  Main 29 │ croupier montre  7 │ 15 hit → 16 hold             │ 16 contre 17 │ DÉFAITE (R = -1)
+  Main 30 │ croupier montre 10 │ 11 hold                      │ 11 contre 22 │ VICTOIRE (R = +1)
+  Main 31 │ croupier montre 10 │ 10 hit → 16 hit              │ 26 contre 16 │ DÉFAITE (R = -1)
+  Main 32 │ croupier montre  4 │ 16 hold                      │ 16 contre 19 │ DÉFAITE (R = -1)
+  Main 33 │ croupier montre 11 │ 13 hit → 18 hit → 19 hold    │ 19 contre 17 │ VICTOIRE (R = +1)
+  Main 34 │ croupier montre  9 │ 15 hit                       │ 22 contre 20 │ DÉFAITE (R = -1)
+  Main 35 │ croupier montre 10 │ 20 hold                      │ 20 contre 20 │ NUL (R = +0)
+  Main 36 │ croupier montre 10 │ 14 hold                      │ 14 contre 20 │ DÉFAITE (R = -1)
+  Main 37 │ croupier montre 10 │ 12 hold                      │ 12 contre 18 │ DÉFAITE (R = -1)
+  Main 38 │ croupier montre  6 │ 15 hold                      │ 15 contre 26 │ VICTOIRE (R = +1)
+  Main 39 │ croupier montre  9 │ 12 hit → 16 hold             │ 16 contre 20 │ DÉFAITE (R = -1)
+  Main 40 │ croupier montre  3 │ 6 hold                       │  6 contre 19 │ DÉFAITE (R = -1)
+  Main 41 │ croupier montre 10 │ (aucune décision)            │ 18 contre 21 │ DÉFAITE
+  Main 42 │ croupier montre  8 │ 17 hit                       │ 21 contre 17 │ VICTOIRE (R = +1)
+  Main 43 │ croupier montre  2 │ (aucune décision)            │ 21 contre  8 │ VICTOIRE
+  Main 44 │ croupier montre  7 │ 11 hit → 16 hit              │ 26 contre 18 │ DÉFAITE (R = -1)
+  Main 45 │ croupier montre 11 │ 17 hold                      │ 17 contre 24 │ VICTOIRE (R = +1)
+  Main 46 │ croupier montre 10 │ 18 hold                      │ 18 contre 20 │ DÉFAITE (R = -1)
+  Main 47 │ croupier montre 10 │ 17 hold                      │ 17 contre 19 │ DÉFAITE (R = -1)
+  Main 48 │ croupier montre  2 │ 14 hit → 20 hold             │ 20 contre 17 │ VICTOIRE (R = +1)
+  Main 49 │ croupier montre 10 │ 5 hold                       │  5 contre 18 │ DÉFAITE (R = -1)
+  Main 50 │ croupier montre 10 │ 9 hold                       │  9 contre 20 │ DÉFAITE (R = -1)
+  ── 16 V · 4 N · 30 D  · réserve 300  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 13/20 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  8 │ 16 hold                      │ 16 contre 17 │ DÉFAITE (R = -1)
+  Main  2 │ croupier montre  2 │ 18 hold                      │ 18 contre 22 │ VICTOIRE (R = +1)
+  Main  3 │ croupier montre  5 │ 14 hold                      │ 14 contre 18 │ DÉFAITE (R = -1)
+  Main  4 │ croupier montre  7 │ 12 hit → 13 hit              │ 23 contre  9 │ DÉFAITE (R = -1)
+  Main  5 │ croupier montre 11 │ 17 hold                      │ 17 contre 19 │ DÉFAITE (R = -1)
+  Main  6 │ croupier montre 11 │ (aucune décision)            │ 21 contre 21 │ NUL
+  Main  7 │ croupier montre  9 │ 8 hold                       │  8 contre 21 │ DÉFAITE (R = -1)
+  Main  8 │ croupier montre  2 │ 20 hit                       │ 30 contre 11 │ DÉFAITE (R = -1)
+  Main  9 │ croupier montre 10 │ 20 hit                       │ 24 contre 20 │ DÉFAITE (R = -1)
+  Main 10 │ croupier montre  5 │ 7 hold                       │  7 contre 18 │ DÉFAITE (R = -1)
+  Main 11 │ croupier montre  3 │ 19 hold                      │ 19 contre 20 │ DÉFAITE (R = -1)
+  Main 12 │ croupier montre 10 │ 17 hold                      │ 17 contre 20 │ DÉFAITE (R = -1)
+  Main 13 │ croupier montre  6 │ 12 hit                       │ 22 contre 11 │ DÉFAITE (R = -1)
+  Main 14 │ croupier montre 11 │ 12 hit                       │ 22 contre 18 │ DÉFAITE (R = -1)
+  Main 15 │ croupier montre  6 │ 7 hold                       │  7 contre 25 │ VICTOIRE (R = +1)
+  Main 16 │ croupier montre 10 │ 19 hold                      │ 19 contre 20 │ DÉFAITE (R = -1)
+  Main 17 │ croupier montre  3 │ 14 hold                      │ 14 contre 18 │ DÉFAITE (R = -1)
+  Main 18 │ croupier montre  6 │ 8 hit → 16 hold              │ 16 contre 19 │ DÉFAITE (R = -1)
+  Main 19 │ croupier montre  5 │ 9 hold                       │  9 contre 17 │ DÉFAITE (R = -1)
+  Main 20 │ croupier montre  6 │ 19 hold                      │ 19 contre 21 │ DÉFAITE (R = -1)
+  Main 21 │ croupier montre 10 │ 14 hold                      │ 14 contre 25 │ VICTOIRE (R = +1)
+  Main 22 │ croupier montre  9 │ 13 hit → 13 hit              │ 23 contre 11 │ DÉFAITE (R = -1)
+  Main 23 │ croupier montre  3 │ (aucune décision)            │ 21 contre 11 │ VICTOIRE
+  Main 24 │ croupier montre  2 │ 8 hold                       │  8 contre 21 │ DÉFAITE (R = -1)
+  Main 25 │ croupier montre 11 │ 17 hold                      │ 17 contre 20 │ DÉFAITE (R = -1)
+  Main 26 │ croupier montre 10 │ 13 hit → 20 hold             │ 20 contre 26 │ VICTOIRE (R = +1)
+  Main 27 │ croupier montre 10 │ 17 hold                      │ 17 contre 24 │ VICTOIRE (R = +1)
+  Main 28 │ croupier montre 10 │ 10 hit → 15 hit → 19 hold    │ 19 contre 20 │ DÉFAITE (R = -1)
+  Main 29 │ croupier montre 10 │ 8 hit → 17 hold              │ 17 contre 20 │ DÉFAITE (R = -1)
+  Main 30 │ croupier montre  3 │ 20 hold                      │ 20 contre 23 │ VICTOIRE (R = +1)
+  Main 31 │ croupier montre  9 │ 14 hit                       │ 21 contre 26 │ VICTOIRE (R = +1)
+  Main 32 │ croupier montre 10 │ 15 hit → 13 hit              │ 21 contre 19 │ VICTOIRE (R = +1)
+  Main 33 │ croupier montre  9 │ 15 hit                       │ 25 contre 15 │ DÉFAITE (R = -1)
+  Main 34 │ croupier montre  2 │ 6 hold                       │  6 contre 19 │ DÉFAITE (R = -1)
+  Main 35 │ croupier montre 10 │ (aucune décision)            │ 15 contre 21 │ DÉFAITE
+  Main 36 │ croupier montre 10 │ 13 hit                       │ 22 contre 20 │ DÉFAITE (R = -1)
+  Main 37 │ croupier montre  8 │ 12 hold                      │ 12 contre 18 │ DÉFAITE (R = -1)
+  Main 38 │ croupier montre 11 │ 15 hit                       │ 25 contre 19 │ DÉFAITE (R = -1)
+  Main 39 │ croupier montre  3 │ 13 hit                       │ 23 contre 14 │ DÉFAITE (R = -1)
+  ── 9 V · 1 N · 29 D  · réserve 0  · fin : ruin
+
+══ ENTRAÎNEMENT · séance 14/20 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  9 │ 16 hold                      │ 16 contre 19 │ DÉFAITE (R = -1)
+  Main  2 │ croupier montre 10 │ 17 hit                       │ 26 contre 20 │ DÉFAITE (R = -1)
+  Main  3 │ croupier montre 10 │ (aucune décision)            │ 21 contre 15 │ VICTOIRE
+  Main  4 │ croupier montre 10 │ 20 hold                      │ 20 contre 24 │ VICTOIRE (R = +1)
+  Main  5 │ croupier montre  2 │ 12 hit                       │ 22 contre  7 │ DÉFAITE (R = -1)
+  Main  6 │ croupier montre  4 │ 13 hit                       │ 23 contre  6 │ DÉFAITE (R = -1)
+  Main  7 │ croupier montre  2 │ 12 hold                      │ 12 contre 23 │ VICTOIRE (R = +1)
+  Main  8 │ croupier montre 10 │ 9 hold                       │  9 contre 17 │ DÉFAITE (R = -1)
+  Main  9 │ croupier montre  2 │ 11 hit → 13 hit              │ 22 contre  9 │ DÉFAITE (R = -1)
+  Main 10 │ croupier montre 10 │ 20 hold                      │ 20 contre 20 │ NUL (R = +0)
+  Main 11 │ croupier montre  4 │ 15 hit                       │ 25 contre 10 │ DÉFAITE (R = -1)
+  Main 12 │ croupier montre  5 │ 14 hit                       │ 22 contre  9 │ DÉFAITE (R = -1)
+  Main 13 │ croupier montre 11 │ 15 hit                       │ 21 contre 20 │ VICTOIRE (R = +1)
+  Main 14 │ croupier montre  3 │ 14 hit                       │ 24 contre 13 │ DÉFAITE (R = -1)
+  Main 15 │ croupier montre 11 │ (aucune décision)            │ 20 contre 21 │ DÉFAITE
+  Main 16 │ croupier montre  5 │ 13 hold                      │ 13 contre 18 │ DÉFAITE (R = -1)
+  Main 17 │ croupier montre 10 │ 6 hold                       │  6 contre 24 │ VICTOIRE (R = +1)
+  Main 18 │ croupier montre  8 │ 16 hit → 18 hold             │ 18 contre 24 │ VICTOIRE (R = +1)
+  Main 19 │ croupier montre  6 │ 12 hit → 12 hit → 20 hold    │ 20 contre 26 │ VICTOIRE (R = +1)
+  Main 20 │ croupier montre  2 │ 17 hold                      │ 17 contre 24 │ VICTOIRE (R = +1)
+  Main 21 │ croupier montre 10 │ 15 hit                       │ 25 contre 13 │ DÉFAITE (R = -1)
+  Main 22 │ croupier montre  5 │ 18 hit → 15 hit → 20 hold    │ 20 contre 26 │ VICTOIRE (R = +1)
+  Main 23 │ croupier montre  2 │ 10 hold                      │ 10 contre 17 │ DÉFAITE (R = -1)
+  Main 24 │ croupier montre 10 │ 18 hit                       │ 27 contre 12 │ DÉFAITE (R = -1)
+  Main 25 │ croupier montre 10 │ 16 hit → 16 hit              │ 22 contre 20 │ DÉFAITE (R = -1)
+  Main 26 │ croupier montre 10 │ 10 hit → 20 hold             │ 20 contre 20 │ NUL (R = +0)
+  Main 27 │ croupier montre  7 │ 20 hit                       │ 22 contre 17 │ DÉFAITE (R = -1)
+  Main 28 │ croupier montre  9 │ 8 hit → 13 hold              │ 13 contre 19 │ DÉFAITE (R = -1)
+  Main 29 │ croupier montre  8 │ 18 hold                      │ 18 contre 23 │ VICTOIRE (R = +1)
+  Main 30 │ croupier montre  7 │ (aucune décision)            │ 21 contre 15 │ VICTOIRE
+  Main 31 │ croupier montre 10 │ 14 hold                      │ 14 contre 25 │ VICTOIRE (R = +1)
+  Main 32 │ croupier montre  8 │ 13 hold                      │ 13 contre 20 │ DÉFAITE (R = -1)
+  Main 33 │ croupier montre  7 │ 11 hold                      │ 11 contre 17 │ DÉFAITE (R = -1)
+  Main 34 │ croupier montre 10 │ (aucune décision)            │ 20 contre 21 │ DÉFAITE
+  Main 35 │ croupier montre  4 │ 8 hit → 18 hold              │ 18 contre 20 │ DÉFAITE (R = -1)
+  Main 36 │ croupier montre 10 │ 7 hit → 17 hold              │ 17 contre 19 │ DÉFAITE (R = -1)
+  Main 37 │ croupier montre  6 │ 8 hit → 16 hold              │ 16 contre 18 │ DÉFAITE (R = -1)
+  Main 38 │ croupier montre  6 │ 18 hold                      │ 18 contre 20 │ DÉFAITE (R = -1)
+  Main 39 │ croupier montre  9 │ 20 hold                      │ 20 contre 20 │ NUL (R = +0)
+  Main 40 │ croupier montre 10 │ 14 hold                      │ 14 contre 26 │ VICTOIRE (R = +1)
+  Main 41 │ croupier montre 10 │ 15 hold                      │ 15 contre 25 │ VICTOIRE (R = +1)
+  Main 42 │ croupier montre 10 │ (aucune décision)            │ 10 contre 21 │ DÉFAITE
+  Main 43 │ croupier montre  5 │ 18 hit                       │ 27 contre 11 │ DÉFAITE (R = -1)
+  Main 44 │ croupier montre 11 │ (aucune décision)            │ 16 contre 21 │ DÉFAITE
+  Main 45 │ croupier montre 11 │ 12 hit → 14 hit              │ 21 contre 18 │ VICTOIRE (R = +1)
+  Main 46 │ croupier montre 10 │ 13 hit → 18 hit              │ 25 contre 15 │ DÉFAITE (R = -1)
+  Main 47 │ croupier montre  3 │ 13 hit                       │ 23 contre  7 │ DÉFAITE (R = -1)
+  Main 48 │ croupier montre 10 │ 10 hit → 20 hold             │ 20 contre 26 │ VICTOIRE (R = +1)
+  Main 49 │ croupier montre  5 │ 17 hold                      │ 17 contre 17 │ NUL (R = +0)
+  Main 50 │ croupier montre  9 │ 18 hold                      │ 18 contre 18 │ NUL (R = +0)
+  ── 16 V · 5 N · 29 D  · réserve 350  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 15/20 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  6 │ 20 hold                      │ 20 contre 26 │ VICTOIRE (R = +1)
+  Main  2 │ croupier montre 10 │ 7 hit → 10 hit → 20 hold     │ 20 contre 20 │ NUL (R = +0)
+  Main  3 │ croupier montre  7 │ 9 hit → 15 hold              │ 15 contre 18 │ DÉFAITE (R = -1)
+  Main  4 │ croupier montre  2 │ 7 hit → 14 hold              │ 14 contre 20 │ DÉFAITE (R = -1)
+  Main  5 │ croupier montre  5 │ 5 hold                       │  5 contre 23 │ VICTOIRE (R = +1)
+  Main  6 │ croupier montre  9 │ (aucune décision)            │ 21 contre 19 │ VICTOIRE
+  Main  7 │ croupier montre  7 │ 17 hold                      │ 17 contre 26 │ VICTOIRE (R = +1)
+  Main  8 │ croupier montre  4 │ 15 hit → 17 hold             │ 17 contre 19 │ DÉFAITE (R = -1)
+  Main  9 │ croupier montre  9 │ 14 hit → 15 hit → 15 hit     │ 21 contre 19 │ VICTOIRE (R = +1)
+  Main 10 │ croupier montre  6 │ 12 hit → 20 hold             │ 20 contre 24 │ VICTOIRE (R = +1)
+  Main 11 │ croupier montre 11 │ 20 hold                      │ 20 contre 19 │ VICTOIRE (R = +1)
+  Main 12 │ croupier montre  9 │ 14 hit → 17 hold             │ 17 contre 24 │ VICTOIRE (R = +1)
+  Main 13 │ croupier montre 10 │ 15 hold                      │ 15 contre 22 │ VICTOIRE (R = +1)
+  Main 14 │ croupier montre 11 │ 11 hit                       │ 21 contre 20 │ VICTOIRE (R = +1)
+  Main 15 │ croupier montre  9 │ 15 hit                       │ 24 contre 14 │ DÉFAITE (R = -1)
+  Main 16 │ croupier montre  5 │ 4 hit → 14 hold              │ 14 contre 19 │ DÉFAITE (R = -1)
+  Main 17 │ croupier montre  3 │ 14 hold                      │ 14 contre 20 │ DÉFAITE (R = -1)
+  Main 18 │ croupier montre  4 │ 17 hit                       │ 27 contre 10 │ DÉFAITE (R = -1)
+  Main 19 │ croupier montre 10 │ 14 hold                      │ 14 contre 20 │ DÉFAITE (R = -1)
+  Main 20 │ croupier montre 10 │ 13 hit → 13 hit              │ 23 contre 20 │ DÉFAITE (R = -1)
+  Main 21 │ croupier montre  7 │ 12 hit → 17 hit → 20 hold    │ 20 contre 18 │ VICTOIRE (R = +1)
+  Main 22 │ croupier montre  6 │ 18 hold                      │ 18 contre 21 │ DÉFAITE (R = -1)
+  Main 23 │ croupier montre 11 │ 12 hit                       │ 21 contre 23 │ VICTOIRE (R = +1)
+  Main 24 │ croupier montre 10 │ 7 hit → 9 hold               │  9 contre 17 │ DÉFAITE (R = -1)
+  Main 25 │ croupier montre 10 │ 14 hold                      │ 14 contre 26 │ VICTOIRE (R = +1)
+  Main 26 │ croupier montre 10 │ 12 hold                      │ 12 contre 22 │ VICTOIRE (R = +1)
+  Main 27 │ croupier montre 11 │ (aucune décision)            │  8 contre 21 │ DÉFAITE
+  Main 28 │ croupier montre 10 │ 14 hold                      │ 14 contre 24 │ VICTOIRE (R = +1)
+  Main 29 │ croupier montre  8 │ 14 hit                       │ 24 contre 19 │ DÉFAITE (R = -1)
+  Main 30 │ croupier montre  4 │ 7 hold                       │  7 contre 21 │ DÉFAITE (R = -1)
+  Main 31 │ croupier montre  3 │ 14 hold                      │ 14 contre 20 │ DÉFAITE (R = -1)
+  Main 32 │ croupier montre  2 │ 20 hold                      │ 20 contre 23 │ VICTOIRE (R = +1)
+  Main 33 │ croupier montre  9 │ 17 hold                      │ 17 contre 22 │ VICTOIRE (R = +1)
+  Main 34 │ croupier montre  8 │ 14 hit                       │ 24 contre 18 │ DÉFAITE (R = -1)
+  Main 35 │ croupier montre  8 │ 11 hit → 13 hold             │ 13 contre 21 │ DÉFAITE (R = -1)
+  Main 36 │ croupier montre  4 │ 12 hit                       │ 21 contre 23 │ VICTOIRE (R = +1)
+  Main 37 │ croupier montre 11 │ 15 hit                       │ 25 contre 18 │ DÉFAITE (R = -1)
+  Main 38 │ croupier montre  3 │ 17 hit                       │ 27 contre 13 │ DÉFAITE (R = -1)
+  Main 39 │ croupier montre  6 │ 20 hold                      │ 20 contre 19 │ VICTOIRE (R = +1)
+  Main 40 │ croupier montre 10 │ 20 hold                      │ 20 contre 20 │ NUL (R = +0)
+  Main 41 │ croupier montre  8 │ 14 hit → 18 hold             │ 18 contre 20 │ DÉFAITE (R = -1)
+  Main 42 │ croupier montre  6 │ 20 hold                      │ 20 contre 19 │ VICTOIRE (R = +1)
+  Main 43 │ croupier montre  2 │ 18 hit → 16 hit              │ 26 contre 13 │ DÉFAITE (R = -1)
+  Main 44 │ croupier montre 10 │ 15 hold                      │ 15 contre 17 │ DÉFAITE (R = -1)
+  Main 45 │ croupier montre 11 │ 18 hold                      │ 18 contre 17 │ VICTOIRE (R = +1)
+  Main 46 │ croupier montre  3 │ 14 hold                      │ 14 contre 19 │ DÉFAITE (R = -1)
+  Main 47 │ croupier montre  4 │ 18 hit → 20 hold             │ 20 contre 23 │ VICTOIRE (R = +1)
+  Main 48 │ croupier montre 10 │ 15 hold                      │ 15 contre 18 │ DÉFAITE (R = -1)
+  Main 49 │ croupier montre  9 │ 20 hold                      │ 20 contre 22 │ VICTOIRE (R = +1)
+  Main 50 │ croupier montre  9 │ 17 hold                      │ 17 contre 18 │ DÉFAITE (R = -1)
+  ── 23 V · 2 N · 25 D  · réserve 900  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 16/20 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  4 │ 12 hit → 18 hit              │ 21 contre 21 │ NUL (R = +0)
+  Main  2 │ croupier montre  9 │ 14 hit                       │ 21 contre 25 │ VICTOIRE (R = +1)
+  Main  3 │ croupier montre  4 │ 15 hit → 16 hit              │ 25 contre 14 │ DÉFAITE (R = -1)
+  Main  4 │ croupier montre 11 │ 12 hit → 15 hit              │ 25 contre 13 │ DÉFAITE (R = -1)
+  Main  5 │ croupier montre 10 │ 13 hit → 19 hold             │ 19 contre 20 │ DÉFAITE (R = -1)
+  Main  6 │ croupier montre  5 │ (aucune décision)            │ 21 contre 15 │ VICTOIRE
+  Main  7 │ croupier montre 10 │ 17 hold                      │ 17 contre 18 │ DÉFAITE (R = -1)
+  Main  8 │ croupier montre  5 │ 16 hit                       │ 24 contre 15 │ DÉFAITE (R = -1)
+  Main  9 │ croupier montre 10 │ 11 hold                      │ 11 contre 26 │ VICTOIRE (R = +1)
+  Main 10 │ croupier montre  9 │ 12 hold                      │ 12 contre 20 │ DÉFAITE (R = -1)
+  Main 11 │ croupier montre  3 │ 14 hold                      │ 14 contre 19 │ DÉFAITE (R = -1)
+  Main 12 │ croupier montre 11 │ 20 hold                      │ 20 contre 18 │ VICTOIRE (R = +1)
+  Main 13 │ croupier montre 10 │ 11 hold                      │ 11 contre 19 │ DÉFAITE (R = -1)
+  Main 14 │ croupier montre  7 │ 11 hold                      │ 11 contre 20 │ DÉFAITE (R = -1)
+  Main 15 │ croupier montre 10 │ 14 hit → 20 hold             │ 20 contre 19 │ VICTOIRE (R = +1)
+  Main 16 │ croupier montre  7 │ 13 hit                       │ 22 contre 10 │ DÉFAITE (R = -1)
+  Main 17 │ croupier montre 10 │ 19 hold                      │ 19 contre 20 │ DÉFAITE (R = -1)
+  Main 18 │ croupier montre 11 │ 8 hold                       │  8 contre 25 │ VICTOIRE (R = +1)
+  Main 19 │ croupier montre  7 │ 9 hold                       │  9 contre 20 │ DÉFAITE (R = -1)
+  Main 20 │ croupier montre  6 │ 11 hit → 14 hold             │ 14 contre 26 │ VICTOIRE (R = +1)
+  Main 21 │ croupier montre  2 │ (aucune décision)            │ 21 contre 10 │ VICTOIRE
+  Main 22 │ croupier montre 11 │ (aucune décision)            │ 16 contre 21 │ DÉFAITE
+  Main 23 │ croupier montre 10 │ 20 hold                      │ 20 contre 22 │ VICTOIRE (R = +1)
+  Main 24 │ croupier montre  6 │ 17 hit                       │ 26 contre 16 │ DÉFAITE (R = -1)
+  Main 25 │ croupier montre  6 │ 13 hold                      │ 13 contre 17 │ DÉFAITE (R = -1)
+  Main 26 │ croupier montre 10 │ 19 hold                      │ 19 contre 17 │ VICTOIRE (R = +1)
+  Main 27 │ croupier montre  7 │ 15 hit → 18 hold             │ 18 contre 18 │ NUL (R = +0)
+  Main 28 │ croupier montre 10 │ 9 hit → 16 hit               │ 25 contre 14 │ DÉFAITE (R = -1)
+  Main 29 │ croupier montre  3 │ 20 hold                      │ 20 contre 21 │ DÉFAITE (R = -1)
+  Main 30 │ croupier montre 10 │ 11 hit → 15 hold             │ 15 contre 22 │ VICTOIRE (R = +1)
+  Main 31 │ croupier montre  7 │ 14 hit → 16 hold             │ 16 contre 18 │ DÉFAITE (R = -1)
+  Main 32 │ croupier montre  4 │ 19 hold                      │ 19 contre 18 │ VICTOIRE (R = +1)
+  Main 33 │ croupier montre 10 │ 9 hit → 20 hold              │ 20 contre 18 │ VICTOIRE (R = +1)
+  Main 34 │ croupier montre 10 │ 11 hit                       │ 21 contre 19 │ VICTOIRE (R = +1)
+  Main 35 │ croupier montre 10 │ 14 hold                      │ 14 contre 20 │ DÉFAITE (R = -1)
+  Main 36 │ croupier montre 10 │ 18 hit                       │ 28 contre 20 │ DÉFAITE (R = -1)
+  Main 37 │ croupier montre  9 │ 20 hit                       │ 27 contre 19 │ DÉFAITE (R = -1)
+  Main 38 │ croupier montre  3 │ 13 hit → 17 hit → 17 hit     │ 27 contre  6 │ DÉFAITE (R = -1)
+  Main 39 │ croupier montre 10 │ 11 hit → 17 hold             │ 17 contre 20 │ DÉFAITE (R = -1)
+  Main 40 │ croupier montre 11 │ 13 hit → 13 hit              │ 22 contre 15 │ DÉFAITE (R = -1)
+  Main 41 │ croupier montre 10 │ 14 hold                      │ 14 contre 20 │ DÉFAITE (R = -1)
+  Main 42 │ croupier montre  5 │ 14 hold                      │ 14 contre 19 │ DÉFAITE (R = -1)
+  Main 43 │ croupier montre  8 │ 9 hold                       │  9 contre 18 │ DÉFAITE (R = -1)
+  Main 44 │ croupier montre  3 │ 18 hold                      │ 18 contre 17 │ VICTOIRE (R = +1)
+  Main 45 │ croupier montre 10 │ 18 hold                      │ 18 contre 20 │ DÉFAITE (R = -1)
+  Main 46 │ croupier montre 11 │ 14 hit → 19 hold             │ 19 contre 19 │ NUL (R = +0)
+  Main 47 │ croupier montre  6 │ 17 hit                       │ 27 contre 13 │ DÉFAITE (R = -1)
+  Main 48 │ croupier montre  5 │ 7 hit → 17 hold              │ 17 contre 23 │ VICTOIRE (R = +1)
+  Main 49 │ croupier montre  6 │ 20 hold                      │ 20 contre 19 │ VICTOIRE (R = +1)
+  Main 50 │ croupier montre 10 │ 11 hit                       │ 21 contre 17 │ VICTOIRE (R = +1)
+  ── 18 V · 3 N · 29 D  · réserve 450  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 17/20 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  8 │ 14 hit → 19 hold             │ 19 contre 24 │ VICTOIRE (R = +1)
+  Main  2 │ croupier montre  5 │ 17 hold                      │ 17 contre 20 │ DÉFAITE (R = -1)
+  Main  3 │ croupier montre  2 │ 17 hit                       │ 24 contre  4 │ DÉFAITE (R = -1)
+  Main  4 │ croupier montre  9 │ 12 hold                      │ 12 contre 20 │ DÉFAITE (R = -1)
+  Main  5 │ croupier montre 10 │ 12 hit                       │ 22 contre 12 │ DÉFAITE (R = -1)
+  Main  6 │ croupier montre  2 │ 19 hold                      │ 19 contre 26 │ VICTOIRE (R = +1)
+  Main  7 │ croupier montre  6 │ 16 hold                      │ 16 contre 21 │ DÉFAITE (R = -1)
+  Main  8 │ croupier montre 10 │ (aucune décision)            │ 11 contre 21 │ DÉFAITE
+  Main  9 │ croupier montre 11 │ 9 hit → 19 hit               │ 29 contre 19 │ DÉFAITE (R = -1)
+  Main 10 │ croupier montre 10 │ 10 hit → 19 hit              │ 29 contre 13 │ DÉFAITE (R = -1)
+  Main 11 │ croupier montre  2 │ 14 hold                      │ 14 contre 23 │ VICTOIRE (R = +1)
+  Main 12 │ croupier montre 10 │ (aucune décision)            │ 21 contre 20 │ VICTOIRE
+  Main 13 │ croupier montre  7 │ 9 hit → 14 hold              │ 14 contre 17 │ DÉFAITE (R = -1)
+  Main 14 │ croupier montre  8 │ 16 hit → 20 hold             │ 20 contre 22 │ VICTOIRE (R = +1)
+  Main 15 │ croupier montre 10 │ 13 hold                      │ 13 contre 20 │ DÉFAITE (R = -1)
+  Main 16 │ croupier montre  8 │ 14 hit                       │ 21 contre 18 │ VICTOIRE (R = +1)
+  Main 17 │ croupier montre  2 │ 15 hold                      │ 15 contre 17 │ DÉFAITE (R = -1)
+  Main 18 │ croupier montre 10 │ 16 hit → 12 hold             │ 12 contre 20 │ DÉFAITE (R = -1)
+  Main 19 │ croupier montre  3 │ 10 hit → 17 hit              │ 26 contre 14 │ DÉFAITE (R = -1)
+  Main 20 │ croupier montre 10 │ 12 hold                      │ 12 contre 20 │ DÉFAITE (R = -1)
+  Main 21 │ croupier montre 10 │ (aucune décision)            │ 21 contre 14 │ VICTOIRE
+  Main 22 │ croupier montre 10 │ 11 hit                       │ 21 contre 20 │ VICTOIRE (R = +1)
+  Main 23 │ croupier montre  6 │ 13 hold                      │ 13 contre 17 │ DÉFAITE (R = -1)
+  Main 24 │ croupier montre 10 │ 20 hold                      │ 20 contre 17 │ VICTOIRE (R = +1)
+  Main 25 │ croupier montre 11 │ 14 hit                       │ 21 contre 17 │ VICTOIRE (R = +1)
+  Main 26 │ croupier montre 10 │ 16 hit → 15 hold             │ 15 contre 24 │ VICTOIRE (R = +1)
+  Main 27 │ croupier montre  2 │ 13 hit                       │ 23 contre  7 │ DÉFAITE (R = -1)
+  Main 28 │ croupier montre  4 │ 11 hold                      │ 11 contre 17 │ DÉFAITE (R = -1)
+  Main 29 │ croupier montre  4 │ 14 hold                      │ 14 contre 26 │ VICTOIRE (R = +1)
+  Main 30 │ croupier montre  8 │ 6 hold                       │  6 contre 23 │ VICTOIRE (R = +1)
+  Main 31 │ croupier montre  6 │ 9 hold                       │  9 contre 26 │ VICTOIRE (R = +1)
+  Main 32 │ croupier montre  9 │ 14 hit                       │ 24 contre 16 │ DÉFAITE (R = -1)
+  Main 33 │ croupier montre 10 │ 16 hold                      │ 16 contre 20 │ DÉFAITE (R = -1)
+  Main 34 │ croupier montre  7 │ 14 hit → 17 hit → 17 hit     │ 27 contre 16 │ DÉFAITE (R = -1)
+  Main 35 │ croupier montre 10 │ 13 hold                      │ 13 contre 23 │ VICTOIRE (R = +1)
+  Main 36 │ croupier montre  3 │ 12 hit                       │ 22 contre 11 │ DÉFAITE (R = -1)
+  Main 37 │ croupier montre 10 │ 15 hold                      │ 15 contre 20 │ DÉFAITE (R = -1)
+  Main 38 │ croupier montre 10 │ 17 hold                      │ 17 contre 24 │ VICTOIRE (R = +1)
+  Main 39 │ croupier montre  5 │ 13 hit                       │ 21 contre 26 │ VICTOIRE (R = +1)
+  Main 40 │ croupier montre 10 │ 17 hold                      │ 17 contre 20 │ DÉFAITE (R = -1)
+  Main 41 │ croupier montre 11 │ 14 hold                      │ 14 contre 20 │ DÉFAITE (R = -1)
+  Main 42 │ croupier montre  2 │ 16 hold                      │ 16 contre 22 │ VICTOIRE (R = +1)
+  Main 43 │ croupier montre 10 │ 8 hold                       │  8 contre 26 │ VICTOIRE (R = +1)
+  Main 44 │ croupier montre 10 │ 16 hit                       │ 26 contre 17 │ DÉFAITE (R = -1)
+  Main 45 │ croupier montre 10 │ 18 hold                      │ 18 contre 18 │ NUL (R = +0)
+  Main 46 │ croupier montre 11 │ (aucune décision)            │ 15 contre 21 │ DÉFAITE
+  Main 47 │ croupier montre 10 │ (aucune décision)            │ 15 contre 21 │ DÉFAITE
+  Main 48 │ croupier montre  2 │ 20 hit                       │ 24 contre 11 │ DÉFAITE (R = -1)
+  Main 49 │ croupier montre  3 │ 15 hold                      │ 15 contre 18 │ DÉFAITE (R = -1)
+  Main 50 │ croupier montre 11 │ 11 hit → 14 hit → 17 hit     │ 21 contre 17 │ VICTOIRE (R = +1)
+  ── 20 V · 1 N · 29 D  · réserve 550  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 18/20 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  9 │ 7 hold                       │  7 contre 25 │ VICTOIRE (R = +1)
+  Main  2 │ croupier montre 11 │ 5 hold                       │  5 contre 22 │ VICTOIRE (R = +1)
+  Main  3 │ croupier montre 11 │ 13 hold                      │ 13 contre 18 │ DÉFAITE (R = -1)
+  Main  4 │ croupier montre  2 │ 14 hit                       │ 21 contre 26 │ VICTOIRE (R = +1)
+  Main  5 │ croupier montre 11 │ 14 hit                       │ 24 contre 13 │ DÉFAITE (R = -1)
+  Main  6 │ croupier montre 10 │ 20 hold                      │ 20 contre 19 │ VICTOIRE (R = +1)
+  Main  7 │ croupier montre  4 │ 13 hit                       │ 23 contre  9 │ DÉFAITE (R = -1)
+  Main  8 │ croupier montre  4 │ 12 hit                       │ 22 contre  6 │ DÉFAITE (R = -1)
+  Main  9 │ croupier montre  4 │ (aucune décision)            │ 21 contre  7 │ VICTOIRE
+  Main 10 │ croupier montre  6 │ 19 hold                      │ 19 contre 26 │ VICTOIRE (R = +1)
+  Main 11 │ croupier montre 11 │ 12 hit → 18 hold             │ 18 contre 18 │ NUL (R = +0)
+  Main 12 │ croupier montre  2 │ 10 hit → 19 hit              │ 25 contre 12 │ DÉFAITE (R = -1)
+  Main 13 │ croupier montre 10 │ 19 hold                      │ 19 contre 18 │ VICTOIRE (R = +1)
+  Main 14 │ croupier montre 10 │ 20 hold                      │ 20 contre 20 │ NUL (R = +0)
+  Main 15 │ croupier montre  2 │ 10 hit → 20 hold             │ 20 contre 21 │ DÉFAITE (R = -1)
+  Main 16 │ croupier montre  6 │ 20 hold                      │ 20 contre 23 │ VICTOIRE (R = +1)
+  Main 17 │ croupier montre 10 │ 19 hold                      │ 19 contre 21 │ DÉFAITE (R = -1)
+  Main 18 │ croupier montre  5 │ 14 hold                      │ 14 contre 21 │ DÉFAITE (R = -1)
+  Main 19 │ croupier montre  9 │ 19 hold                      │ 19 contre 24 │ VICTOIRE (R = +1)
+  Main 20 │ croupier montre  2 │ 16 hold                      │ 16 contre 18 │ DÉFAITE (R = -1)
+  Main 21 │ croupier montre  5 │ 13 hit                       │ 23 contre 15 │ DÉFAITE (R = -1)
+  Main 22 │ croupier montre  6 │ 18 hold                      │ 18 contre 22 │ VICTOIRE (R = +1)
+  Main 23 │ croupier montre  3 │ 11 hit                       │ 21 contre 18 │ VICTOIRE (R = +1)
+  Main 24 │ croupier montre  3 │ 17 hold                      │ 17 contre 17 │ NUL (R = +0)
+  Main 25 │ croupier montre  7 │ 14 hit                       │ 22 contre 12 │ DÉFAITE (R = -1)
+  Main 26 │ croupier montre 10 │ (aucune décision)            │ 21 contre 20 │ VICTOIRE
+  Main 27 │ croupier montre 10 │ 14 hit → 20 hold             │ 20 contre 22 │ VICTOIRE (R = +1)
+  Main 28 │ croupier montre 11 │ (aucune décision)            │  9 contre 21 │ DÉFAITE
+  Main 29 │ croupier montre 10 │ 16 hit                       │ 21 contre 20 │ VICTOIRE (R = +1)
+  Main 30 │ croupier montre  8 │ 17 hit                       │ 21 contre 23 │ VICTOIRE (R = +1)
+  Main 31 │ croupier montre 10 │ 10 hit                       │ 21 contre 18 │ VICTOIRE (R = +1)
+  Main 32 │ croupier montre 10 │ 14 hit → 20 hit              │ 25 contre 20 │ DÉFAITE (R = -1)
+  Main 33 │ croupier montre 11 │ 20 hold                      │ 20 contre 18 │ VICTOIRE (R = +1)
+  Main 34 │ croupier montre 10 │ 13 hit                       │ 23 contre 12 │ DÉFAITE (R = -1)
+  Main 35 │ croupier montre  9 │ 12 hit → 16 hold             │ 16 contre 17 │ DÉFAITE (R = -1)
+  Main 36 │ croupier montre  4 │ 8 hold                       │  8 contre 25 │ VICTOIRE (R = +1)
+  Main 37 │ croupier montre  6 │ 12 hit → 19 hold             │ 19 contre 19 │ NUL (R = +0)
+  Main 38 │ croupier montre  2 │ 15 hold                      │ 15 contre 18 │ DÉFAITE (R = -1)
+  Main 39 │ croupier montre  8 │ 17 hit → 17 hit → 18 hold    │ 18 contre 18 │ NUL (R = +0)
+  Main 40 │ croupier montre 10 │ 18 hold                      │ 18 contre 19 │ DÉFAITE (R = -1)
+  Main 41 │ croupier montre 10 │ 18 hold                      │ 18 contre 18 │ NUL (R = +0)
+  Main 42 │ croupier montre 10 │ 7 hit → 17 hold              │ 17 contre 17 │ NUL (R = +0)
+  Main 43 │ croupier montre  5 │ 14 hit → 14 hit → 17 hold    │ 17 contre 24 │ VICTOIRE (R = +1)
+  Main 44 │ croupier montre  8 │ 19 hit → 20 hold             │ 20 contre 18 │ VICTOIRE (R = +1)
+  Main 45 │ croupier montre  7 │ 20 hold                      │ 20 contre 17 │ VICTOIRE (R = +1)
+  Main 46 │ croupier montre  4 │ 14 hold                      │ 14 contre 24 │ VICTOIRE (R = +1)
+  Main 47 │ croupier montre  5 │ 15 hit → 19 hold             │ 19 contre 21 │ DÉFAITE (R = -1)
+  Main 48 │ croupier montre  2 │ 12 hold                      │ 12 contre 19 │ DÉFAITE (R = -1)
+  Main 49 │ croupier montre  4 │ 14 hold                      │ 14 contre 19 │ DÉFAITE (R = -1)
+  Main 50 │ croupier montre  5 │ 20 hold                      │ 20 contre 21 │ DÉFAITE (R = -1)
+  ── 22 V · 7 N · 21 D  · réserve 1050  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 19/20 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  3 │ (aucune décision)            │ 21 contre  8 │ VICTOIRE
+  Main  2 │ croupier montre 10 │ (aucune décision)            │ 21 contre 20 │ VICTOIRE
+  Main  3 │ croupier montre  9 │ 14 hit → 19 hold             │ 19 contre 20 │ DÉFAITE (R = -1)
+  Main  4 │ croupier montre  6 │ 14 hold                      │ 14 contre 17 │ DÉFAITE (R = -1)
+  Main  5 │ croupier montre  4 │ 16 hit                       │ 22 contre 14 │ DÉFAITE (R = -1)
+  Main  6 │ croupier montre  2 │ 17 hold                      │ 17 contre 22 │ VICTOIRE (R = +1)
+  Main  7 │ croupier montre  2 │ 8 hit → 16 hold              │ 16 contre 21 │ DÉFAITE (R = -1)
+  Main  8 │ croupier montre  8 │ 11 hold                      │ 11 contre 22 │ VICTOIRE (R = +1)
+  Main  9 │ croupier montre  3 │ 13 hit → 19 hold             │ 19 contre 17 │ VICTOIRE (R = +1)
+  Main 10 │ croupier montre  9 │ 20 hit                       │ 30 contre 12 │ DÉFAITE (R = -1)
+  Main 11 │ croupier montre 11 │ 18 hold                      │ 18 contre 24 │ VICTOIRE (R = +1)
+  Main 12 │ croupier montre 10 │ 6 hold                       │  6 contre 20 │ DÉFAITE (R = -1)
+  Main 13 │ croupier montre 10 │ 20 hit                       │ 28 contre 16 │ DÉFAITE (R = -1)
+  Main 14 │ croupier montre  3 │ 18 hold                      │ 18 contre 20 │ DÉFAITE (R = -1)
+  Main 15 │ croupier montre 10 │ 10 hit → 15 hold             │ 15 contre 19 │ DÉFAITE (R = -1)
+  Main 16 │ croupier montre 10 │ 15 hit → 18 hit              │ 27 contre 16 │ DÉFAITE (R = -1)
+  Main 17 │ croupier montre  7 │ 9 hold                       │  9 contre 18 │ DÉFAITE (R = -1)
+  Main 18 │ croupier montre 10 │ 20 hold                      │ 20 contre 18 │ VICTOIRE (R = +1)
+  Main 19 │ croupier montre 11 │ 20 hold                      │ 20 contre 17 │ VICTOIRE (R = +1)
+  Main 20 │ croupier montre  4 │ 19 hold                      │ 19 contre 24 │ VICTOIRE (R = +1)
+  Main 21 │ croupier montre 10 │ 14 hold                      │ 14 contre 25 │ VICTOIRE (R = +1)
+  Main 22 │ croupier montre  3 │ (aucune décision)            │ 21 contre 13 │ VICTOIRE
+  Main 23 │ croupier montre  4 │ 17 hold                      │ 17 contre 21 │ DÉFAITE (R = -1)
+  Main 24 │ croupier montre  3 │ 10 hold                      │ 10 contre 20 │ DÉFAITE (R = -1)
+  Main 25 │ croupier montre  6 │ 20 hold                      │ 20 contre 25 │ VICTOIRE (R = +1)
+  Main 26 │ croupier montre  9 │ 13 hit → 13 hit → 19 hold    │ 19 contre 19 │ NUL (R = +0)
+  Main 27 │ croupier montre 10 │ 7 hit → 18 hold              │ 18 contre 23 │ VICTOIRE (R = +1)
+  Main 28 │ croupier montre 10 │ 20 hold                      │ 20 contre 24 │ VICTOIRE (R = +1)
+  Main 29 │ croupier montre  6 │ 15 hold                      │ 15 contre 24 │ VICTOIRE (R = +1)
+  Main 30 │ croupier montre  4 │ 19 hold                      │ 19 contre 17 │ VICTOIRE (R = +1)
+  Main 31 │ croupier montre  2 │ 20 hold                      │ 20 contre 18 │ VICTOIRE (R = +1)
+  Main 32 │ croupier montre  4 │ 18 hit                       │ 21 contre 24 │ VICTOIRE (R = +1)
+  Main 33 │ croupier montre  8 │ 16 hit                       │ 23 contre 16 │ DÉFAITE (R = -1)
+  Main 34 │ croupier montre  7 │ 15 hit                       │ 24 contre 13 │ DÉFAITE (R = -1)
+  Main 35 │ croupier montre 10 │ 15 hold                      │ 15 contre 17 │ DÉFAITE (R = -1)
+  Main 36 │ croupier montre  2 │ 13 hit                       │ 23 contre 12 │ DÉFAITE (R = -1)
+  Main 37 │ croupier montre  8 │ 12 hold                      │ 12 contre 18 │ DÉFAITE (R = -1)
+  Main 38 │ croupier montre  4 │ 14 hold                      │ 14 contre 21 │ DÉFAITE (R = -1)
+  Main 39 │ croupier montre 10 │ 16 hold                      │ 16 contre 20 │ DÉFAITE (R = -1)
+  Main 40 │ croupier montre  8 │ 13 hit → 15 hit → 20 hold    │ 20 contre 18 │ VICTOIRE (R = +1)
+  Main 41 │ croupier montre 10 │ 19 hold                      │ 19 contre 20 │ DÉFAITE (R = -1)
+  Main 42 │ croupier montre  3 │ 18 hold                      │ 18 contre 23 │ VICTOIRE (R = +1)
+  Main 43 │ croupier montre 10 │ 16 hit                       │ 23 contre 15 │ DÉFAITE (R = -1)
+  Main 44 │ croupier montre 11 │ 18 hold                      │ 18 contre 22 │ VICTOIRE (R = +1)
+  Main 45 │ croupier montre 10 │ 14 hit                       │ 23 contre 18 │ DÉFAITE (R = -1)
+  Main 46 │ croupier montre  9 │ 12 hit → 18 hold             │ 18 contre 19 │ DÉFAITE (R = -1)
+  Main 47 │ croupier montre  3 │ 16 hit                       │ 21 contre 17 │ VICTOIRE (R = +1)
+  Main 48 │ croupier montre  8 │ 20 hold                      │ 20 contre 20 │ NUL (R = +0)
+  Main 49 │ croupier montre  3 │ 19 hold                      │ 19 contre 19 │ NUL (R = +0)
+  Main 50 │ croupier montre  7 │ 10 hold                      │ 10 contre 17 │ DÉFAITE (R = -1)
+  ── 22 V · 3 N · 25 D  · réserve 850  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 20/20 · epsilon = 0.25 ══
+  Main  1 │ croupier montre 10 │ 7 hold                       │  7 contre 19 │ DÉFAITE (R = -1)
+  Main  2 │ croupier montre  8 │ 20 hold                      │ 20 contre 17 │ VICTOIRE (R = +1)
+  Main  3 │ croupier montre  7 │ 20 hold                      │ 20 contre 26 │ VICTOIRE (R = +1)
+  Main  4 │ croupier montre  5 │ 16 hold                      │ 16 contre 25 │ VICTOIRE (R = +1)
+  Main  5 │ croupier montre  6 │ 19 hold                      │ 19 contre 22 │ VICTOIRE (R = +1)
+  Main  6 │ croupier montre 10 │ 14 hit                       │ 21 contre 20 │ VICTOIRE (R = +1)
+  Main  7 │ croupier montre  5 │ 13 hit → 17 hit → 19 hold    │ 19 contre 18 │ VICTOIRE (R = +1)
+  Main  8 │ croupier montre  5 │ 20 hold                      │ 20 contre 21 │ DÉFAITE (R = -1)
+  Main  9 │ croupier montre  7 │ 14 hold                      │ 14 contre 17 │ DÉFAITE (R = -1)
+  Main 10 │ croupier montre 10 │ 18 hit                       │ 28 contre 20 │ DÉFAITE (R = -1)
+  Main 11 │ croupier montre  2 │ 5 hit → 9 hit → 12 hit → 17 hold │ 17 contre 26 │ VICTOIRE (R = +1)
+  Main 12 │ croupier montre  9 │ 14 hit                       │ 24 contre 19 │ DÉFAITE (R = -1)
+  Main 13 │ croupier montre 10 │ 12 hold                      │ 12 contre 19 │ DÉFAITE (R = -1)
+  Main 14 │ croupier montre  4 │ 5 hold                       │  5 contre 18 │ DÉFAITE (R = -1)
+  Main 15 │ croupier montre  7 │ 15 hold                      │ 15 contre 20 │ DÉFAITE (R = -1)
+  Main 16 │ croupier montre  7 │ 15 hold                      │ 15 contre 17 │ DÉFAITE (R = -1)
+  Main 17 │ croupier montre  8 │ 20 hold                      │ 20 contre 19 │ VICTOIRE (R = +1)
+  Main 18 │ croupier montre 10 │ 16 hold                      │ 16 contre 23 │ VICTOIRE (R = +1)
+  Main 19 │ croupier montre 11 │ 20 hit                       │ 21 contre 19 │ VICTOIRE (R = +1)
+  Main 20 │ croupier montre  4 │ 13 hit                       │ 23 contre 14 │ DÉFAITE (R = -1)
+  Main 21 │ croupier montre 10 │ 17 hold                      │ 17 contre 22 │ VICTOIRE (R = +1)
+  Main 22 │ croupier montre  2 │ 14 hold                      │ 14 contre 17 │ DÉFAITE (R = -1)
+  Main 23 │ croupier montre  5 │ 12 hit                       │ 21 contre 20 │ VICTOIRE (R = +1)
+  Main 24 │ croupier montre  4 │ 13 hit                       │ 23 contre 12 │ DÉFAITE (R = -1)
+  Main 25 │ croupier montre 11 │ (aucune décision)            │ 18 contre 21 │ DÉFAITE
+  Main 26 │ croupier montre  2 │ 13 hold                      │ 13 contre 26 │ VICTOIRE (R = +1)
+  Main 27 │ croupier montre  9 │ 14 hit → 18 hold             │ 18 contre 20 │ DÉFAITE (R = -1)
+  Main 28 │ croupier montre  2 │ 17 hold                      │ 17 contre 17 │ NUL (R = +0)
+  Main 29 │ croupier montre  7 │ 20 hold                      │ 20 contre 18 │ VICTOIRE (R = +1)
+  Main 30 │ croupier montre 10 │ 12 hold                      │ 12 contre 19 │ DÉFAITE (R = -1)
+  Main 31 │ croupier montre  7 │ 13 hit → 14 hit → 18 hold    │ 18 contre 23 │ VICTOIRE (R = +1)
+  Main 32 │ croupier montre 11 │ (aucune décision)            │ 18 contre 21 │ DÉFAITE
+  Main 33 │ croupier montre  5 │ 15 hold                      │ 15 contre 19 │ DÉFAITE (R = -1)
+  Main 34 │ croupier montre  7 │ (aucune décision)            │ 21 contre 17 │ VICTOIRE
+  Main 35 │ croupier montre 10 │ 10 hit → 17 hit → 19 hold    │ 19 contre 20 │ DÉFAITE (R = -1)
+  Main 36 │ croupier montre  4 │ 13 hit                       │ 23 contre 13 │ DÉFAITE (R = -1)
+  Main 37 │ croupier montre  6 │ 6 hit → 12 hit               │ 22 contre 16 │ DÉFAITE (R = -1)
+  Main 38 │ croupier montre  5 │ 20 hit                       │ 30 contre 13 │ DÉFAITE (R = -1)
+  Main 39 │ croupier montre  9 │ 12 hit → 13 hit → 20 hold    │ 20 contre 22 │ VICTOIRE (R = +1)
+  Main 40 │ croupier montre 10 │ 20 hold                      │ 20 contre 18 │ VICTOIRE (R = +1)
+  Main 41 │ croupier montre  3 │ 16 hit                       │ 24 contre  6 │ DÉFAITE (R = -1)
+  Main 42 │ croupier montre 10 │ (aucune décision)            │ 21 contre 15 │ VICTOIRE
+  Main 43 │ croupier montre  8 │ 9 hit → 19 hold              │ 19 contre 19 │ NUL (R = +0)
+  Main 44 │ croupier montre 10 │ 15 hold                      │ 15 contre 20 │ DÉFAITE (R = -1)
+  Main 45 │ croupier montre 10 │ 18 hold                      │ 18 contre 20 │ DÉFAITE (R = -1)
+  Main 46 │ croupier montre  3 │ 16 hit → 19 hold             │ 19 contre 18 │ VICTOIRE (R = +1)
+  Main 47 │ croupier montre  5 │ 16 hold                      │ 16 contre 19 │ DÉFAITE (R = -1)
+  Main 48 │ croupier montre  2 │ 20 hold                      │ 20 contre 24 │ VICTOIRE (R = +1)
+  Main 49 │ croupier montre 10 │ (aucune décision)            │ 10 contre 21 │ DÉFAITE
+  Main 50 │ croupier montre  3 │ 18 hold                      │ 18 contre 20 │ DÉFAITE (R = -1)
+  ── 21 V · 2 N · 27 D  · réserve 700  · fin : hand_limit
+
+══ MESURE · séance 1/2 · epsilon = 0 ══
+  Main  1 │ croupier montre  7 │ 17 hold                      │ 17 contre 18 │ DÉFAITE
+  Main  2 │ croupier montre 11 │ 20 hold                      │ 20 contre 18 │ VICTOIRE
+  Main  3 │ croupier montre 10 │ 17 hold                      │ 17 contre 20 │ DÉFAITE
+  Main  4 │ croupier montre  3 │ 13 hit → 19 hold             │ 19 contre 22 │ VICTOIRE
+  Main  5 │ croupier montre  3 │ 9 hold                       │  9 contre 19 │ DÉFAITE
+  Main  6 │ croupier montre  7 │ 14 hit                       │ 22 contre 17 │ DÉFAITE
+  Main  7 │ croupier montre  2 │ 13 hold                      │ 13 contre 26 │ VICTOIRE
+  Main  8 │ croupier montre  8 │ (aucune décision)            │ 21 contre 18 │ VICTOIRE
+  Main  9 │ croupier montre  6 │ 8 hit → 19 hold              │ 19 contre 18 │ VICTOIRE
+  Main 10 │ croupier montre  3 │ 15 hold                      │ 15 contre 22 │ VICTOIRE
+  Main 11 │ croupier montre  9 │ 10 hit → 20 hold             │ 20 contre 18 │ VICTOIRE
+  Main 12 │ croupier montre  6 │ 15 hold                      │ 15 contre 18 │ DÉFAITE
+  Main 13 │ croupier montre 10 │ 15 hold                      │ 15 contre 20 │ DÉFAITE
+  Main 14 │ croupier montre 10 │ 11 hit → 13 hit → 18 hold    │ 18 contre 17 │ VICTOIRE
+  Main 15 │ croupier montre 11 │ 16 hit                       │ 26 contre 15 │ DÉFAITE
+  Main 16 │ croupier montre  2 │ 17 hold                      │ 17 contre 19 │ DÉFAITE
+  Main 17 │ croupier montre 10 │ 8 hold                       │  8 contre 20 │ DÉFAITE
+  Main 18 │ croupier montre  4 │ 17 hold                      │ 17 contre 22 │ VICTOIRE
+  Main 19 │ croupier montre 11 │ 15 hit                       │ 25 contre 17 │ DÉFAITE
+  Main 20 │ croupier montre  3 │ 14 hold                      │ 14 contre 21 │ DÉFAITE
+  Main 21 │ croupier montre  9 │ 17 hold                      │ 17 contre 23 │ VICTOIRE
+  Main 22 │ croupier montre  2 │ 11 hold                      │ 11 contre 19 │ DÉFAITE
+  Main 23 │ croupier montre 10 │ 15 hold                      │ 15 contre 20 │ DÉFAITE
+  Main 24 │ croupier montre  2 │ 13 hold                      │ 13 contre 20 │ DÉFAITE
+  Main 25 │ croupier montre 10 │ 19 hold                      │ 19 contre 23 │ VICTOIRE
+  Main 26 │ croupier montre  4 │ 13 hit → 15 hit → 17 hold    │ 17 contre 20 │ DÉFAITE
+  Main 27 │ croupier montre 10 │ 20 hold                      │ 20 contre 17 │ VICTOIRE
+  Main 28 │ croupier montre 11 │ 13 hit                       │ 22 contre 12 │ DÉFAITE
+  Main 29 │ croupier montre 10 │ (aucune décision)            │ 17 contre 21 │ DÉFAITE
+  Main 30 │ croupier montre 10 │ (aucune décision)            │ 13 contre 21 │ DÉFAITE
+  Main 31 │ croupier montre  7 │ 15 hit                       │ 23 contre 18 │ DÉFAITE
+  Main 32 │ croupier montre  9 │ 13 hit                       │ 23 contre 15 │ DÉFAITE
+  Main 33 │ croupier montre 10 │ 8 hold                       │  8 contre 20 │ DÉFAITE
+  Main 34 │ croupier montre  9 │ 15 hit → 17 hold             │ 17 contre 24 │ VICTOIRE
+  Main 35 │ croupier montre  6 │ 11 hit                       │ 21 contre 19 │ VICTOIRE
+  Main 36 │ croupier montre 10 │ 18 hold                      │ 18 contre 22 │ VICTOIRE
+  Main 37 │ croupier montre 10 │ (aucune décision)            │ 13 contre 21 │ DÉFAITE
+  Main 38 │ croupier montre  5 │ 7 hit → 16 hold              │ 16 contre 22 │ VICTOIRE
+  Main 39 │ croupier montre 10 │ 16 hit                       │ 26 contre 12 │ DÉFAITE
+  Main 40 │ croupier montre 10 │ 15 hold                      │ 15 contre 19 │ DÉFAITE
+  Main 41 │ croupier montre 10 │ 9 hit → 17 hold              │ 17 contre 20 │ DÉFAITE
+  Main 42 │ croupier montre  7 │ 8 hit → 19 hit → 13 hit      │ 23 contre 16 │ DÉFAITE
+  Main 43 │ croupier montre  2 │ 12 hit → 17 hold             │ 17 contre 21 │ DÉFAITE
+  Main 44 │ croupier montre  5 │ 20 hold                      │ 20 contre 19 │ VICTOIRE
+  Main 45 │ croupier montre  5 │ 20 hold                      │ 20 contre 19 │ VICTOIRE
+  Main 46 │ croupier montre  3 │ 15 hold                      │ 15 contre 22 │ VICTOIRE
+  Main 47 │ croupier montre 10 │ 14 hit                       │ 21 contre 20 │ VICTOIRE
+  Main 48 │ croupier montre 11 │ (aucune décision)            │  5 contre 21 │ DÉFAITE
+  Main 49 │ croupier montre  7 │ 19 hit                       │ 29 contre 12 │ DÉFAITE
+  Main 50 │ croupier montre 10 │ 8 hold                       │  8 contre 19 │ DÉFAITE
+  ── 20 V · 0 N · 30 D  · réserve 500  · fin : hand_limit
+
+══ MESURE · séance 2/2 · epsilon = 0 ══
+  Main  1 │ croupier montre  9 │ 13 hit → 19 hold             │ 19 contre 22 │ VICTOIRE
+  Main  2 │ croupier montre  9 │ 13 hit → 18 hold             │ 18 contre 21 │ DÉFAITE
+  Main  3 │ croupier montre  7 │ 20 hold                      │ 20 contre 19 │ VICTOIRE
+  Main  4 │ croupier montre  5 │ 20 hold                      │ 20 contre 19 │ VICTOIRE
+  Main  5 │ croupier montre 11 │ 20 hold                      │ 20 contre 19 │ VICTOIRE
+  Main  6 │ croupier montre 10 │ 10 hit → 14 hit              │ 24 contre 12 │ DÉFAITE
+  Main  7 │ croupier montre 10 │ (aucune décision)            │ 20 contre 21 │ DÉFAITE
+  Main  8 │ croupier montre  3 │ 20 hold                      │ 20 contre 20 │ NUL
+  Main  9 │ croupier montre  7 │ 8 hit → 18 hold              │ 18 contre 25 │ VICTOIRE
+  Main 10 │ croupier montre  5 │ 18 hit                       │ 28 contre 10 │ DÉFAITE
+  Main 11 │ croupier montre  6 │ 8 hit → 11 hit → 12 hit      │ 21 contre 17 │ VICTOIRE
+  Main 12 │ croupier montre 11 │ 20 hold                      │ 20 contre 18 │ VICTOIRE
+  Main 13 │ croupier montre  3 │ 18 hold                      │ 18 contre 19 │ DÉFAITE
+  Main 14 │ croupier montre  8 │ 20 hold                      │ 20 contre 18 │ VICTOIRE
+  Main 15 │ croupier montre 10 │ 13 hit → 14 hit              │ 24 contre 13 │ DÉFAITE
+  Main 16 │ croupier montre  5 │ 12 hit → 17 hit → 20 hold    │ 20 contre 20 │ NUL
+  Main 17 │ croupier montre  6 │ 17 hit                       │ 27 contre 16 │ DÉFAITE
+  Main 18 │ croupier montre  2 │ 13 hold                      │ 13 contre 17 │ DÉFAITE
+  Main 19 │ croupier montre  6 │ 16 hit → 17 hit → 17 hit     │ 27 contre 16 │ DÉFAITE
+  Main 20 │ croupier montre  2 │ 18 hold                      │ 18 contre 19 │ DÉFAITE
+  Main 21 │ croupier montre 10 │ 13 hit → 15 hold             │ 15 contre 23 │ VICTOIRE
+  Main 22 │ croupier montre  6 │ 8 hit → 18 hold              │ 18 contre 19 │ DÉFAITE
+  Main 23 │ croupier montre  9 │ 16 hold                      │ 16 contre 26 │ VICTOIRE
+  Main 24 │ croupier montre  7 │ 12 hit → 19 hit              │ 26 contre 18 │ DÉFAITE
+  Main 25 │ croupier montre  9 │ 18 hold                      │ 18 contre 19 │ DÉFAITE
+  Main 26 │ croupier montre 10 │ 14 hit → 18 hold             │ 18 contre 19 │ DÉFAITE
+  Main 27 │ croupier montre  8 │ (aucune décision)            │ 21 contre 18 │ VICTOIRE
+  Main 28 │ croupier montre  3 │ 14 hold                      │ 14 contre 23 │ VICTOIRE
+  Main 29 │ croupier montre 11 │ 17 hit                       │ 27 contre 13 │ DÉFAITE
+  Main 30 │ croupier montre 10 │ 4 hold                       │  4 contre 19 │ DÉFAITE
+  Main 31 │ croupier montre  8 │ 16 hit                       │ 26 contre 14 │ DÉFAITE
+  Main 32 │ croupier montre  4 │ 17 hold                      │ 17 contre 18 │ DÉFAITE
+  Main 33 │ croupier montre  5 │ 13 hit                       │ 22 contre 15 │ DÉFAITE
+  Main 34 │ croupier montre  5 │ (aucune décision)            │ 21 contre  8 │ VICTOIRE
+  Main 35 │ croupier montre 11 │ (aucune décision)            │ 11 contre 21 │ DÉFAITE
+  Main 36 │ croupier montre  6 │ 14 hold                      │ 14 contre 23 │ VICTOIRE
+  Main 37 │ croupier montre  3 │ 17 hold                      │ 17 contre 23 │ VICTOIRE
+  Main 38 │ croupier montre  2 │ 19 hold                      │ 19 contre 21 │ DÉFAITE
+  Main 39 │ croupier montre  2 │ 8 hold                       │  8 contre 18 │ DÉFAITE
+  Main 40 │ croupier montre 10 │ 19 hold                      │ 19 contre 17 │ VICTOIRE
+  Main 41 │ croupier montre  5 │ 16 hold                      │ 16 contre 22 │ VICTOIRE
+  Main 42 │ croupier montre 10 │ 12 hold                      │ 12 contre 21 │ DÉFAITE
+  Main 43 │ croupier montre  4 │ 18 hit → 19 hold             │ 19 contre 17 │ VICTOIRE
+  Main 44 │ croupier montre  3 │ 14 hold                      │ 14 contre 25 │ VICTOIRE
+  Main 45 │ croupier montre  5 │ 7 hit → 16 hold              │ 16 contre 21 │ DÉFAITE
+  Main 46 │ croupier montre  3 │ 20 hold                      │ 20 contre 19 │ VICTOIRE
+  Main 47 │ croupier montre  5 │ 11 hit → 15 hit → 17 hit     │ 27 contre 11 │ DÉFAITE
+  Main 48 │ croupier montre 10 │ (aucune décision)            │ 14 contre 21 │ DÉFAITE
+  Main 49 │ croupier montre  9 │ 11 hold                      │ 11 contre 17 │ DÉFAITE
+  Main 50 │ croupier montre  3 │ 20 hold                      │ 20 contre 17 │ VICTOIRE
+  ── 21 V · 2 N · 27 D  · réserve 700  · fin : hand_limit
+
+Table identique après la mesure : True
+
+══ Table apprise (265 couples) ══
+  état       action    N    S      Q
+  (4, 5)     hit       2   -2  -1.00
+  (4, 5)     hold      1   -1  -1.00
+  (5, 2)     hit       1    1   1.00
+  (5, 2)     hold      1   -1  -1.00
+  (5, 4)     hit       1   -1  -1.00
+  (5, 4)     hold      1   -1  -1.00
+  (5, 5)     hold      1    1   1.00
+  (5, 8)     hold      1   -1  -1.00
+  (5, 10)    hold      1   -1  -1.00
+  (5, 11)    hold      1    1   1.00
+  (6, 2)     hold      1   -1  -1.00
+  (6, 3)     hold      1   -1  -1.00
+  (6, 4)     hold      2    0   0.00
+  (6, 5)     hold      1    1   1.00
+  (6, 6)     hit       2    0   0.00
+  (6, 7)     hold      1   -1  -1.00
+  (6, 8)     hold      1    1   1.00
+  (6, 9)     hit       2   -2  -1.00
+  (6, 9)     hold      1   -1  -1.00
+  (6, 10)    hold      2    0   0.00
+  (7, 2)     hit       1   -1  -1.00
+  (7, 4)     hit       1   -1  -1.00
+  (7, 4)     hold      2   -2  -1.00
+  (7, 5)     hit       1    1   1.00
+  (7, 5)     hold      1   -1  -1.00
+  (7, 6)     hold      2    2   1.00
+  (7, 7)     hit       1   -1  -1.00
+  (7, 8)     hold      2    0   0.00
+  (7, 9)     hold      1    1   1.00
+  (7, 10)    hit       5   -1  -0.20
+  (7, 10)    hold      3   -3  -1.00
+  (8, 2)     hit       2   -2  -1.00
+  (8, 2)     hold      1   -1  -1.00
+  (8, 3)     hit       1    1   1.00
+  (8, 4)     hit       1   -1  -1.00
+  (8, 4)     hold      1    1   1.00
+  (8, 5)     hit       1   -1  -1.00
+  (8, 6)     hit       5   -1  -0.20
+  (8, 6)     hold      1   -1  -1.00
+  (8, 7)     hold      1   -1  -1.00
+  (8, 9)     hit       3   -1  -0.33
+  (8, 9)     hold      1   -1  -1.00
+  (8, 10)    hit       2   -2  -1.00
+  (8, 10)    hold      2    0   0.00
+  (8, 11)    hit       1   -1  -1.00
+  (8, 11)    hold      2    2   1.00
+  (9, 2)     hit       2    0   0.00
+  (9, 2)     hold      1   -1  -1.00
+  (9, 4)     hit       1    0   0.00
+  (9, 5)     hit       2   -2  -1.00
+  (9, 5)     hold      2   -2  -1.00
+  (9, 6)     hit       2   -2  -1.00
+  (9, 6)     hold      2    0   0.00
+  (9, 7)     hit       2   -2  -1.00
+  (9, 7)     hold      2   -2  -1.00
+  (9, 8)     hit       1    0   0.00
+  (9, 8)     hold      3   -1  -0.33
+  (9, 9)     hit       2    0   0.00
+  (9, 10)    hit       8   -2  -0.25
+  (9, 10)    hold      8   -4  -0.50
+  (9, 11)    hit       1   -1  -1.00
+  (10, 2)    hit       3   -3  -1.00
+  (10, 2)    hold      2   -2  -1.00
+  (10, 3)    hit       2   -2  -1.00
+  (10, 3)    hold      2   -2  -1.00
+  (10, 5)    hold      1    1   1.00
+  (10, 6)    hit       1    1   1.00
+  (10, 6)    hold      1    1   1.00
+  (10, 7)    hit       1   -1  -1.00
+  (10, 7)    hold      3   -1  -0.33
+  (10, 9)    hit       1    1   1.00
+  (10, 10)   hit      13   -5  -0.38
+  (10, 10)   hold      2   -2  -1.00
+  (10, 11)   hit       1    0   0.00
+  (10, 11)   hold      1   -1  -1.00
+  (11, 2)    hit       2    0   0.00
+  (11, 3)    hit       1    1   1.00
+  (11, 4)    hold      3    1   0.33
+  (11, 5)    hit       3   -1  -0.33
+  (11, 5)    hold      1   -1  -1.00
+  (11, 6)    hit       1    1   1.00
+  (11, 6)    hold      1   -1  -1.00
+  (11, 7)    hit       2   -2  -1.00
+  (11, 7)    hold      3   -3  -1.00
+  (11, 8)    hit       3   -1  -0.33
+  (11, 8)    hold      1    1   1.00
+  (11, 9)    hold      3    1   0.33
+  (11, 10)   hit       6    2   0.33
+  (11, 10)   hold      5   -1  -0.20
+  (11, 11)   hit       2    2   1.00
+  (11, 11)   hold      1   -1  -1.00
+  (12, 2)    hit       4   -1  -0.25
+  (12, 2)    hold      8   -4  -0.50
+  (12, 3)    hit       6    0   0.00
+  (12, 4)    hit       5    0   0.00
+  (12, 4)    hold      2    0   0.00
+  (12, 5)    hit       3    1   0.33
+  (12, 5)    hold      3   -1  -0.33
+  (12, 6)    hit      13   -2  -0.15
+  (12, 6)    hold      1   -1  -1.00
+  (12, 7)    hit       6    0   0.00
+  (12, 7)    hold      1   -1  -1.00
+  (12, 8)    hit       3   -3  -1.00
+  (12, 8)    hold      3   -3  -1.00
+  (12, 9)    hit      10   -4  -0.40
+  (12, 9)    hold      3   -3  -1.00
+  (12, 10)   hit       3   -3  -1.00
+  (12, 10)   hold     24   -4  -0.17
+  (12, 11)   hit       6   -1  -0.17
+  (12, 11)   hold      1   -1  -1.00
+  (13, 2)    hit       6   -4  -0.67
+  (13, 2)    hold      2    0   0.00
+  (13, 3)    hit       9   -3  -0.33
+  (13, 3)    hold      1   -1  -1.00
+  (13, 4)    hit      12   -6  -0.50
+  (13, 4)    hold      2   -2  -1.00
+  (13, 5)    hit       4    0   0.00
+  (13, 5)    hold      1   -1  -1.00
+  (13, 6)    hit       1   -1  -1.00
+  (13, 6)    hold      9   -1  -0.11
+  (13, 7)    hit       6    0   0.00
+  (13, 7)    hold      1   -1  -1.00
+  (13, 8)    hit       2    0   0.00
+  (13, 8)    hold      2   -2  -1.00
+  (13, 9)    hit       9    1   0.11
+  (13, 9)    hold      3   -1  -0.33
+  (13, 10)   hit      17  -11  -0.65
+  (13, 10)   hold     14  -10  -0.71
+  (13, 11)   hit       6    0   0.00
+  (13, 11)   hold      2   -2  -1.00
+  (14, 2)    hit       4    0   0.00
+  (14, 2)    hold      7   -1  -0.14
+  (14, 3)    hit       1   -1  -1.00
+  (14, 3)    hold      7   -5  -0.71
+  (14, 4)    hit       2   -2  -1.00
+  (14, 4)    hold      9    1   0.11
+  (14, 5)    hit       5   -1  -0.20
+  (14, 5)    hold      8   -6  -0.75
+  (14, 6)    hold      5    1   0.20
+  (14, 7)    hit       5   -3  -0.60
+  (14, 7)    hold      3   -3  -1.00
+  (14, 8)    hit      10   -3  -0.30
+  (14, 8)    hold      1   -1  -1.00
+  (14, 9)    hit      11   -1  -0.09
+  (14, 9)    hold      1   -1  -1.00
+  (14, 10)   hit       9   -1  -0.11
+  (14, 10)   hold     24   -4  -0.17
+  (14, 11)   hit       7    2   0.29
+  (14, 11)   hold      2   -2  -1.00
+  (15, 2)    hit       1   -1  -1.00
+  (15, 2)    hold      6   -2  -0.33
+  (15, 3)    hit       2   -2  -1.00
+  (15, 3)    hold      6   -2  -0.33
+  (15, 4)    hit       9   -7  -0.78
+  (15, 4)    hold      4   -4  -1.00
+  (15, 5)    hit       6   -2  -0.33
+  (15, 5)    hold      2   -2  -1.00
+  (15, 6)    hit       2   -2  -1.00
+  (15, 6)    hold      2    2   1.00
+  (15, 7)    hit       6   -3  -0.50
+  (15, 7)    hold      6   -4  -0.67
+  (15, 8)    hit       2    0   0.00
+  (15, 8)    hold      2   -2  -1.00
+  (15, 9)    hit       9   -1  -0.11
+  (15, 9)    hold      1   -1  -1.00
+  (15, 10)   hit      14   -8  -0.57
+  (15, 10)   hold     11   -3  -0.27
+  (15, 11)   hit       5   -3  -0.60
+  (15, 11)   hold      1   -1  -1.00
+  (16, 2)    hit       3   -3  -1.00
+  (16, 2)    hold     11   -5  -0.45
+  (16, 3)    hit       7   -3  -0.43
+  (16, 3)    hold      3   -3  -1.00
+  (16, 4)    hit       8   -5  -0.62
+  (16, 4)    hold      3   -3  -1.00
+  (16, 5)    hit       5   -5  -1.00
+  (16, 5)    hold      3   -1  -0.33
+  (16, 6)    hit       3    0   0.00
+  (16, 6)    hold      5   -1  -0.20
+  (16, 7)    hit       3   -3  -1.00
+  (16, 7)    hold      4   -4  -1.00
+  (16, 8)    hit       5   -1  -0.20
+  (16, 8)    hold      1   -1  -1.00
+  (16, 9)    hit       2   -2  -1.00
+  (16, 9)    hold      7   -5  -0.71
+  (16, 10)   hit      18  -12  -0.67
+  (16, 10)   hold      7   -5  -0.71
+  (16, 11)   hit       5   -3  -0.60
+  (16, 11)   hold      1   -1  -1.00
+  (17, 2)    hit       1   -1  -1.00
+  (17, 2)    hold      6    4   0.67
+  (17, 3)    hit       7   -5  -0.71
+  (17, 3)    hold      2   -1  -0.50
+  (17, 4)    hit       3   -2  -0.67
+  (17, 4)    hold      5   -3  -0.60
+  (17, 5)    hit       1    1   1.00
+  (17, 5)    hold      8    4   0.50
+  (17, 6)    hit       5   -1  -0.20
+  (17, 6)    hold      3   -1  -0.33
+  (17, 7)    hit       4    0   0.00
+  (17, 7)    hold      2    1   0.50
+  (17, 8)    hit       8    2   0.25
+  (17, 8)    hold      3   -2  -0.67
+  (17, 9)    hold      5    1   0.20
+  (17, 10)   hit       5   -5  -1.00
+  (17, 10)   hold     18   -9  -0.50
+  (17, 11)   hit       1    1   1.00
+  (17, 11)   hold      4    0   0.00
+  (18, 2)    hit       3   -3  -1.00
+  (18, 2)    hold      5    1   0.20
+  (18, 3)    hit       2    0   0.00
+  (18, 3)    hold      8    2   0.25
+  (18, 4)    hit       5    2   0.40
+  (18, 4)    hold      3    0   0.00
+  (18, 5)    hit       6   -2  -0.33
+  (18, 5)    hold      1   -1  -1.00
+  (18, 6)    hit       1   -1  -1.00
+  (18, 6)    hold      4    0   0.00
+  (18, 7)    hold      6    4   0.67
+  (18, 8)    hit       4   -4  -1.00
+  (18, 8)    hold      7    2   0.29
+  (18, 9)    hit       1   -1  -1.00
+  (18, 9)    hold      4   -1  -0.25
+  (18, 10)   hit       8   -8  -1.00
+  (18, 10)   hold     19   -4  -0.21
+  (18, 11)   hit       3   -1  -0.33
+  (18, 11)   hold      6    4   0.67
+  (19, 2)    hit       3   -3  -1.00
+  (19, 2)    hold      2    2   1.00
+  (19, 3)    hold      5    2   0.40
+  (19, 4)    hit       2   -2  -1.00
+  (19, 4)    hold     11    6   0.55
+  (19, 5)    hit       2   -2  -1.00
+  (19, 5)    hold      5    0   0.00
+  (19, 6)    hit       3   -1  -0.33
+  (19, 6)    hold      8    1   0.12
+  (19, 7)    hit       3    1   0.33
+  (19, 8)    hit       2    0   0.00
+  (19, 8)    hold      7    4   0.57
+  (19, 9)    hit       1   -1  -1.00
+  (19, 9)    hold      6    0   0.00
+  (19, 10)   hit      10   -5  -0.50
+  (19, 10)   hold     22   -6  -0.27
+  (19, 11)   hit       2   -2  -1.00
+  (19, 11)   hold      5    4   0.80
+  (20, 2)    hit       3   -3  -1.00
+  (20, 2)    hold     10    4   0.40
+  (20, 3)    hit       1   -1  -1.00
+  (20, 3)    hold      8    5   0.62
+  (20, 4)    hit       3   -1  -0.33
+  (20, 4)    hold      4    3   0.75
+  (20, 5)    hit       4   -4  -1.00
+  (20, 5)    hold      6    2   0.33
+  (20, 6)    hit       1   -1  -1.00
+  (20, 6)    hold     15   14   0.93
+  (20, 7)    hit       3   -3  -1.00
+  (20, 7)    hold      6    6   1.00
+  (20, 8)    hit       4   -2  -0.50
+  (20, 8)    hold      7    6   0.86
+  (20, 9)    hit       2   -2  -1.00
+  (20, 9)    hold     15   12   0.80
+  (20, 10)   hit       7   -5  -0.71
+  (20, 10)   hold     31   20   0.65
+  (20, 11)   hit       2    0   0.00
+  (20, 11)   hold      7    6   0.86

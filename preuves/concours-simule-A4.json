@@ -1,0 +1,96 @@
+{
+ "table_jouee": "preuves/A4-table.json",
+ "empreinte_table_sha256": "7ec7360b0cb1",
+ "avantage": "preuves/A5-avantage.json",
+ "empreinte_avantage_sha256": "af68d7d63216",
+ "graine": "3033",
+ "processus": 8,
+ "duree_s": 1097.2,
+ "moteur": "moteur local, profil de règles du concours (ClientConcoursLocal), boucle de concours.py",
+ "partie": {
+  "solde_depart": 500,
+  "mains": 1000,
+  "mises_du_plan": [
+   25,
+   50,
+   75,
+   100
+  ]
+ },
+ "version_mises_sha256": "7c82939ccff6",
+ "version_agent_sha256": "bc6ac4c62853",
+ "regles": {
+  "défaut 50 (sans mise explicite)": {
+   "parties": 2000,
+   "solde_final_moyen": 42.1,
+   "mediane": 0,
+   "part_ruine": 0.9645,
+   "fins_de_partie": {
+    "hand_limit": 71,
+    "ruin": 1929
+   },
+   "mains_reglees_moyennes": 212.3455,
+   "part_500_ou_plus": 0.03,
+   "part_1000_ou_plus": 0.019,
+   "part_2000_ou_plus": 0.0055,
+   "centile_90": 0,
+   "centile_99": 1550,
+   "maximum": 2900,
+   "meilleur_de_10_attendu": 379.24527659055906
+  },
+  "fixe 25": {
+   "parties": 2000,
+   "solde_final_moyen": 59.75,
+   "mediane": 0,
+   "part_ruine": 0.8995,
+   "fins_de_partie": {
+    "hand_limit": 201,
+    "ruin": 1799
+   },
+   "mains_reglees_moyennes": 400.315,
+   "part_500_ou_plus": 0.0565,
+   "part_1000_ou_plus": 0.0145,
+   "part_2000_ou_plus": 0.0,
+   "centile_90": 50,
+   "centile_99": 1050,
+   "maximum": 1950,
+   "meilleur_de_10_attendu": 452.292723552703
+  },
+  "fixe 100": {
+   "parties": 2000,
+   "solde_final_moyen": 40.35,
+   "mediane": 0,
+   "part_ruine": 0.9835,
+   "fins_de_partie": {
+    "hand_limit": 33,
+    "ruin": 1967
+   },
+   "mains_reglees_moyennes": 106.8595,
+   "part_500_ou_plus": 0.0155,
+   "part_1000_ou_plus": 0.0145,
+   "part_2000_ou_plus": 0.0085,
+   "centile_90": 0,
+   "centile_99": 1600,
+   "maximum": 5300,
+   "meilleur_de_10_attendu": 384.868481616227
+  },
+  "plan esperance": {
+   "parties": 2000,
+   "solde_final_moyen": 125.7125,
+   "mediane": 0,
+   "part_ruine": 0.8955,
+   "fins_de_partie": {
+    "hand_limit": 209,
+    "ruin": 1791
+   },
+   "mains_reglees_moyennes": 221.2445,
+   "part_500_ou_plus": 0.0975,
+   "part_1000_ou_plus": 0.066,
+   "part_2000_ou_plus": 0.0095,
+   "centile_90": 375,
+   "centile_99": 1975,
+   "maximum": 2650,
+   "meilleur_de_10_attendu": 901.094480845824
+  }
+ }
+}

@@ -1,0 +1,8 @@
+strategie_base : 43613 V · 8543 N · 47844 D · gain -2.12 ± 0.15 crédit/main · table identique True · 296.5 s
+strategie_base : 43618 V · 8494 N · 47888 D · gain -2.14 ± 0.15 crédit/main · table identique True · 296.9 s
+A4-table : 43613 V · 8543 N · 47844 D · gain -2.12 ± 0.15 crédit/main · table identique True · 298.8 s
+A4-table : 43618 V · 8494 N · 47888 D · gain -2.14 ± 0.15 crédit/main · table identique True · 299.3 s
+A5-table-fin-entrainement : 43949 V · 8379 N · 47672 D · gain -1.86 ± 0.15 crédit/main · table identique True · 309.2 s
+A5-table-fin-entrainement : 43932 V · 8323 N · 47745 D · gain -1.91 ± 0.15 crédit/main · table identique True · 310.4 s
+A5-table-fin-entrainement : 43980 V · 8259 N · 47761 D · gain -1.89 ± 0.15 crédit/main · table identique True · 319.6 s
+A5-table-fin-entrainement : 43880 V · 8372 N · 47748 D · gain -1.93 ± 0.15 crédit/main · table identique True · 321.5 s

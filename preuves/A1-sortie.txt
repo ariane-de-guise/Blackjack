@@ -1,0 +1,12 @@
+══ Configuration A1 · epsilon = 0.25 · récompenses {'win': 1, 'tie': 0, 'loss': -1} ══
+   mesures à [0, 2000, 4000, 6000, 8000, 10000] · 500 mains par mesure · agent.py c5a1fa975235
+  A1 │      0 mains │ 165 V ·  18 N · 317 D │  33.0 % │ interruptions 0 │   0 couples │ table identique
+  A1 │   2000 mains │ 197 V ·  29 N · 274 D │  39.4 % │ interruptions 0 │ 306 couples │ table identique
+  A1 │   4000 mains │ 217 V ·  36 N · 247 D │  43.4 % │ interruptions 0 │ 326 couples │ table identique
+  A1 │   6000 mains │ 188 V ·  41 N · 271 D │  37.6 % │ interruptions 0 │ 334 couples │ table identique
+  A1 │   8000 mains │ 210 V ·  49 N · 241 D │  42.0 % │ interruptions 0 │ 335 couples │ table identique
+  A1 │  10000 mains │ 209 V ·  44 N · 247 D │  41.8 % │ interruptions 0 │ 336 couples │ table identique
+
+CSV : C:\Users\arian\VSCodeProjects\ESC Blackjack\mes-resultats.csv
+Trace : C:\Users\arian\VSCodeProjects\ESC Blackjack\preuves\A1-trace.json
+Table : C:\Users\arian\VSCodeProjects\ESC Blackjack\preuves\A1-table.json

@@ -1,0 +1,18 @@
+[1m══ Configuration A3-as · epsilon = 0.25 · récompenses {'win': 1, 'tie': 0, 'loss': -1} ══[0m
+[90m   mesures à [0, 25000, 50000, 100000, 200000, 400000, 700000, 1000000, 1500000, 2000000] · 5000 mains par mesure · agent.py 607817d7d2fc[0m
+  A3-as réf. fixe17 │       0 mains │ [32m2056 V[0m · [33m 475 N[0m · [31m2469 D[0m │ [1m 41.1 %[0m │ gain net  -4.13/main │ interruptions 0 │    0 couples │ [32mtable identique[0m
+  A3-as réf. strategie_base │       0 mains │ [32m2181 V[0m · [33m 430 N[0m · [31m2389 D[0m │ [1m 43.6 %[0m │ gain net  -2.08/main │ interruptions 0 │    0 couples │ [32mtable identique[0m
+  A3-as │       0 mains │ [32m1602 V[0m · [33m 210 N[0m · [31m3188 D[0m │ [1m 32.0 %[0m │ gain net -15.86/main │ interruptions 0 │    0 couples │ [32mtable identique[0m
+  A3-as │   25000 mains │ [32m2094 V[0m · [33m 376 N[0m · [31m2530 D[0m │ [1m 41.9 %[0m │ gain net  -4.36/main │ interruptions 0 │  519 couples │ [32mtable identique[0m
+  A3-as │   50000 mains │ [32m2136 V[0m · [33m 411 N[0m · [31m2453 D[0m │ [1m 42.7 %[0m │ gain net  -3.17/main │ interruptions 0 │  519 couples │ [32mtable identique[0m
+  A3-as │  100000 mains │ [32m2138 V[0m · [33m 400 N[0m · [31m2462 D[0m │ [1m 42.8 %[0m │ gain net  -3.24/main │ interruptions 0 │  520 couples │ [32mtable identique[0m
+  A3-as │  200000 mains │ [32m2164 V[0m · [33m 403 N[0m · [31m2433 D[0m │ [1m 43.3 %[0m │ gain net  -2.69/main │ interruptions 0 │  520 couples │ [32mtable identique[0m
+  A3-as │  400000 mains │ [32m2168 V[0m · [33m 421 N[0m · [31m2411 D[0m │ [1m 43.4 %[0m │ gain net  -2.43/main │ interruptions 0 │  520 couples │ [32mtable identique[0m
+  A3-as │  700000 mains │ [32m2154 V[0m · [33m 411 N[0m · [31m2435 D[0m │ [1m 43.1 %[0m │ gain net  -2.81/main │ interruptions 0 │  520 couples │ [32mtable identique[0m
+  A3-as │ 1000000 mains │ [32m2151 V[0m · [33m 411 N[0m · [31m2438 D[0m │ [1m 43.0 %[0m │ gain net  -2.87/main │ interruptions 0 │  520 couples │ [32mtable identique[0m
+
+plateau : aucun gain ≥ 0.005 mise/main sur 2 points; arrêt à 1000000 mains
+
+CSV : C:\Users\arian\VSCodeProjects\ESC Blackjack\mes-resultats.csv
+Trace : C:\Users\arian\VSCodeProjects\ESC Blackjack\preuves\A3-as-trace.json
+Table : C:\Users\arian\VSCodeProjects\ESC Blackjack\preuves\A3-as-table.json (+1322800 visites, 1322800 au total, 520 couples)

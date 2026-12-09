@@ -1,0 +1,53 @@
+Analyse préalable à A5 (2026-11-25) : simulateur maison, hors moteur fourni. Sert seulement à
+estimer la marge; les preuves de A5 sont les mesures faites avec le moteur (preuves/mesures-A5/).
+
+Commande (CPython 3.13, depuis ce dossier) :
+    python regret.py 300000 700 6 basic none hilo2 hilo1 2d hilo2/naif
+
+Regret = crédits par main perdus par rapport au jeu optimal tirer/rester d'un joueur qui connaît
+toutes les cartes non vues (calcul exact). 300 000 mains pour apprendre le modèle du croupier,
+puis 4 200 mains évaluées par politique.
+
+basic      : regret 0.369 ± 0.027   stratégie de base (= politique de A4)
+none       : regret 0.064 ± 0.007   croupier appris par carte visible seulement + cartes non vues pour tirer (= A5)
+hilo2      : regret 0.069 ± 0.007   idem + croupier appris par niveau Hi-Lo (9 niveaux)
+hilo1      : regret 0.068 ± 0.007   idem, 17 niveaux
+2d         : regret 0.055 ± 0.006   idem, niveaux (richesse en 10, richesse en 2–6)
+hilo2/naif : regret 0.069 ± 0.007   hilo2 sans correction pour la carte cachée
+205 s
+
+────────────────────────────────────────────────────────────────────────────────────────────────
+Étude préalable de la mise variable du concours (2026-11-25), même simulateur maison.
+Commande : python etude_mises.py 150000 400     (2 700 000 mains d'apprentissage, 7 200 parties)
+Partie : 1 000 mains, 500 GP au départ, ruine sous 25 GP (sous 50 GP pour « fixe50 », sans mise
+explicite). Main jouée comme A5. h2 = avantage appris par niveau Hi-Lo (tranches de 2);
+« 25/100 >x » = miser 100 si l'avantage appris dépasse x, sinon 25; dp = plan par programmation
+dynamique. max10 / max50 = espérance du meilleur solde de 10 / 50 parties.
+
+niveau Hi-Lo : part des mains, avantage moyen (en mises)
+   -6 :  2.33 %   -6.80 %      -5 :  1.89 %   -5.78 %      -4 :  3.33 %   -5.20 %
+   -3 :  5.17 %   -5.41 %      -2 :  8.93 %   -4.90 %      -1 : 17.08 %   -4.61 %
+   +0 : 26.91 %   -4.15 %      +1 : 15.26 %   -3.23 %      +2 :  7.12 %   -2.78 %
+   +3 :  5.20 %   -1.94 %      +4 :  3.02 %   -1.63 %      +5 :  1.65 %   -0.52 %
+   +6 :  2.10 %   +0.19 %
+
+règle             moyenne   ruine   ≥500  ≥1000    P90    P99  max10  max50    max  GP/main
+fixe50               61.3   95.1%   4.3%   2.8%      0   1850    531   1603   3700   -1.901
+fixe25               89.3   86.5%   8.3%   2.6%    375   1275    613   1206   2100   -0.940
+fixe100              46.7   98.0%   1.9%   1.7%      0   2200    440   1732   6200   -3.865
+h2 25/100 >0        106.8   86.5%   9.6%   4.0%    450   1550    732   1437   2675   -0.946
+lin 25/100 >0        99.0   85.9%   9.2%   3.3%    425   1375    670   1300   2325   -0.927
+h2 25/100 >-2%      144.4   88.6%   9.8%   7.0%    450   2325   1038   2152   5325   -1.056
+h2 25/100 >-3%      145.6   90.2%   9.0%   6.8%      0   2600   1093   2413   4650   -1.201
+h2 25/100 >-4%      131.0   92.8%   6.7%   5.4%      0   2950   1061   2713   5325   -1.567
+h2 25/100 >-5%       67.3   97.2%   2.7%   2.3%      0   2775    620   2254   7425   -3.258
+h2 50/100 >0         63.0   95.1%   4.2%   2.8%      0   1900    547   1654   3750   -1.921
+h2 50/100 >-3%       80.2   95.4%   4.3%   3.6%      0   2400    695   2084   5100   -2.077
+audace<1500         154.1   90.2%   9.3%   8.2%      0   2200   1101   2122   3300   -1.385
+audace<1000         154.3   87.9%  11.5%   9.9%    975   1900   1024   1828   3075   -1.243
+fixe100<1500        132.4   92.6%   7.3%   6.8%      0   2225   1005   2141   3450   -2.229
+dp esperance        156.8   87.8%  11.5%   8.1%    750   2150   1072   2034   3600   -1.449
+dp cible 1000       163.3   87.2%  12.3%  11.4%   1050   1875   1048   1790   2525   -1.250
+dp cible 2000       136.2   93.2%   6.5%   6.1%      0   2500   1062   2355   3300   -1.777
+dp racine           159.2   82.4%  14.1%   6.8%    750   1750    968   1655   2400   -1.163
+dp carre            126.6   94.4%   5.5%   5.2%      0   3000   1042   2673   4950   -1.994

@@ -1,0 +1,28 @@
+{
+  "joueur": "strategie_base",
+  "table": null,
+  "empreinte_table_sha256": null,
+  "visites_table": null,
+  "representation": "base",
+  "methode": null,
+  "graine_mesure": "3033",
+  "mains": 100000,
+  "bilan": {
+    "victoires": 43613,
+    "nulles": 8543,
+    "defaites": 47844,
+    "interruptions": 0,
+    "seances": 2003,
+    "fins_de_seance": {
+      "hand_limit": 1984,
+      "ruin": 16,
+      "goal_reached": 2,
+      "explicit_close": 1
+    }
+  },
+  "gain_par_main_credits": -2.1155,
+  "erreur_type_credits": 0.15106123459544477,
+  "table_identique": true,
+  "duree_s": 296.5,
+  "version_agent_sha256": "bc6ac4c62853"
+}

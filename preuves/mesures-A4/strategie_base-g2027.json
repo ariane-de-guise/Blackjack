@@ -1,0 +1,27 @@
+{
+  "joueur": "strategie_base",
+  "table": null,
+  "empreinte_table_sha256": null,
+  "visites_table": null,
+  "representation": "base",
+  "graine_mesure": "2027",
+  "mains": 100000,
+  "bilan": {
+    "victoires": 43721,
+    "nulles": 8337,
+    "defaites": 47942,
+    "interruptions": 0,
+    "seances": 2003,
+    "fins_de_seance": {
+      "hand_limit": 1984,
+      "ruin": 17,
+      "goal_reached": 1,
+      "explicit_close": 1
+    }
+  },
+  "gain_par_main_credits": -2.1105,
+  "erreur_type_credits": 0.1512322977987837,
+  "table_identique": true,
+  "duree_s": 227.3,
+  "version_agent_sha256": "3a0e0a1797e0"
+}

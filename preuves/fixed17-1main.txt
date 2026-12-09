@@ -1,0 +1,4 @@
+nouvelle main
+total 12 -> hit
+total 22, croupier 13 -> loss
+{"session_status": "truncated", "end_reason": "hand_limit", "hands_settled": 1, "bankroll": 950, "results": ["loss"]}

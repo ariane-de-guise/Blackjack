@@ -1,0 +1,27 @@
+{
+  "joueur": "A3-eps-fixe-table",
+  "table": "preuves/A3-eps-fixe-table.json",
+  "empreinte_table_sha256": "e7b18923fe8e",
+  "visites_table": 1275015,
+  "representation": "as+compte",
+  "graine_mesure": "1116",
+  "mains": 100000,
+  "bilan": {
+    "victoires": 43509,
+    "nulles": 8104,
+    "defaites": 48387,
+    "interruptions": 0,
+    "seances": 2003,
+    "fins_de_seance": {
+      "hand_limit": 1985,
+      "ruin": 16,
+      "goal_reached": 1,
+      "explicit_close": 1
+    }
+  },
+  "gain_par_main_credits": -2.439,
+  "erreur_type_credits": 0.1513754035172161,
+  "table_identique": true,
+  "duree_s": 365.7,
+  "version_agent_sha256": "607817d7d2fc"
+}

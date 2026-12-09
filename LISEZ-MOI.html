@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guide central de l’ESC Blackjack : préparer le projet, construire un joueur, le faire apprendre, comparer et remettre.">
+  <title>ESC Blackjack — Guide du projet v1.2</title>
+  <style>
+    :root { color-scheme: light; --ink:#172033; --panel:#223451; --paper:#F7F3EA; --teal:#2F9E99; --coral:#F06C5B; --gold:#EDB644; --muted:#667085; --line:#d8dfe6; }
+    * { box-sizing:border-box; }
+    html { scroll-padding-top:1.5rem; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:Aptos,"Segoe UI",sans-serif; font-size:18px; line-height:1.6; }
+    main { max-width:960px; margin:auto; padding:48px 42px 64px; background:white; }
+    header { margin-bottom:26px; }
+    .eyebrow { margin:0 0 12px; color:var(--muted); font-size:.77rem; font-weight:700; letter-spacing:.09em; text-transform:uppercase; }
+    h1 { margin:0; font-size:clamp(2rem,5vw,3rem); line-height:1.12; letter-spacing:-.025em; }
+    .accent { width:64px; height:4px; background:var(--coral); margin:20px 0; }
+    .lead { font-size:1.15rem; max-width:70ch; margin:0 0 12px; }
+    .meta,.small { font-size:.88rem; color:var(--muted); }
+    h2 { margin:0 0 22px; padding-bottom:12px; border-bottom:2px solid var(--teal); font-size:1.7rem; line-height:1.25; }
+    h3 { font-size:1.17rem; line-height:1.35; margin:28px 0 10px; }
+    section { margin-top:50px; }
+    p { margin:0 0 16px; }
+    li { margin:7px 0; }
+    ul,ol { padding-left:1.4em; margin:12px 0 20px; }
+    a { color:#185e74; text-underline-offset:3px; }
+    a:hover { color:var(--ink); }
+    a:focus-visible,summary:focus-visible { outline:3px solid var(--gold); outline-offset:4px; }
+    nav { display:flex; flex-wrap:wrap; gap:8px; margin:24px 0; }
+    nav a { border:1px solid var(--line); border-radius:5px; padding:7px 12px; font-size:.9rem; text-decoration:none; background:white; }
+    nav a:hover { border-color:var(--teal); background:#f0f8f7; }
+    .note { background:#eef5fb; border-left:4px solid #5985a6; padding:16px 20px; margin:22px 0; border-radius:0 5px 5px 0; }
+    .note p:last-child { margin-bottom:0; }
+    .attention { background:#fff7e6; border-left-color:var(--gold); }
+    .checkpoint { background:#eff8f6; border-left-color:var(--teal); }
+    .quiet { background:#f1f3f6; border-left-color:#9ca7b5; }
+    code,kbd,pre { font-family:"Aptos Mono",Consolas,monospace; }
+    code { font-size:.88em; overflow-wrap:anywhere; background:#f0f2f5; border-radius:3px; padding:.08em .25em; }
+    pre { background:var(--panel); color:white; padding:18px 20px; border-radius:5px; line-height:1.55; font-size:.88rem; white-space:pre-wrap; overflow-wrap:anywhere; tab-size:4; }
+    pre code { background:none; color:inherit; padding:0; font-size:inherit; }
+    .code-label { margin:20px 0 -6px; color:var(--muted); font-size:.82rem; font-weight:600; }
+    .table-wrap { overflow-x:auto; margin:18px 0 22px; }
+    table { width:100%; border-collapse:collapse; font-size:.95rem; }
+    caption { text-align:left; font-size:.85rem; color:var(--muted); padding:0 0 8px; }
+    th { text-align:left; background:var(--panel); color:white; font-weight:600; }
+    th code { color:white; background:#344968; }
+    th,td { vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line); overflow-wrap:anywhere; }
+    tbody tr:nth-child(even) { background:#f5f7f9; }
+    details { border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:0 16px; margin:22px 0; background:#fafbfd; }
+    details+details { margin-top:-23px; }
+    summary { cursor:pointer; padding:15px 0; font-weight:600; line-height:1.4; }
+    details[open] { padding-bottom:16px; }
+    details[open]>summary { margin-bottom:8px; }
+    .back { display:inline-block; margin-top:10px; font-size:.83rem; }
+    .checklist { list-style:none; padding-left:0; }
+    .checklist li { position:relative; padding-left:1.6em; }
+    .checklist li::before { content:"□"; position:absolute; left:0; color:var(--muted); }
+    footer { border-top:1px solid var(--line); margin-top:48px; padding-top:20px; font-size:.85rem; color:var(--muted); }
+    .skip { position:absolute; left:-9999px; }
+    .skip:focus { position:static; display:block; background:white; padding:10px; }
+    @media(max-width:600px) {
+      body { font-size:17px; }
+      main { padding:28px 20px 40px; }
+      section { margin-top:38px; }
+      h2 { font-size:1.45rem; }
+      nav { gap:6px; }
+      nav a { padding:7px 9px; }
+      .note { padding:13px 14px; }
+      pre { padding:15px; font-size:.8rem; }
+      th,td { padding:9px; }
+      details { padding-left:12px; padding-right:12px; }
+    }
+    @media print {
+      body { background:white; font-size:11pt; }
+      main { max-width:none; padding:0; }
+      nav,.back,.skip { display:none; }
+      section { margin-top:24px; }
+      h2,h3,summary { break-after:avoid; }
+      tr,pre,.note { break-inside:avoid; }
+      pre { color:var(--ink); background:#eef1f5; border:1px solid var(--line); }
+      details { background:white; }
+      details::details-content { content-visibility:visible; height:auto; }
+      a { color:inherit; }
+    }
+  </style>
+</head>
+<body>
+<a class="skip" href="#demarrer">Aller aux étapes de démarrage</a>
+<main id="haut">
+  <header>
+    <p class="eyebrow">Nouvelles technologies · 420-5D4-ST · A26</p>
+    <h1>ESC Blackjack<br>Guide du projet</h1>
+    <div class="accent" aria-hidden="true"></div>
+    <p class="lead">Construire un joueur Python, le faire apprendre, puis expliquer ce que les expériences permettent de conclure.</p>
+    <p class="meta">En binôme · 40 % du cours · Remise à la fin de la rencontre 15<br>Guide v1.2 du 26 octobre 2026 · Exigences des consignes et de la grille v1.2</p>
+  </header>
+
+  <nav aria-label="Sommaire du guide">
+    <a href="#projet">1. Le projet</a>
+    <a href="#demarrer">2. Démarrer</a>
+    <a href="#joueur">3. Fixed-17</a>
+    <a href="#apprendre">4. Apprendre</a>
+    <a href="#comparer">5. Comparer</a>
+    <a href="#remettre">6. Remettre</a>
+    <a href="#reference">Référence technique</a>
+  </nav>
+
+  <div class="note">
+    <p><strong>Commencer ici.</strong> Après extraction complète du ZIP, ouvrir ce fichier à côté du dossier <code>jeu-fourni</code>. Pour un premier démarrage, suivre les sections 2 et 3 dans l’ordre. En rencontre 09, poursuivre jusqu’à la première mise à jour de la section 4. La sélection apprise et le gel sont complétés en rencontre 10. Les détails repliés se consultent au moment indiqué; ils n’ajoutent pas d’activités.</p>
+  </div>
+
+  <section id="projet" aria-labelledby="titre-projet">
+    <h2 id="titre-projet">1. Comprendre le travail à réaliser</h2>
+    <p>Le <strong>moteur fourni</strong> distribue les cartes, calcule les totaux et les résultats, vérifie les actions et gère la réserve. Le <strong>binôme</strong> programme le joueur : représentation, décisions, trajectoires, récompenses, apprentissage, expériences et tests de son code.</p>
+    <p>Le projet final compare <strong>deux références sans apprentissage</strong> et <strong>quatre configurations apprenantes</strong>. Une seule architecture paramétrable suffit.</p>
+    <div class="table-wrap">
+      <table>
+        <caption>Les six éléments à comparer à la fin du projet</caption>
+        <thead><tr><th scope="col">Élément</th><th scope="col">Rôle</th></tr></thead>
+        <tbody>
+          <tr><td>Aléatoire</td><td>Choisir uniformément entre les actions légales.</td></tr>
+          <tr><td>Fixed-17</td><td>Tirer sous 17; rester à partir de 17.</td></tr>
+          <tr><td>A1 → A2</td><td>Un système initial de récompenses, puis un ajustement identifié et mesuré.</td></tr>
+          <tr><td>B1 → B2</td><td>Un système alternatif de récompenses, puis un ajustement identifié et mesuré.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>La qualité du programme, de la démarche et de l’interprétation est évaluée. Aucun taux de victoire minimal ni dépassement d’une référence n’est exigé. L’as utilisable comme entrée supplémentaire, la mémoire des cartes et les essais supplémentaires restent facultatifs.</p>
+    <p><strong>À conserver tout au long du travail :</strong> code, configurations, tests, preuves et quelques lignes dans le journal existant. Les livrables documentaires finaux sont un README d’exécution, un journal et une synthèse en Markdown. Aucun rapport séparé par essai.</p>
+    <a class="back" href="#haut">Retour au sommaire ↑</a>
+  </section>
+
+  <section id="demarrer" aria-labelledby="titre-demarrer">
+    <h2 id="titre-demarrer">2. Obtenir un premier lancement local</h2>
+    <p><strong>Résultat attendu :</strong> le moteur est accessible, une commande fournie produit une observation et le fichier du binôme peut importer le moteur. Aucun service, réseau ou jeton n’est nécessaire.</p>
+
+    <h3>2.1 Ouvrir le bon dossier</h3>
+    <p>Extraire toute l’archive ESC. Ouvrir dans l’éditeur <strong>le dossier qui contient <code>jeu-fourni</code></strong>. Conserver le code du moteur séparé du code du binôme. Un projet déjà commencé peut être poursuivi.</p>
+    <pre aria-label="Organisation de départ proposée"><code>projet-esc/                 ← ouvrir ce dossier dans l’éditeur
+  LISEZ-MOI.html           ← ce guide
+  jeu-fourni/               ← moteur existant, à conserver
+    src/blackjack/
+    examples/
+    tests/
+  soutiens-demarrage/       ← observations publiques existantes
+  agent.py                  ← fichier du binôme à créer ou à reprendre
+  Journal.md                ← journal du binôme</code></pre>
+    <p>Le nom <code>projet-esc</code> est indicatif. Les commandes ci-dessous supposent que <code>jeu-fourni</code> et <code>agent.py</code> sont directement dans ce dossier. Si le code possède déjà une autre organisation, garder celle-ci et adapter ses chemins.</p>
+
+    <h3>2.2 Vérifier Python 3.13</h3>
+    <p>Ouvrir un terminal <strong>PowerShell dans ce dossier racine</strong>, puis exécuter :</p>
+    <pre data-check="version"><code>Get-Location
+Test-Path .\jeu-fourni\src\blackjack
+py -3.13 -c "import sys; print(sys.version); print(sys.executable)"</code></pre>
+    <p><strong>Attendu :</strong> le dossier affiché est celui du projet, le contrôle du chemin renvoie <code>True</code> et la version commence par <code>3.13.</code>. Le jeu cible CPython 3.13 Windows x64; le correctif de référence est 3.13.16, avec essais locaux aussi sur 3.13.14.</p>
+    <p>Si le lanceur ne trouve pas 3.13, suivre le <a href="#depannage">repli avec le chemin explicite de Python</a> avant de continuer.</p>
+    <div class="note attention">
+      <p><strong>Le bon interpréteur.</strong> L’environnement général de données du cours est en Python 3.12. Pour l’ESC, employer explicitement Python 3.13. La commande <code>python</code> seule et le bouton d’exécution de l’éditeur peuvent désigner un autre interpréteur. Pour ce démarrage, utiliser les commandes du terminal ci-dessous.</p>
+    </div>
+
+    <h3>2.3 Rendre le moteur accessible dans ce terminal</h3>
+    <p>Toujours depuis la racine, exécuter ce bloc. Il indique à Python où se trouve le moteur, sans installer de paquet.</p>
+    <pre data-check="import"><code>$env:PYTHONPATH = (Resolve-Path .\jeu-fourni\src).Path
+py -3.13 -c "from blackjack import LocalClient, Limits; print('Moteur accessible')"</code></pre>
+    <p><strong>Attendu :</strong> <code>Moteur accessible</code>. Le moteur utilise seulement la bibliothèque standard. La variable vaut pour <strong>ce terminal</strong> et ses programmes : refaire ce bloc après l’ouverture d’un nouveau terminal. Elle ne configure pas automatiquement les autres fenêtres de l’éditeur.</p>
+
+    <h3>2.4 Exécuter la vérification fournie</h3>
+    <pre data-check="commandes"><code>py -3.13 .\jeu-fourni\examples\cycle_commandes.py `
+  --max-hands 1 --max-seconds 60 `
+  --idle-seconds 30 --retention-seconds 60 `
+  --actions hold</code></pre>
+    <p><strong>Attendu :</strong> une observation JSON avec <code>session_status</code>, <code>hand_status</code>, <code>legal_actions</code> et <code>result</code>. Repérer le résultat <code>win</code>, <code>tie</code> ou <code>loss</code> dans <code>result.outcome</code>. La valeur exacte varie.</p>
+    <p>Cette commande impose <code>hold</code> sur une main; un naturel peut régler la main dès la distribution. Elle vérifie le branchement. Elle ne construit ni Fixed-17 ni un entraînement.</p>
+
+    <h3>2.5 Passer au fichier du binôme</h3>
+    <p>Créer <code>agent.py</code> à la racine, ou utiliser le point d’entrée existant. Pour vérifier uniquement l’import dans un fichier neuf, y placer :</p>
+    <pre data-check="fichier"><code>from blackjack import LocalClient, Limits
+
+print("Fichier du binôme : moteur accessible")</code></pre>
+    <p>Puis lancer, <strong>dans le même terminal</strong> :</p>
+    <pre data-check="lancer-fichier"><code>py -3.13 .\agent.py</code></pre>
+    <p>Le message confirme l’import. Le cycle de jeu sera programmé à la section suivante. <strong>Ne pas remplacer un programme déjà commencé par cet extrait</strong> : y vérifier seulement que les imports fonctionnent. Le nom <code>agent.py</code> n’est pas imposé.</p>
+    <div class="note checkpoint">
+      <p><strong>Passer à la suite lorsque :</strong> la version et l’import sont vérifiés, la commande fournie affiche un résultat, et le fichier du binôme s’exécute avec le même Python. Conserver la commande et une sortie utile.</p>
+    </div>
+    <details id="depannage">
+      <summary>En cas de blocage : Python, chemin ou import</summary>
+      <ul>
+        <li><strong><code>Test-Path</code> renvoie <code>False</code> :</strong> vérifier l’extraction complète et ouvrir PowerShell dans le dossier contenant réellement <code>jeu-fourni</code>. Entrer dans ce dossier avant de reprendre à 2.2.</li>
+        <li><strong><code>py</code> est absent ou ne trouve pas 3.13 :</strong> employer le chemin du Python 3.13 fourni ou accessible sur le poste. Avec un chemin contenant des espaces, PowerShell demande l’opérateur <code>&amp;</code>. Exemple de syntaxe à adapter :</li>
+      </ul>
+      <pre><code>$pythonEsc = 'C:\chemin-reel\Python313\python.exe'
+&amp; $pythonEsc -c "import sys; print(sys.version); print(sys.executable)"</code></pre>
+      <p>Après vérification de 3.13, remplacer <code>py -3.13</code> par <code>&amp; $pythonEsc</code> dans les commandes du guide. Si aucun Python compatible n’est accessible, signaler le poste et la sortie au professeur.</p>
+      <ul>
+        <li><strong><code>No module named blackjack</code> :</strong> reprendre 2.3 dans le terminal utilisé pour lancer le fichier. Vérifier le dossier courant et le chemin <code>jeu-fourni/src</code>.</li>
+        <li><strong>L’éditeur souligne l’import, mais le terminal fonctionne :</strong> choisir dans l’éditeur l’interpréteur 3.13 réellement affiché à 2.2. Le lancement vérifié reste celui du terminal.</li>
+        <li><strong>Un accès est indisponible :</strong> conserver attendu, observé et sortie. Les extraits publics à la fin du guide permettent de lire et de calculer pendant le rétablissement; ils ne prouvent pas l’exécution du programme du binôme.</li>
+      </ul>
+    </details>
+    <a class="back" href="#haut">Retour au sommaire ↑</a>
+  </section>
+
+  <section id="joueur" aria-labelledby="titre-joueur">
+    <h2 id="titre-joueur">3. Construire et vérifier Fixed-17</h2>
+    <p><strong>Résultat attendu :</strong> le joueur du binôme règle une main, puis enchaîne une courte séance. Il choisit <code>hit</code> sous 17 et <code>hold</code> à partir de 17, seulement quand une décision est permise.</p>
+
+    <h3>3.1 Comprendre le cycle à programmer</h3>
+    <p>Une <strong>main</strong> produit au plus un résultat victoire/nul/défaite. Une <strong>séance</strong> contient plusieurs mains : réserve initiale de 1 000 crédits fictifs, mise fixe de 50, objectif d’au moins 2 000 et ruine sous 50. Le moteur calcule ces faits.</p>
+    <div class="table-wrap">
+      <table>
+        <caption>Cycle du programme : utiliser l’observation retournée par le dernier appel</caption>
+        <thead><tr><th scope="col">État observé</th><th scope="col">Suite à programmer</th></tr></thead>
+        <tbody>
+          <tr><td>Avant la première main</td><td><code>create_session</code> crée la séance en <code>ready</code>. Il reste à distribuer avec <code>start_hand</code>.</td></tr>
+          <tr><td>Séance <code>active</code>, main <code>decision</code></td><td>Lire <code>player_total</code> et <code>legal_actions</code>; choisir selon Fixed-17; transmettre l’action avec <code>act</code>.</td></tr>
+          <tr><td>Séance <code>active</code>, main <code>hand_over</code></td><td>Lire et conserver le résultat une fois. Distribuer explicitement la prochaine main avec <code>start_hand</code>.</td></tr>
+          <tr><td>Séance différente de <code>active</code></td><td>Arrêter les distributions et actions. Conserver <code>end_reason</code> et le nombre de mains réglées.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Chaque mutation reçoit la <code>revision</code> courante et un <code>request_id</code> inédit. Une reprise de commande incertaine garde exactement son identifiant et son contenu. Les <a href="#operations">signatures des cinq méthodes</a> figurent dans ce guide.</p>
+    <p>Un naturel est réglé dès la distribution; un tirage à 21 est aussi réglé automatiquement. Dans ces cas, aucune décision supplémentaire n’est ajoutée. Les actions viennent de <code>legal_actions</code>, pas d’une supposition.</p>
+
+    <h3>3.2 Avancer par deux essais courts</h3>
+    <ol>
+      <li><strong>Une main :</strong> programmer la règle et son branchement au cycle. Conserver observation avant choix, action acceptée et résultat éventuel.</li>
+      <li><strong>Une nouvelle séance d’au plus cinq mains :</strong> faire enchaîner les distributions par le programme tant que la séance reste active. Cinq séances indépendantes d’une main ne remplacent pas cet essai.</li>
+    </ol>
+    <div class="table-wrap">
+      <table>
+        <caption>Les quatre paramètres à transmettre à <code>Limits</code> pour ces essais</caption>
+        <thead><tr><th scope="col">Paramètre</th><th scope="col">Une main</th><th scope="col">Courte séance</th></tr></thead>
+        <tbody><tr><td><code>max_hands</code></td><td>1</td><td>5</td></tr><tr><td><code>max_seconds</code></td><td>60</td><td>60</td></tr><tr><td><code>idle_seconds</code></td><td>30</td><td>30</td></tr><tr><td><code>retention_seconds</code></td><td>60</td><td>60</td></tr></tbody>
+      </table>
+    </div>
+    <p>Le temps commence à la création; l’inactivité se mesure depuis la dernière mutation acceptée. La rétention permet une reprise après la fin, sans ajouter de temps de jeu. Une explication longue se fait sur une sortie sauvegardée. Les bornes des essais courts ne remplacent pas celles de la comparaison finale.</p>
+
+    <h3>3.3 Vérifier le comportement du joueur</h3>
+    <ul>
+      <li>Décision à 16 : <code>hit</code>; à 17 ou 20 : <code>hold</code>. Le total calculé par le moteur fait foi, même avec un as.</li>
+      <li>Naturel ou 21 déjà réglé : aucun <code>act</code> ajouté.</li>
+      <li>Main réglée : nouvelle distribution explicite si la séance continue; séance finale : arrêt.</li>
+      <li>Observation relue : aucune action ni statistique comptée une deuxième fois.</li>
+      <li>Interruption sans règlement : aucun résultat de défaite inventé.</li>
+    </ul>
+    <p>Concevoir des tests ciblés du code du binôme avec des observations publiques contrôlées, puis exécuter les essais d’intégration. Une partie aléatoire ne garantit pas le passage au seuil 16/17; les tests du moteur fourni ne remplacent pas ceux du joueur.</p>
+    <div class="note checkpoint">
+      <p><strong>Passer à l’apprentissage lorsque :</strong> une main et une courte séance sont exécutées, leur arrêt est expliqué et les propres tests sont repérables. Chaque membre explique une décision et une transition. Si la seule main observée est naturelle, indiquer que le choix de la règle reste à vérifier.</p>
+    </div>
+    <a class="back" href="#haut">Retour au sommaire ↑</a>
+  </section>
+
+  <section id="apprendre" aria-labelledby="titre-apprendre">
+    <h2 id="titre-apprendre">4. Relier l’expérience aux décisions</h2>
+    <p><strong>Rencontre 09 :</strong> obtenir une trajectoire et une première mise à jour recalculable. <strong>Rencontre 10 :</strong> utiliser les estimations dans les choix, puis vérifier le gel en mesure. Il s’agit du même premier jalon.</p>
+
+    <h3>4.1 Représenter l’état et conserver les visites</h3>
+    <p>L’état initial du modèle est le couple <strong>(total du joueur, valeur de la carte visible du croupier)</strong>. Lire <code>player_total</code> et le <code>rank</code> de <code>dealer_upcard</code> : as = 11, figures = 10. Les décisions portent sur des totaux 4 à 20.</p>
+    <p>Conserver, dans l’ordre, les couples état–action <strong>avant chaque action réellement acceptée</strong> pendant la main. Cette liste est la trajectoire. Statuts, identifiants et révisions servent à piloter le jeu; ce ne sont pas des entrées du modèle initial. Carte cachée, paquet restant, ordre du paquet, graine, état aléatoire, champs privés et données d’autres équipes sont exclus des entrées de l’agent.</p>
+    <div class="note quiet">
+      <p><strong>Exemple public réel.</strong> Dans <code>premiere-main</code>, le joueur passe de 9 à 11 puis à 21 face à un as visible. Deux <code>hit</code> donnent la trajectoire <code>[(9, 11, hit), (11, 11, hit)]</code>. Le moteur règle ensuite une victoire : deux décisions, une seule main et un seul gain net de +50. Aucun <code>hold</code> à 21. Cet extrait explique le mécanisme; il ne prouve pas l’exécution du joueur du binôme.</p>
+    </div>
+
+    <h3>4.2 Attribuer le retour terminal et vérifier la moyenne</h3>
+    <p>Choisir et justifier les récompenses victoire/nul/défaite. Elles servent à apprendre et se distinguent des gains du jeu (+50/0/−50 crédits). Au règlement, transformer le résultat en récompense <strong>R</strong>, puis attribuer ce retour à <strong>chaque visite</strong> de la trajectoire.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Pour chaque couple état–action</th><th scope="col">Sens et mise à jour</th></tr></thead>
+        <tbody>
+          <tr><td>N</td><td>Nombre de visites ayant reçu un retour. Ajouter 1 par visite.</td></tr>
+          <tr><td>S</td><td>Somme des retours attribués. Ajouter R par visite.</td></tr>
+          <tr><td>Q = S/N</td><td>Estimation moyenne si N &gt; 0. Un couple absent est consulté à 0 sans créer d’entrée.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Deux visites du même couple dans la même main comptent deux fois. Une lecture ou une reprise de réponse ne crée pas de visite. Une révision changée seule ne prouve pas l’acceptation de l’action : vérifier la transition obtenue. Un résultat déjà traité ne reçoit pas une deuxième attribution.</p>
+    <p><strong>Premier essai :</strong> après Fixed-17, utiliser une sélection uniforme parmi les actions légales. Produire une main décisionnelle réglée avec les bornes 1/60/30/60; conserver trajectoire, résultat, R et bilans N/S/Q avant/après. Après vérification, poursuivre dans de nouvelles séances courtes 5/60/30/60, dans le temps disponible.</p>
+    <p>Chaque membre choisit un couple de sa trace, recalcule N, S et Q à la main et compare à la sortie. Garder le <code>hand_id</code> et les occurrences utiles. Une table mise à jour avec des choix aléatoires ne prouve pas encore que le joueur utilise ses estimations.</p>
+    <details>
+      <summary>Un exemple de calcul, à consulter pendant la vérification</summary>
+      <p>Dans le cas déterministe public <code>visite-repetee</code>, la trajectoire est <code>[(13, 9, hit), (13, 9, hit), (15, 9, hold)]</code> et la main est perdue. Le premier total reste 13 après le tirage d’un roi, car l’as passe à 1.</p>
+      <p>Pour illustrer le calcul seulement, supposer qu’avant cette main le premier couple a N = 2 et S = 2. Ces antécédents sont fictifs. Avec une récompense de perte R = −1, ses deux nouvelles visites donnent N = 4, S = 0, Q = 0. Le couple <code>(15, 9, hold)</code>, auparavant absent, donne N = 1, S = −1, Q = −1.</p>
+      <p>Ces valeurs de récompense sont illustratives, au choix du binôme. Le cas public est déterministe, pas un échantillon de performance. Un nul réglé avec R = 0 augmente N; un naturel n’a pas de décision; une main interrompue sans règlement n’attribue aucun retour, même 0.</p>
+    </details>
+
+    <h3>4.3 En rencontre 10 : choisir à partir des estimations</h3>
+    <ul>
+      <li><strong>Exploiter :</strong> choisir une action légale dont Q est maximal. Départager uniformément les maxima égaux.</li>
+      <li><strong>Explorer à l’entraînement :</strong> avec probabilité epsilon = 0,15, choisir uniformément parmi les actions légales; sinon exploiter. L’exploration peut aussi choisir le maximum.</li>
+      <li><strong>Mesurer :</strong> epsilon = 0 et apprentissage désactivé. Les égalités peuvent encore être départagées au hasard. Conserver et comparer les paramètres complets avant/après le passage, y compris N et S.</li>
+    </ul>
+    <p>Exemple : si Q<sub>hit</sub> &gt; Q<sub>hold</sub>, epsilon = 0,15 donne P(hit) = 0,85 + 0,15/2 = 0,925 et P(hold) = 0,075. La méthode initiale est une <strong>moyenne de retours terminaux</strong>; aucune équation de Q-learning ni deuxième famille d’apprentissage n’est imposée.</p>
+
+    <h3>4.4 Garder des tests et une trace courte</h3>
+    <p>Vérifier les inconnus sans insertion, un nul, plusieurs décisions, une visite répétée, un naturel, une interruption, le maximum, les égalités, l’exploration et le gel. Relier les tests au code du binôme et aux calculs attendus.</p>
+    <div class="note checkpoint">
+      <p><strong>J1, dans le journal existant.</strong> En rencontre 09 : état retenu, récompenses et raison, question expérimentale provisoire, version, preuve de Fixed-17 et première mise à jour, blocage et prochaine vérification. En rencontre 10, compléter la même entrée avec un choix utilisant Q et une preuve de gel. Aucun nouveau rapport, dépôt ou score minimal.</p>
+    </div>
+    <details id="rythme">
+      <summary>Repères de temps pour les rencontres 09–10</summary>
+      <p>La trame ESC de R09 dure 200 minutes à partir du cadrage Fixed-17; le retour sur l’activité précédente est distinct. Les minutes sont des repères de travail.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">R09</th><th scope="col">Action ou état attendu</th></tr></thead>
+        <tbody>
+          <tr><td>0–30 min</td><td>Cadrage, démonstration du cycle (8–20) et accès local. À 30 : observation lisible ou incident précis.</td></tr>
+          <tr><td>30–55 min</td><td>Une main Fixed-17 réglée, ou transition bloquante identifiée.</td></tr>
+          <tr><td>55–90 min</td><td>Courte séance jusqu’à 75, puis explication croisée. À 90 : rejoindre l’apprentissage collectif avec preuves ou lacunes nommées.</td></tr>
+          <tr><td>100–137 min</td><td>Récompenses (100–112), moyenne des durées 2, 4, 3 puis ajout de 5 (112–127, calcul à deux), trajectoire et attribution (127–137). Aucun petit programme de durées supplémentaire.</td></tr>
+          <tr><td>137–172 min</td><td>Première mise à jour réelle, puis collecte courte si vérifiée.</td></tr>
+          <tr><td>172–185 min</td><td>Arrêter l’ajout de fonctionnalités; recalculer et expliquer une mise à jour.</td></tr>
+          <tr><td>195–200 min</td><td>Journal, sauvegarde, arrêt.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Marges : 20–30, 90–100 et 185–195 minutes. Total : 80 minutes Fixed-17 + 85 apprentissage + 5 journal + 30 marge. La variante de perte à −2 reste facultative.</p>
+      <p><strong>R10, 40 minutes :</strong> reprise 5 min, sélection 12, exploration 8, mesure figée 10, complément J1 5. Ce créneau complète la chaîne; il ne sert pas à la reconstruire. Les 140 minutes données/premier modèle et les 20 minutes de marge restent prévues pour leurs activités.</p>
+      <p><strong>Entre R09 et R10 :</strong> cible de 90 minutes ESC (20 explication, 35 stabilisation, 25 vérifications, 10 journal) et 60 minutes pour les autres activités, soit 150 minutes au total. Poursuivre les gestes commencés en classe; la sélection apprise et le gel seront enseignés en classe.</p>
+    </details>
+    <p class="small">À la borne annoncée : sauvegarder état, preuve, blocage et prochaine action. La cible générale reste 2 à 3 heures personnelles par intervalle pour toutes les activités du cours, ESC comprise.</p>
+    <a class="back" href="#haut">Retour au sommaire ↑</a>
+  </section>
+
+  <section id="comparer" aria-labelledby="titre-comparer">
+    <h2 id="titre-comparer">5. Comparer dans les mêmes conditions</h2>
+    <p><strong>À réaliser après validation de la chaîne courte.</strong> Définir A1, A2, B1 et B2 dans une architecture paramétrable. Les récompenses numériques sont choisies et justifiées par le binôme.</p>
+    <ul>
+      <li><strong>A1 :</strong> système initial, avec le retour terminal attribué à chaque visite.</li>
+      <li><strong>B1 :</strong> alternative qui change les valeurs des récompenses, leur attribution dans la main, ou les deux; des signaux intermédiaires justifiés sont possibles.</li>
+      <li><strong>A2 et B2 :</strong> un ajustement nommé et mesuré pour chacun des systèmes. Le même ajustement peut être étudié dans les deux si son effet est mesuré séparément. Une modification peut être abandonnée après analyse.</li>
+    </ul>
+    <p>Comparer <strong>B1−A1</strong> pour les systèmes de base, <strong>A2−A1</strong> et <strong>B2−B1</strong> pour les ajustements. Nommer les facteurs modifiés et garder les autres conditions constantes. Un autre epsilon, par exemple, doit être isolé comme facteur étudié.</p>
+
+    <h3>5.1 Appliquer le budget commun</h3>
+    <div class="table-wrap"><table>
+      <caption>Protocole <code>esc-a26-protocole-v2</code> — campagne locale finale</caption>
+      <thead><tr><th scope="col">Phase</th><th scope="col">Budget</th></tr></thead>
+      <tbody>
+        <tr><td>Entraîner chaque configuration</td><td>5 répétitions neuves de 80 séances; au plus 100 mains par séance.</td></tr>
+        <tr><td>Mesurer chaque modèle appris</td><td>Un lot de 24 séances; au plus 300 mains par séance.</td></tr>
+        <tr><td>Mesurer chaque référence</td><td>5 blocs de 24 séances, sans entraînement; au plus 300 mains par séance.</td></tr>
+        <tr><td>Bornes temporelles par séance</td><td><code>max_seconds=120</code>, <code>idle_seconds=30</code>, <code>retention_seconds=60</code>.</td></tr>
+      </tbody>
+    </table></div>
+    <p>Total : <strong>20 modèles appris, 1 600 séances d’entraînement et 720 séances de mesure</strong> (480 pour les modèles appris et 240 pour les références). A2 ne poursuit pas A1, et B2 ne poursuit pas B1 : chaque répétition repart de zéro. La table persiste entre les 80 séances d’un même entraînement; chaque séance repart avec réserve 1 000 et paquet neuf.</p>
+    <p>Conserver les cinq modèles par configuration, sans sélectionner seulement le meilleur. Figer et comparer <strong>tous les paramètres appris avant/après chaque lot</strong>, N/S compris, séparément des compteurs de résultats.</p>
+    <details id="graines">
+      <summary>Avant la campagne : préparer les graines et les preuves</summary>
+      <p>Choisir une base <strong>B</strong>. Pour chaque répétition <strong>r</strong> de 0 à 4 et séance <strong>i</strong> à partir de 0 :</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Flux</th><th scope="col">Graine</th></tr></thead>
+        <tbody>
+          <tr><td>Moteur, entraînement (i = 0–79)</td><td><code>B + 100000 × r + i</code></td></tr>
+          <tr><td>Politique, entraînement (i = 0–79)</td><td><code>B + 10000000 + 100000 × r + i</code></td></tr>
+          <tr><td>Moteur, mesure (i = 0–23)</td><td><code>B + 20000000 + 100000 × r + i</code></td></tr>
+          <tr><td>Politique, mesure (i = 0–23)</td><td><code>B + 30000000 + 100000 × r + i</code></td></tr>
+        </tbody>
+      </table></div>
+      <p>Garder la base et les listes effectives. Employer les mêmes listes entre joueurs d’un bloc; séparer moteur/politique, phases, répétitions et lots sans chevauchement entre phases. Une même graine ne garantit pas les mêmes cartes lorsque les actions diffèrent. Les graines appartiennent au conducteur d’expérience, jamais aux entrées du modèle; des flux distincts ne prouvent pas mathématiquement l’indépendance.</p>
+      <p>Conserver configurations et modèles JSON, traces JSONL par séance et synthèses JSON/CSV. Relier version du code, configuration, modèle, mode, bornes, graines, sorties, durées et empreintes du code/configuration/modèle mesurés. Les traces doivent permettre de recalculer les résultats. Les noms des fonctions et modules restent au choix du binôme.</p>
+      <p>Conserver les mauvais résultats, les troncatures et les incidents. Aucun redémarrage pour effacer un score. Une reprise reste reliée à l’essai initial et ne devient pas une répétition indépendante supplémentaire.</p>
+    </details>
+
+    <h3>5.2 Mesurer des résultats, pas les récompenses internes</h3>
+    <p>Présenter comptes et proportions des victoires, nuls et défaites; gain net moyen par main; réussite dans la séance bornée; nombre et proportion de troncatures. Les tableaux et graphiques nomment version, configuration, mode, bornes, volumes et unités.</p>
+    <details id="mesures">
+      <summary>Au moment de l’analyse : formules et traitement des incidents</summary>
+      <ul>
+        <li><strong>H = victoires + nuls + défaites :</strong> seules les mains réglées comptent. Inclure les naturels; exclure les mains inachevées. Chaque proportion utilise H.</li>
+        <li><strong>Gain net moyen par main = somme des <code>net_gain</code> / H :</strong> crédits fictifs, +50/0/−50 par main. Si H = 0, laisser le ratio absent (<code>null</code>), sans zéro inventé.</li>
+        <li><strong>Réussite bornée = G/A :</strong> G = objectifs atteints; A = objectifs + ruines + troncatures à la borne de mains. Donner aussi le nombre et la proportion de ces troncatures sur A. Si A = 0, le ratio est absent. La réussite éventuelle au-delà de la borne n’est pas mesurée.</li>
+        <li><strong>Incidents séparés :</strong> temps dépassé, expiration, interruption et preuves absentes. Conserver réserve provisoire, réserve avant main et mise en attente. Les mains déjà réglées restent observables, mais ne rendent pas complet un essai interrompu.</li>
+        <li><strong>Issues inconnues :</strong> pour N séances prévues, indiquer les bornes <code>[G/N, (G + incidents + absences)/N]</code>. Ce ne sont pas des intervalles de confiance. Une comparaison finale complète conserve les séances prévues et résout ses incidents.</li>
+      </ul>
+      <p>Le ratio calculé sur les seules fins naturelles peut servir de diagnostic secondaire; il subit une sélection et n’est pas une estimation de la réussite éventuelle. Le score interne de récompenses n’est pas une unité commune pour comparer les systèmes.</p>
+    </details>
+    <p>Pour chaque configuration, présenter les <strong>cinq résultats par répétition</strong>, leur moyenne, écart-type, minimum/maximum et le ratio global pondéré par les volumes. L’écart-type utilise n−1 et reste absent si n &lt; 2. Distinguer moyenne des ratios et ratio global.</p>
+    <p>Présenter aussi les trois contrastes par répétition et leur dispersion. Cette variation combine entraînement et bruit de mesure; elle n’isole pas une variance pure de l’apprentissage. La décomposition entre lots et modèles reste facultative. Cinq répétitions sont modestes; zéro objectif observé ne prouve pas une impossibilité. Conclure sur choix, limites et coût, même sans amélioration; un classement ne démontre ni optimum ni convergence.</p>
+    <div class="note checkpoint">
+      <p><strong>Comparaison prête à expliquer :</strong> les deux références et quatre configurations sont reliées à leurs conditions, modèles et résultats; les trois contrastes sont interprétés; le gel, les calculs et les incidents sont vérifiables.</p>
+    </div>
+    <a class="back" href="#haut">Retour au sommaire ↑</a>
+  </section>
+
+  <section id="remettre" aria-labelledby="titre-remettre">
+    <h2 id="titre-remettre">6. Documenter, vérifier et remettre</h2>
+    <p><strong>Remise prévue :</strong> un ZIP privé par binôme dans un Devoir Moodle, à la fin de la rencontre 15 selon l’horaire du groupe. Aucun diaporama, rapport PDF supplémentaire ou présentation collective.</p>
+
+    <h3>6.1 Réutiliser les traces dans trois documents Markdown</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th scope="col">Document</th><th scope="col">Contenu utile</th></tr></thead>
+      <tbody>
+        <tr><td>README d’exécution</td><td>Python/dépendances, préparation, dossier courant, commandes exactes pour tester, entraîner, mesurer et recalculer; sorties attendues et chemins vers versions/configurations/modèles/preuves.</td></tr>
+        <tr><td>Journal d’expériences</td><td>Question, intention, changement, conditions, commande, résultats avec unités et dispersion, décision de conserver/abandonner et raison. Relier les traces; garder les essais abandonnés.</td></tr>
+        <tr><td>Synthèse</td><td>Problème et méthode, deux références et quatre configurations, trois contrastes et décision, potentiel/impacts/coût/limites, sources, contributions, recul sur l’IA et versions interrogée/finale.</td></tr>
+      </tbody>
+    </table></div>
+    <p>Identifier chaque document par les membres et le cours. Versionner les documents avec le code, les tests, les configurations et les résultats. Des chemins relatifs et une table configuration → code → modèle → résultats facilitent le repérage.</p>
+    <p>Dans la synthèse, ajouter une table concise <strong>membre / réalisation technique / fichiers ou configurations / preuve de test ou résultat / revue croisée</strong>. Chaque membre contribue substantiellement et comprend la chaîne complète; un partage strict 50/50 et un nombre de lignes de code ne sont pas exigés.</p>
+    <p>L’avis sur les impacts s’appuie sur l’expérience : potentiel et limites d’application, différence entre jeu pédagogique et déploiement réel, fiabilité, coût et enjeux politiques/réglementaires, économiques et sociaux pertinents. Relier confidentialité, sécurité, dépendance ou explicabilité à des choix concrets. Distinguer faits et interprétations et fournir des sources retrouvables.</p>
+
+    <h3>6.2 Utiliser les jalons pour garder le cap</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th scope="col">Rencontre réelle</th><th scope="col">État attendu dans le journal existant</th></tr></thead>
+      <tbody>
+        <tr><td>09–10 · J1</td><td>Proposition, Fixed-17 et première mise à jour en 09; choix appris et gel complétés en 10, dans la même entrée.</td></tr>
+        <tr><td>13 · J2</td><td>Agent fonctionnel, comparaison préliminaire, au moins une évolution essayée et éléments incomplets identifiés.</td></tr>
+        <tr><td>14 · J3</td><td>État des six éléments à comparer, tâches essentielles, responsables et preuves restantes.</td></tr>
+        <tr><td>15</td><td>Stabilisation, vérification individuelle et remise finale.</td></tr>
+      </tbody>
+    </table></div>
+    <p>Les jalons sont formatifs : aucune note ni remise élaborée supplémentaire. Pour chaque jalon, conserver un passage local court avec le modèle figé disponible : version, configuration, modèle, bornes, résultat ou absence et prochaine vérification. Ce passage ne remplace pas la campagne locale finale.</p>
+
+    <h3>6.3 Utiliser l’IA et préparer la vérification individuelle</h3>
+    <p>L’IA est autorisée sur tout le projet, y compris l’apprentissage. Chaque membre vérifie le code intégré, teste les changements et explique les choix. Une trace concise <strong>outil / usage ou partie concernée / vérification réalisée / limite</strong> suffit dans la synthèse. Aucun export de conversations n’est demandé.</p>
+    <p>Le professeur peut examiner une preuve de blocage, questionner le raisonnement et orienter une investigation. Il ne corrige pas le code évalué et ne choisit pas les récompenses, ajustements ou conclusions du binôme. L’accompagnement ne certifie pas une note avant remise.</p>
+    <details id="entretien">
+      <summary>Conditions de la vérification technique individuelle</summary>
+      <p>Environ cinq minutes sur le travail existant, durée réelle variable : contribution/version, suivi d’une décision ou mise à jour et d’un test, justification d’un choix expérimental et d’une limite. Aucune nouvelle fonctionnalité à découvrir ou programmer. Code et documents de l’équipe consultables; sans IA active, Web ni aide du partenaire. Les mesures d’aide institutionnelles s’appliquent. Des relances neutres sont possibles, sans enseignement de la réponse.</p>
+      <p>Conserver la version exacte au début du passage. Identifier ensuite la finale et les changements : fichiers, motifs, tests et effets. Si le raisonnement vérifié change, le professeur peut demander une confirmation ciblée selon les conditions annoncées; ce n’est pas un second examen automatique.</p>
+      <p>L’entretien ne donne pas de points d’oral. La note porte sur le travail remis. Une incohérence forte, persistante après clarification neutre et examen des preuves, peut entraîner une réduction individualisée et motivée des points des critères concernés, dans leur valeur disponible. Aucun forfait ni plafond global supplémentaire. Une réponse isolée difficile, un score, l’usage de l’IA ou une trace absente ne suffit pas à établir cette incohérence, une note automatique ou une fraude.</p>
+    </details>
+
+    <h3>6.4 Vérifier le ZIP avant le dépôt</h3>
+    <ul class="checklist">
+      <li>Regrouper code, dépendances décrites, configurations, propres tests, modèles, résultats utiles et les trois documents Markdown.</li>
+      <li>Conserver le source exact du moteur utilisé ou une pièce locale permettant sa préparation selon le README; le distinguer du code développé.</li>
+      <li>Identifier la version finale et les copies des passages. Git est permis; une copie datée conservée avec empreintes convient aussi. Une empreinte seule ne remplace pas le fichier.</li>
+      <li>Garder les vingt modèles, paramètres complets avant/après les lots et traces permettant de recalculer les résultats, y compris défavorables.</li>
+      <li>Créer le ZIP hors du dossier archivé; l’extraire dans un nouveau dossier et y vérifier les commandes de tests, de petit lancement et de recalcul.</li>
+      <li>Documenter aussi la campagne complète, sans la relancer à la dernière minute sans raison. Éviter les chemins personnels codés en dur et fichiers restés sur un autre poste.</li>
+      <li>Exclure caches, environnements virtuels et copies redondantes sans utilité; garder les preuves nécessaires. Retirer jetons, mots de passe, fichiers sensibles et données privées étrangères au projet.</li>
+      <li>Conserver une copie de sécurité; au dépôt, vérifier l’enregistrement effectif dans Moodle.</li>
+    </ul>
+
+    <details id="evaluation">
+      <summary>Grille : six critères, 100 points sur l’ESC</summary>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Critère officiel et points</th><th scope="col">Répartition et preuves</th></tr></thead>
+        <tbody>
+          <tr><td>C1 — L’analyse juste de la mise en situation et du problème<br><strong>20 points</strong></td><td>Problème, objectifs et contraintes : 5; plan expérimental : 8; interprétation et décision : 7.</td></tr>
+          <tr><td>C2 — Compréhension des impacts et enjeux des nouvelles technologies<br><strong>10 points</strong></td><td>Potentiel et limites : 4; enjeux et mesures pertinentes : 4; sources et recul critique : 2.</td></tr>
+          <tr><td>C3 — L’utilisation judicieuse des structures de programmation<br><strong>20 points</strong></td><td>Responsabilités et intégration : 8; structures de données et contrôle : 8; lisibilité et maintenabilité : 4.</td></tr>
+          <tr><td>C4 — La qualité de la documentation et des commentaires<br><strong>15 points</strong></td><td>README et versions : 4; journal et synthèse : 5; commentaires et traçabilité : 3; présentation matérielle : 3.</td></tr>
+          <tr><td>C5 — Le bon choix de famille d’algorithme<br><strong>15 points</strong></td><td>Justification du renforcement parmi les familles étudiées : 5; compréhension de la méthode initiale : 6; alternative et ajustements : 4.</td></tr>
+          <tr><td>C6 — La stabilité et l’exactitude de l’algorithme<br><strong>20 points</strong></td><td>Comportement et apprentissage : 8; mesures et séparation des phases : 7; tests, reproduction et limites : 5.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Pour chaque sous-critère : 100 % si complet, exact et justifié; 75 % si maîtrisé avec lacunes limitées; 50 % si partiel avec lacunes importantes; 25 % si fragmentaire et peu étayé; 0 % si absent ou incompatible. Une interpolation motivée est possible. Un test automatique ou une déclaration ne suffit pas à prouver toute la maîtrise.</p>
+      <p>Les preuves se retrouvent dans le code, les propres tests, les configurations, traces, journal et synthèse. Le raisonnement expérimental relève de C1, la justification de la famille de C5 et les calculs/comportements de C6. Une même lacune n’est pas déduite plusieurs fois sans conséquences observables distinctes.</p>
+      <p>Un simple assemblage de services ne suffit pas : le code du binôme doit être substantiel et compris. Les scripts de lecture ou d’agrégation développés par le binôme peuvent soutenir l’analyse, sans remplacer le cœur de l’agent ou ses tests. Une architecture paramétrable, la méthode commune et les exigences minimales permettent tous les points, sans extension ni amélioration garantie.</p>
+    </details>
+    <details id="regles-remise">
+      <summary>Règles de notation, langue, retard et reprise</summary>
+      <ul>
+        <li><strong>Poids :</strong> ESC = 40 % du cours. Passage du cours = 60 %. Une ESC sous 50 % limite la note finale du cours à 55 %.</li>
+        <li><strong>Syntaxe du programme :</strong> une ou plusieurs erreurs de syntaxe empêchent une note supérieure à 40 % pour ce travail.</li>
+        <li><strong>Langue :</strong> retrait de 0,5 point sur 100 par faute d’orthographe ou de syntaxe dès la première, maximum 10 points. Une même faute n’est pas déduite deux fois.</li>
+        <li><strong>Présentation :</strong> les 3 points sont inclus dans C4; aucune pénalité de présentation supplémentaire. Identification, titres, légendes/tableaux, organisation et liens doivent être lisibles.</li>
+        <li><strong>Calcul :</strong> score des critères, retrait langue, plancher 0, plafond de syntaxe applicable. Contribution au cours = note ESC × 0,40.</li>
+        <li><strong>Retard :</strong> s’il est admissible, pénalité de 10 % dans les 24 heures; au-delà, refus et zéro. Aucun retard n’est accepté après rétroactions individuelles/de groupe, après diffusion d’une solution ou pour un travail fait et remis en classe. La règle ne crée pas un délai supplémentaire garanti pour cette remise.</li>
+        <li><strong>Copies et exceptions :</strong> conserver des copies de sécurité. Aucun droit automatique de reprise; les situations exceptionnelles relèvent des dispositions institutionnelles.</li>
+        <li><strong>Plagiat et fraude :</strong> règles institutionnelles applicables; une évaluation orale peut être demandée en cas de doute.</li>
+      </ul>
+    </details>
+    <a class="back" href="#haut">Retour au sommaire ↑</a>
+  </section>
+
+  <section id="reference" aria-labelledby="titre-reference">
+    <h2 id="titre-reference">Référence technique, au moment du besoin</h2>
+    <p>Le parcours principal fonctionne localement. Les précisions ci-dessous servent à écrire les appels, lire les observations et traiter les reprises. Contrat <code>esc-api-v1</code>, règles <code>esc-blackjack-a26-v1</code>, moteur <code>esc-blackjack</code> 1.0.0.</p>
+
+    <details id="operations">
+      <summary>Les cinq opérations : signatures et identifiants</summary>
+      <p>Importer <code>LocalClient</code> et <code>Limits</code> depuis <code>blackjack</code>. Créer le client avec les quatre limites explicites. Exemple limité au branchement :</p>
+      <pre data-check="client"><code>from uuid import uuid4
+from blackjack import LocalClient, Limits
+
+client = LocalClient(Limits(
+    max_hands=1, max_seconds=60,
+    idle_seconds=30, retention_seconds=60,
+))
+observation = client.create_session(
+    "verification", "branchement", uuid4().hex,
+)
+print(observation["hand_status"])  # ready : aucune carte distribuée</code></pre>
+      <p>Ce fragment crée seulement la séance; la politique et le cycle restent à programmer. <code>config_ref</code> et <code>model_ref</code> sont des étiquettes déclaratives (1 à 128 caractères), pas des paramètres de règles.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Appel Python</th><th scope="col">Effet</th></tr></thead>
+        <tbody>
+          <tr><td><code>create_session(config_ref, model_ref, request_id)</code></td><td>Créer une séance active, réserve 1 000, main <code>ready</code>, révision 0.</td></tr>
+          <tr><td><code>start_hand(session_id, expected_revision, request_id)</code></td><td>Distribuer; peut régler immédiatement un naturel.</td></tr>
+          <tr><td><code>act(session_id, action, expected_revision, request_id)</code></td><td>Appliquer <code>hit</code> ou <code>hold</code> en décision active.</td></tr>
+          <tr><td><code>observe(session_id)</code></td><td>Relire l’état courant.</td></tr>
+          <tr><td><code>close_session(session_id, expected_revision, request_id)</code></td><td>Confirmer une interruption ou retrouver l’état final déjà obtenu.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Employer <code>observation["session_id"]</code> et <code>observation["revision"]</code> de la réponse courante. La révision attendue est un entier ≥ 0. Un identifiant de nouvelle mutation doit être unique, création comprise : <code>uuid4().hex</code> convient. Les <code>request_id</code> acceptent 1 à 128 lettres ASCII, chiffres, tirets ou soulignements. Une reprise garde le même identifiant et le même contenu.</p>
+      <p>La graine locale facultative s’écrit <code>LocalClient(limits, seed=...)</code>; elle sert au conducteur d’expérience et ne figure jamais dans les entrées du modèle. Les limites de la campagne sont celles de la section 5.</p>
+    </details>
+
+    <details id="champs">
+      <summary>Les champs utiles de l’observation</summary>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Champ</th><th scope="col">Utilisation</th></tr></thead>
+        <tbody>
+          <tr><td><code>session_status</code>, <code>hand_status</code>, <code>end_reason</code></td><td>Piloter le cycle et expliquer l’arrêt. Main : <code>ready</code>, <code>decision</code>, <code>hand_over</code>.</td></tr>
+          <tr><td><code>session_id</code>, <code>hand_id</code>, <code>revision</code></td><td>Identifier séance, main et état courant; main nulle avant distribution.</td></tr>
+          <tr><td><code>player_total</code>, <code>dealer_upcard</code></td><td>Construire l’état initial du modèle. Une carte est un objet <code>{rank, suit}</code>. Rang : 2–10, J, Q, K ou A.</td></tr>
+          <tr><td><code>legal_actions</code></td><td><code>["hit", "hold"]</code> en décision active; liste vide autrement.</td></tr>
+          <tr><td><code>result</code></td><td><code>null</code> avant règlement; ensuite <code>outcome</code>, <code>reason</code>, <code>stake</code>, <code>credit</code>, <code>net_gain</code>, <code>bankroll_before</code>, <code>bankroll_after</code>.</td></tr>
+          <tr><td><code>bankroll</code>, <code>bankroll_before_hand</code>, <code>bet_pending</code></td><td>Réserve disponible, réserve avant main et mise en attente. Une réserve provisoire ne prouve pas une défaite.</td></tr>
+          <tr><td><code>limits</code></td><td>Quatre bornes, <code>expires_at</code> en secondes Unix et <code>hands_settled</code>. Les durées ne sont pas des entrées du modèle initial.</td></tr>
+          <tr><td><code>player_cards</code>, <code>player_usable_ace</code>, <code>dealer_cards</code>, <code>dealer_total</code></td><td>Informations publiques complémentaires. Avant règlement : seule la carte visible du croupier est disponible, son total est nul.</td></tr>
+          <tr><td><code>shoe_id</code>, <code>shoe_reset</code>, <code>visible_events</code></td><td>Mémoire des cartes facultative. Dédupliquer les <code>event_id</code> et vider la mémoire au changement de <code>shoe_id</code>.</td></tr>
+          <tr><td><code>protocol_version</code>, <code>ruleset_id</code></td><td>Versions du contrat et des règles.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Les couleurs des cartes sont <code>clubs</code>, <code>diamonds</code>, <code>hearts</code> et <code>spades</code>. Les raisons de résultat sont <code>player_natural</code>, <code>dealer_natural</code>, <code>both_natural</code>, <code>player_bust</code>, <code>dealer_bust</code>, <code>higher_total</code>, <code>lower_total</code> et <code>equal_total</code>.</p>
+      <p>Un événement public contient <code>event_id</code>, <code>shoe_id</code>, <code>hand_id</code>, <code>owner</code> et <code>card</code>. La lecture restitue les événements de la dernière transition sans les recréer. <code>shoe_reset</code> devient faux à la lecture : ce n’est pas un nouveau paquet.</p>
+    </details>
+
+    <details id="regles-jeu">
+      <summary>Règles du jeu, gains et fins de séance</summary>
+      <p>Paquet de 52 cartes sans remise. Distribution : joueur, croupier visible, joueur, croupier caché. Figures = 10; as = 1 ou 11 selon le meilleur total sans dépasser 21. Le moteur calcule le total, par exemple A–6–10 = 17 avec l’as à 1.</p>
+      <p><code>hit</code> ajoute une carte. Au-dessus de 21 : défaite; à 21 : résolution automatique. <code>hold</code> fait jouer le croupier, qui tire sous 17 et reste sur tout 17, même avec un as à 11. Il continue sous 17 même s’il dépasse déjà le joueur; aucun tirage supplémentaire après dépassement du joueur.</p>
+      <p>Un naturel est un 21 à deux cartes, réglé immédiatement. Deux naturels font nul; un seul naturel gagne. Sinon : dépassement du joueur = défaite, du croupier = victoire; à défaut, le plus haut total gagne et des totaux égaux font nul. Les cartes distribuées du croupier sont révélées à toute fin normale.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Résultat</th><th scope="col">Crédit après débit de mise 50</th><th scope="col">Gain net</th><th scope="col">Réserve finale depuis 1 000</th></tr></thead>
+        <tbody><tr><td>Victoire, naturel inclus</td><td>100</td><td>+50</td><td>1 050</td></tr><tr><td>Nul</td><td>50</td><td>0</td><td>1 000</td></tr><tr><td>Défaite</td><td>0</td><td>−50</td><td>950</td></tr></tbody>
+      </table></div>
+      <p>Un paquet neuf est mélangé avant la première main. Ensuite, il est renouvelé avant une main s’il reste moins de 18 cartes; à exactement 18, il est conservé. Aucun renouvellement pendant une main.</p>
+      <p>Après règlement, objectif (réserve ≥ 2 000) et ruine (réserve &lt; 50) priment sur la borne de mains. Sinon, celle-ci donne <code>truncated/hand_limit</code>. Les autres fins sont <code>truncated/time_limit</code>, <code>expired/idle_timeout</code> et <code>interrupted/explicit_close</code>.</p>
+      <p>Une main interrompue a <code>result=null</code>; la mise de 50 reste en attente et la carte cachée n’est pas révélée. Une réserve disponible de 950 avec réserve avant main de 1 000 et mise en attente de 50 n’est pas une perte réglée. Une perte de connexion seule ne clôt pas une séance.</p>
+    </details>
+
+    <details id="reprises">
+      <summary>Révision, reprise et erreurs du moteur local</summary>
+      <p>Une mutation acceptée augmente la révision une fois. Reprendre le même identifiant avec le même contenu renvoie la réponse initiale. Un contenu différent sous le même identifiant crée un conflit. Deux commandes différentes sur la même révision ne peuvent pas toutes deux être appliquées.</p>
+      <p>Conserver l’observation retournée après chaque appel. Si son résultat est incertain, garder commande, révision et identifiant; observer ou reprendre à l’identique avant une nouvelle mutation. Une lecture ne crée ni action, ni visite, ni résultat supplémentaire.</p>
+      <p>Une erreur métier lève <code>GameError</code>. Les codes <code>invalid_payload</code> et <code>unsupported_version</code> signalent une demande à corriger; <code>session_not_found</code> un identifiant à vérifier. Avec <code>revision_conflict</code>, <code>invalid_transition</code> ou <code>idempotency_conflict</code>, relire l’état et vérifier la commande. Avec <code>session_gone</code>, la rétention est terminée : conserver l’incident, sans recréer silencieusement le même essai.</p>
+      <p>Une échéance peut finaliser la séance avant l’action demandée. Lire la raison réelle, sans inventer une défaite. Sauvegarder les traces avant de quitter le processus local ou de perdre la rétention; recréer un client n’est pas une reprise de l’ancien état en mémoire.</p>
+    </details>
+
+    <details id="sources">
+      <summary>Documents sources et extraits publics, pour consultation</summary>
+      <p>Les étapes essentielles sont regroupées dans ce guide. Les fichiers suivants conservent les détails et la provenance; leur lecture intégrale n’est pas une étape préalable supplémentaire au démarrage.</p>
+      <ul>
+        <li><a href="consignes-grille/Consignes.pdf">Consignes du projet v1.2</a> et <a href="consignes-grille/Grille.pdf">grille d’évaluation v1.2</a> : exigences et modalités reprises dans les sections 1, 4, 5 et 6.</li>
+        <li><a href="jeu-fourni/README.md">Documentation source du jeu fourni</a>, <a href="jeu-fourni/docs/REGLES.md">règles détaillées</a> et <a href="jeu-fourni/docs/INTERFACE.md">contrat de l’interface</a> : accès local, cycle et référence technique.</li>
+        <li><a href="soutiens-demarrage/observations.json">Extraits publics <code>observations.json</code></a> : <code>premiere-main</code> provient d’une exécution réelle antérieure; <code>visite-repetee</code>, <code>naturel</code>, <code>interruption</code> et <code>borne</code> sont des cas déterministes du moteur. Ils servent à expliquer et vérifier, sans former un échantillon statistique ni prouver le programme du binôme.</li>
+      </ul>
+      <p>Le moteur et les observations déjà fournis restent utilisables. Les exemples de calcul du guide sont indiqués comme tels; ils ne fixent ni récompenses imposées ni amélioration garantie.</p>
+    </details>
+    <a class="back" href="#haut">Retour au sommaire ↑</a>
+  </section>
+  <footer>
+    <p>ESC Blackjack · Guide central v1.2 du 26 octobre 2026 · Consignes et grille v1.2<br>Parcours : accès local → Fixed-17 → première mise à jour → choix appris et gel → comparaison → remise.</p>
+  </footer>
+</main>
+</body>
+</html>

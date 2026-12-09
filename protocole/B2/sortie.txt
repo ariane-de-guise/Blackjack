@@ -1,0 +1,7 @@
+══ Protocole esc-a26-protocole-v2 · B2 · base 2026 · 5 répétitions ══
+  r0 │ entraînement   6977 mains, 495 couples │ mesure H =  4544 │ gain/main   -4.51 │ victoires  41.9 % │ G/A 0/24 │ incidents 0 │ modèle identique
+  r1 │ entraînement   6808 mains, 490 couples │ mesure H =  4641 │ gain/main   -3.37 │ victoires  42.3 % │ G/A 2/24 │ incidents 0 │ modèle identique
+  r2 │ entraînement   6838 mains, 498 couples │ mesure H =  4470 │ gain/main   -3.94 │ victoires  42.7 % │ G/A 1/24 │ incidents 0 │ modèle identique
+  r3 │ entraînement   6921 mains, 489 couples │ mesure H =  4212 │ gain/main   -5.22 │ victoires  40.7 % │ G/A 0/24 │ incidents 0 │ modèle identique
+  r4 │ entraînement   7356 mains, 496 couples │ mesure H =  5094 │ gain/main   -2.38 │ victoires  43.5 % │ G/A 2/24 │ incidents 0 │ modèle identique
+Résumé : C:\Users\arian\VSCodeProjects\ESC Blackjack\protocole\B2\resume.json (68.4 s)

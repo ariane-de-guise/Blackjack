@@ -1,0 +1,15 @@
+[1m══ Configuration A4-mc · epsilon = 0.25 · récompenses {'win': 1, 'tie': 0, 'loss': -1} ══[0m
+[90m   mesures à [0, 100000, 250000, 500000, 1000000, 1500000, 2000000] · 5000 mains par mesure · agent.py 3a0e0a1797e0[0m
+  A4-mc réf. fixe17 │       0 mains │ [32m2056 V[0m · [33m 475 N[0m · [31m2469 D[0m │ [1m 41.1 %[0m │ gain net  -4.13/main │ interruptions 0 │    0 couples │ [32mtable identique[0m
+  A4-mc réf. strategie_base │       0 mains │ [32m2181 V[0m · [33m 430 N[0m · [31m2389 D[0m │ [1m 43.6 %[0m │ gain net  -2.08/main │ interruptions 0 │    0 couples │ [32mtable identique[0m
+  A4-mc │       0 mains │ [32m1602 V[0m · [33m 210 N[0m · [31m3188 D[0m │ [1m 32.0 %[0m │ gain net -15.86/main │ interruptions 0 │    0 couples │ [32mtable identique[0m
+  A4-mc │  100000 mains │ [32m2110 V[0m · [33m 302 N[0m · [31m2588 D[0m │ [1m 42.2 %[0m │ gain net  -4.78/main │ interruptions 0 │  520 couples │ [32mtable identique[0m
+  A4-mc │  250000 mains │ [32m2115 V[0m · [33m 311 N[0m · [31m2574 D[0m │ [1m 42.3 %[0m │ gain net  -4.59/main │ interruptions 0 │  520 couples │ [32mtable identique[0m
+  A4-mc │  500000 mains │ [32m2129 V[0m · [33m 331 N[0m · [31m2540 D[0m │ [1m 42.6 %[0m │ gain net  -4.11/main │ interruptions 0 │  520 couples │ [32mtable identique[0m
+  A4-mc │ 1000000 mains │ [32m2128 V[0m · [33m 363 N[0m · [31m2509 D[0m │ [1m 42.6 %[0m │ gain net  -3.81/main │ interruptions 0 │  520 couples │ [32mtable identique[0m
+  A4-mc │ 1500000 mains │ [32m2143 V[0m · [33m 365 N[0m · [31m2492 D[0m │ [1m 42.9 %[0m │ gain net  -3.49/main │ interruptions 0 │  520 couples │ [32mtable identique[0m
+  A4-mc │ 2000000 mains │ [32m2176 V[0m · [33m 370 N[0m · [31m2454 D[0m │ [1m 43.5 %[0m │ gain net  -2.78/main │ interruptions 0 │  520 couples │ [32mtable identique[0m
+
+CSV : C:/Users/arian/AppData/Local/Temp/claude/9a8257f0c2a3aa05/c6296c9d-512d-439d-9354-cfa14f53ae60/scratchpad/A4-mc.csv
+Trace : C:\Users\arian\VSCodeProjects\ESC Blackjack\preuves\A4-mc-trace.json
+Table : C:\Users\arian\VSCodeProjects\ESC Blackjack\preuves\A4-mc-table.json (+2394502 visites, 2394502 au total, 520 couples)

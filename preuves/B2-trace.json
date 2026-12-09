@@ -1,0 +1,222 @@
+{
+  "configuration": {
+    "configuration": "B2",
+    "description": "Ajustement de B1 pour R14 : seul changement, l'état ajoute l'as utilisable (total, croupier, as utilisable). Attribution Q-learning, epsilon = 0,25, +1/0/-1, mêmes graines et budgets que A1 et B1.",
+    "methode": "q_learning",
+    "etat": "as",
+    "epsilon": 0.25,
+    "recompenses": {
+      "win": 1,
+      "tie": 0,
+      "loss": -1
+    },
+    "points_mesure": [
+      0,
+      2000,
+      4000,
+      6000,
+      8000,
+      10000
+    ],
+    "mains_mesure": 500,
+    "graine": 2026,
+    "graine_mesure": 1116,
+    "bornes_seance": {
+      "max_hands": 50,
+      "max_seconds": 60,
+      "idle_seconds": 30,
+      "retention_seconds": 60
+    },
+    "references": [],
+    "exploration_min_visites": 0
+  },
+  "fichier_config": "configs\\B2.json",
+  "version_agent_sha256": "d89c445c147d",
+  "graine_entrainement": 2026,
+  "reprise_depuis": null,
+  "visites_au_depart": 0,
+  "visites_a_la_fin": 12665,
+  "references": {},
+  "arret": null,
+  "points": [
+    {
+      "mains_entrainement": 0,
+      "entrainement_depuis_point_precedent": null,
+      "mesure": {
+        "victoires": 165,
+        "nulles": 18,
+        "defaites": 317,
+        "interruptions": 0,
+        "seances": 11,
+        "fins_de_seance": {
+          "hand_limit": 8,
+          "ruin": 2,
+          "explicit_close": 1
+        },
+        "table_identique": true,
+        "gain_par_main": -0.304
+      },
+      "couples_dans_la_table": 0
+    },
+    {
+      "mains_entrainement": 2000,
+      "entrainement_depuis_point_precedent": {
+        "victoires": 745,
+        "nulles": 142,
+        "defaites": 1113,
+        "interruptions": 0,
+        "seances": 41,
+        "fins_de_seance": {
+          "hand_limit": 37,
+          "ruin": 3,
+          "explicit_close": 1
+        },
+        "epsilon_debut_fin": [
+          0.25,
+          0.25
+        ]
+      },
+      "mesure": {
+        "victoires": 209,
+        "nulles": 32,
+        "defaites": 259,
+        "interruptions": 0,
+        "seances": 10,
+        "fins_de_seance": {
+          "hand_limit": 10
+        },
+        "table_identique": true,
+        "gain_par_main": -0.1
+      },
+      "couples_dans_la_table": 419
+    },
+    {
+      "mains_entrainement": 4000,
+      "entrainement_depuis_point_precedent": {
+        "victoires": 775,
+        "nulles": 120,
+        "defaites": 1105,
+        "interruptions": 0,
+        "seances": 41,
+        "fins_de_seance": {
+          "hand_limit": 38,
+          "ruin": 2,
+          "explicit_close": 1
+        },
+        "epsilon_debut_fin": [
+          0.25,
+          0.25
+        ]
+      },
+      "mesure": {
+        "victoires": 218,
+        "nulles": 37,
+        "defaites": 245,
+        "interruptions": 0,
+        "seances": 10,
+        "fins_de_seance": {
+          "hand_limit": 10
+        },
+        "table_identique": true,
+        "gain_par_main": -0.054
+      },
+      "couples_dans_la_table": 475
+    },
+    {
+      "mains_entrainement": 6000,
+      "entrainement_depuis_point_precedent": {
+        "victoires": 784,
+        "nulles": 127,
+        "defaites": 1089,
+        "interruptions": 0,
+        "seances": 41,
+        "fins_de_seance": {
+          "hand_limit": 37,
+          "ruin": 3,
+          "explicit_close": 1
+        },
+        "epsilon_debut_fin": [
+          0.25,
+          0.25
+        ]
+      },
+      "mesure": {
+        "victoires": 213,
+        "nulles": 48,
+        "defaites": 239,
+        "interruptions": 0,
+        "seances": 10,
+        "fins_de_seance": {
+          "hand_limit": 10
+        },
+        "table_identique": true,
+        "gain_par_main": -0.052
+      },
+      "couples_dans_la_table": 488
+    },
+    {
+      "mains_entrainement": 8000,
+      "entrainement_depuis_point_precedent": {
+        "victoires": 795,
+        "nulles": 124,
+        "defaites": 1081,
+        "interruptions": 0,
+        "seances": 41,
+        "fins_de_seance": {
+          "hand_limit": 39,
+          "ruin": 1,
+          "explicit_close": 1
+        },
+        "epsilon_debut_fin": [
+          0.25,
+          0.25
+        ]
+      },
+      "mesure": {
+        "victoires": 204,
+        "nulles": 54,
+        "defaites": 242,
+        "interruptions": 0,
+        "seances": 10,
+        "fins_de_seance": {
+          "hand_limit": 10
+        },
+        "table_identique": true,
+        "gain_par_main": -0.076
+      },
+      "couples_dans_la_table": 501
+    },
+    {
+      "mains_entrainement": 10000,
+      "entrainement_depuis_point_precedent": {
+        "victoires": 810,
+        "nulles": 126,
+        "defaites": 1064,
+        "interruptions": 0,
+        "seances": 41,
+        "fins_de_seance": {
+          "hand_limit": 38,
+          "ruin": 2,
+          "explicit_close": 1
+        },
+        "epsilon_debut_fin": [
+          0.25,
+          0.25
+        ]
+      },
+      "mesure": {
+        "victoires": 217,
+        "nulles": 43,
+        "defaites": 240,
+        "interruptions": 0,
+        "seances": 10,
+        "fins_de_seance": {
+          "hand_limit": 10
+        },
+        "table_identique": true,
+        "gain_par_main": -0.046
+      },
+      "couples_dans_la_table": 506
+    }
+  ]
+}

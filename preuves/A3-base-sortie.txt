@@ -1,0 +1,17 @@
+[1m══ Configuration A3-base · epsilon = 0.25 · récompenses {'win': 1, 'tie': 0, 'loss': -1} ══[0m
+[90m   mesures à [0, 25000, 50000, 100000, 200000, 400000, 700000, 1000000, 1500000, 2000000] · 5000 mains par mesure · agent.py 607817d7d2fc[0m
+  A3-base réf. fixe17 │       0 mains │ [32m2056 V[0m · [33m 475 N[0m · [31m2469 D[0m │ [1m 41.1 %[0m │ gain net  -4.13/main │ interruptions 0 │    0 couples │ [32mtable identique[0m
+  A3-base réf. strategie_base │       0 mains │ [32m2181 V[0m · [33m 430 N[0m · [31m2389 D[0m │ [1m 43.6 %[0m │ gain net  -2.08/main │ interruptions 0 │    0 couples │ [32mtable identique[0m
+  A3-base │       0 mains │ [32m1602 V[0m · [33m 210 N[0m · [31m3188 D[0m │ [1m 32.0 %[0m │ gain net -15.86/main │ interruptions 0 │    0 couples │ [32mtable identique[0m
+  A3-base │   25000 mains │ [32m2114 V[0m · [33m 422 N[0m · [31m2464 D[0m │ [1m 42.3 %[0m │ gain net  -3.50/main │ interruptions 0 │  338 couples │ [32mtable identique[0m
+  A3-base │   50000 mains │ [32m2137 V[0m · [33m 418 N[0m · [31m2445 D[0m │ [1m 42.7 %[0m │ gain net  -3.08/main │ interruptions 0 │  340 couples │ [32mtable identique[0m
+  A3-base │  100000 mains │ [32m2147 V[0m · [33m 426 N[0m · [31m2427 D[0m │ [1m 42.9 %[0m │ gain net  -2.80/main │ interruptions 0 │  340 couples │ [32mtable identique[0m
+  A3-base │  200000 mains │ [32m2172 V[0m · [33m 411 N[0m · [31m2417 D[0m │ [1m 43.4 %[0m │ gain net  -2.45/main │ interruptions 0 │  340 couples │ [32mtable identique[0m
+  A3-base │  400000 mains │ [32m2176 V[0m · [33m 414 N[0m · [31m2410 D[0m │ [1m 43.5 %[0m │ gain net  -2.34/main │ interruptions 0 │  340 couples │ [32mtable identique[0m
+  A3-base │  700000 mains │ [32m2176 V[0m · [33m 413 N[0m · [31m2411 D[0m │ [1m 43.5 %[0m │ gain net  -2.35/main │ interruptions 0 │  340 couples │ [32mtable identique[0m
+
+plateau : aucun gain ≥ 0.005 mise/main sur 2 points; arrêt à 700000 mains
+
+CSV : C:\Users\arian\VSCodeProjects\ESC Blackjack\mes-resultats.csv
+Trace : C:\Users\arian\VSCodeProjects\ESC Blackjack\preuves\A3-base-trace.json
+Table : C:\Users\arian\VSCodeProjects\ESC Blackjack\preuves\A3-base-table.json (+898138 visites, 898138 au total, 340 couples)

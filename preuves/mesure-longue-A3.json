@@ -1,0 +1,27 @@
+{
+  "joueur": "A3-table-fin-entrainement",
+  "table": "preuves/A3-table-fin-entrainement.json",
+  "empreinte_table_sha256": "58d008f6c665",
+  "visites_table": 2618447,
+  "representation": "as+compte",
+  "graine_mesure": "1116",
+  "mains": 100000,
+  "bilan": {
+    "victoires": 43254,
+    "nulles": 8278,
+    "defaites": 48468,
+    "interruptions": 0,
+    "seances": 2003,
+    "fins_de_seance": {
+      "hand_limit": 1978,
+      "ruin": 21,
+      "goal_reached": 3,
+      "explicit_close": 1
+    }
+  },
+  "gain_par_main_credits": -2.6069999999999998,
+  "erreur_type_credits": 0.15120362267485524,
+  "table_identique": true,
+  "duree_s": 315.2,
+  "version_agent_sha256": "607817d7d2fc"
+}

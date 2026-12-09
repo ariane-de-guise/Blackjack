@@ -1,0 +1,25 @@
+{
+  "configuration": "B2-court",
+  "description": "Essai court de B2 (B1 + as utilisable dans l'état) sur quelques séances de 5 mains, affiché avec --details pour voir N,S avant/après de chaque couple.",
+  "methode": "q_learning",
+  "etat": "as",
+  "epsilon": 0.25,
+  "recompenses": {
+    "win": 1,
+    "tie": 0,
+    "loss": -1
+  },
+  "points_mesure": [
+    0,
+    300
+  ],
+  "mains_mesure": 5,
+  "graine": 2026,
+  "graine_mesure": 1116,
+  "bornes_seance": {
+    "max_hands": 50,
+    "max_seconds": 60,
+    "idle_seconds": 30,
+    "retention_seconds": 60
+  }
+}

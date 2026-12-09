@@ -1,0 +1,27 @@
+{
+  "joueur": "fixe17",
+  "table": null,
+  "empreinte_table_sha256": null,
+  "visites_table": null,
+  "representation": "base",
+  "graine_mesure": "1116",
+  "mains": 100000,
+  "bilan": {
+    "victoires": 41324,
+    "nulles": 9418,
+    "defaites": 49258,
+    "interruptions": 0,
+    "seances": 2005,
+    "fins_de_seance": {
+      "hand_limit": 1972,
+      "ruin": 31,
+      "goal_reached": 1,
+      "explicit_close": 1
+    }
+  },
+  "gain_par_main_credits": -3.9669999999999996,
+  "erreur_type_credits": 0.14996042514610314,
+  "table_identique": true,
+  "duree_s": 370.7,
+  "version_agent_sha256": "607817d7d2fc"
+}

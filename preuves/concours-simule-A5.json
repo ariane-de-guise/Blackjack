@@ -1,0 +1,132 @@
+{
+ "table_jouee": "preuves/A5-table-fin-entrainement.json",
+ "empreinte_table_sha256": "a59469c01786",
+ "avantage": "preuves/A5-avantage.json",
+ "empreinte_avantage_sha256": "af68d7d63216",
+ "graine": "3033",
+ "processus": 12,
+ "duree_s": 1205.2,
+ "moteur": "moteur local, profil de règles du concours (ClientConcoursLocal), boucle de concours.py",
+ "partie": {
+  "solde_depart": 500,
+  "mains": 1000,
+  "mises_du_plan": [
+   25,
+   50,
+   75,
+   100
+  ]
+ },
+ "version_mises_sha256": "7c82939ccff6",
+ "version_agent_sha256": "bc6ac4c62853",
+ "regles": {
+  "défaut 50 (sans mise explicite)": {
+   "parties": 2004,
+   "solde_final_moyen": 68.38822355289422,
+   "mediane": 0,
+   "part_ruine": 0.9500998003992016,
+   "fins_de_partie": {
+    "hand_limit": 100,
+    "ruin": 1904
+   },
+   "mains_reglees_moyennes": 229.82734530938123,
+   "part_500_ou_plus": 0.04341317365269461,
+   "part_1000_ou_plus": 0.03143712574850299,
+   "part_2000_ou_plus": 0.0124750499001996,
+   "centile_90": 0,
+   "centile_99": 2100,
+   "maximum": 4350,
+   "meilleur_de_10_attendu": 591.6453039739613
+  },
+  "fixe 25": {
+   "parties": 2004,
+   "solde_final_moyen": 90.06986027944112,
+   "mediane": 0,
+   "part_ruine": 0.8712574850299402,
+   "fins_de_partie": {
+    "hand_limit": 258,
+    "ruin": 1746
+   },
+   "mains_reglees_moyennes": 425.28642714570856,
+   "part_500_ou_plus": 0.08033932135728543,
+   "part_1000_ou_plus": 0.030439121756487025,
+   "part_2000_ou_plus": 0.000998003992015968,
+   "centile_90": 350,
+   "centile_99": 1350,
+   "maximum": 2425,
+   "meilleur_de_10_attendu": 633.1259355108308
+  },
+  "fixe 100": {
+   "parties": 2004,
+   "solde_final_moyen": 62.125748502994014,
+   "mediane": 0,
+   "part_ruine": 0.9795409181636726,
+   "fins_de_partie": {
+    "hand_limit": 41,
+    "ruin": 1963
+   },
+   "mains_reglees_moyennes": 116.24001996007983,
+   "part_500_ou_plus": 0.020459081836327345,
+   "part_1000_ou_plus": 0.019461077844311378,
+   "part_2000_ou_plus": 0.01347305389221557,
+   "centile_90": 0,
+   "centile_99": 2600,
+   "maximum": 8200,
+   "meilleur_de_10_attendu": 583.4106231136839
+  },
+  "plan esperance": {
+   "parties": 2004,
+   "solde_final_moyen": 160.20459081836327,
+   "mediane": 0,
+   "part_ruine": 0.875249500998004,
+   "fins_de_partie": {
+    "hand_limit": 250,
+    "ruin": 1754
+   },
+   "mains_reglees_moyennes": 238.31536926147706,
+   "part_500_ou_plus": 0.1157684630738523,
+   "part_1000_ou_plus": 0.08033932135728543,
+   "part_2000_ou_plus": 0.015968063872255488,
+   "centile_90": 750,
+   "centile_99": 2125,
+   "maximum": 4225,
+   "meilleur_de_10_attendu": 1094.8169403192219
+  },
+  "plan cible:1000": {
+   "parties": 2004,
+   "solde_final_moyen": 162.4251497005988,
+   "mediane": 0,
+   "part_ruine": 0.876746506986028,
+   "fins_de_partie": {
+    "hand_limit": 247,
+    "ruin": 1757
+   },
+   "mains_reglees_moyennes": 265.309381237525,
+   "part_500_ou_plus": 0.11926147704590818,
+   "part_1000_ou_plus": 0.10978043912175649,
+   "part_2000_ou_plus": 0.010479041916167664,
+   "centile_90": 1050,
+   "centile_99": 2000,
+   "maximum": 3175,
+   "meilleur_de_10_attendu": 1062.7975740346253
+  },
+  "plan cible:2000": {
+   "parties": 2004,
+   "solde_final_moyen": 146.7939121756487,
+   "mediane": 0,
+   "part_ruine": 0.9281437125748503,
+   "fins_de_partie": {
+    "hand_limit": 144,
+    "ruin": 1860
+   },
+   "mains_reglees_moyennes": 203.6192614770459,
+   "part_500_ou_plus": 0.06986027944111776,
+   "part_1000_ou_plus": 0.06536926147704591,
+   "part_2000_ou_plus": 0.05289421157684631,
+   "centile_90": 0,
+   "centile_99": 2575,
+   "maximum": 4150,
+   "meilleur_de_10_attendu": 1131.23574114648
+  }
+ }
+}

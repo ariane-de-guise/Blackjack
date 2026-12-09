@@ -1,0 +1,79 @@
+
+══ ENTRAÎNEMENT · séance 1/3 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  9 │ 7 hit → 12 hit               │ 22 contre 16 │ DÉFAITE (R = -1)
+         ((7, 9), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+         ((12, 9), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main  2 │ croupier montre 10 │ 17 hit                       │ 23 contre 20 │ DÉFAITE (R = -1)
+         ((17, 10), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main  3 │ croupier montre 10 │ 13 hold                      │ 13 contre 17 │ DÉFAITE (R = -1)
+         ((13, 10), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main  4 │ croupier montre 11 │ 18 hit                       │ 28 contre 18 │ DÉFAITE (R = -1)
+         ((18, 11), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main  5 │ croupier montre  2 │ 20 hold                      │ 20 contre 24 │ VICTOIRE (R = +1)
+         ((20, 2), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  ── 1 V · 0 N · 4 D  · réserve 850  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 2/3 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  9 │ 6 hit → 8 hold               │  8 contre 20 │ DÉFAITE (R = -1)
+         ((6, 9), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+         ((8, 9), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main  2 │ croupier montre 10 │ 18 hold                      │ 18 contre 20 │ DÉFAITE (R = -1)
+         ((18, 10), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main  3 │ croupier montre  4 │ 19 hold                      │ 19 contre 23 │ VICTOIRE (R = +1)
+         ((19, 4), 'hold') : N,S (0, 0) -> (1, 1), Q = 1
+  Main  4 │ croupier montre  2 │ 16 hold                      │ 16 contre 20 │ DÉFAITE (R = -1)
+         ((16, 2), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main  5 │ croupier montre  2 │ 15 hold                      │ 15 contre 21 │ DÉFAITE (R = -1)
+         ((15, 2), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  ── 1 V · 0 N · 4 D  · réserve 850  · fin : hand_limit
+
+══ ENTRAÎNEMENT · séance 3/3 · epsilon = 0.25 ══
+  Main  1 │ croupier montre  9 │ 16 hold                      │ 16 contre 17 │ DÉFAITE (R = -1)
+         ((16, 9), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+  Main  2 │ croupier montre  2 │ 13 hit → 15 hit → 18 hit     │ 25 contre 13 │ DÉFAITE (R = -1)
+         ((13, 2), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+         ((15, 2), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+         ((18, 2), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main  3 │ croupier montre 10 │ 16 hit → 16 hit              │ 25 contre 20 │ DÉFAITE (R = -1)
+         ((16, 10), 'hit') : N,S (0, 0) -> (2, -2), Q = -1
+  Main  4 │ croupier montre  3 │ 11 hit → 19 hit              │ 29 contre  5 │ DÉFAITE (R = -1)
+         ((11, 3), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+         ((19, 3), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  Main  5 │ croupier montre 11 │ 17 hit → 19 hit              │ 29 contre 16 │ DÉFAITE (R = -1)
+         ((17, 11), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+         ((19, 11), 'hit') : N,S (0, 0) -> (1, -1), Q = -1
+  ── 0 V · 0 N · 5 D  · réserve 750  · fin : hand_limit
+
+══ MESURE · séance 1/1 · epsilon = 0 ══
+  Main  1 │ croupier montre  2 │ 18 hold                      │ 18 contre 20 │ DÉFAITE
+  Main  2 │ croupier montre  7 │ 9 hit → 11 hit               │ 21 contre 17 │ VICTOIRE
+  Main  3 │ croupier montre  7 │ 17 hit                       │ 26 contre 12 │ DÉFAITE
+  Main  4 │ croupier montre 10 │ 18 hit → 20 hold             │ 20 contre 20 │ NUL
+  Main  5 │ croupier montre 10 │ 11 hold                      │ 11 contre 22 │ VICTOIRE
+  ── 2 V · 1 N · 2 D  · réserve 1000  · fin : hand_limit
+
+Table identique après la mesure : True
+
+══ Table apprise (21 couples) ══
+  état       action    N    S      Q
+  (6, 9)     hit       1   -1  -1.00
+  (7, 9)     hit       1   -1  -1.00
+  (8, 9)     hold      1   -1  -1.00
+  (11, 3)    hit       1   -1  -1.00
+  (12, 9)    hit       1   -1  -1.00
+  (13, 2)    hit       1   -1  -1.00
+  (13, 10)   hold      1   -1  -1.00
+  (15, 2)    hit       1   -1  -1.00
+  (15, 2)    hold      1   -1  -1.00
+  (16, 2)    hold      1   -1  -1.00
+  (16, 9)    hold      1   -1  -1.00
+  (16, 10)   hit       2   -2  -1.00
+  (17, 10)   hit       1   -1  -1.00
+  (17, 11)   hit       1   -1  -1.00
+  (18, 2)    hit       1   -1  -1.00
+  (18, 10)   hold      1   -1  -1.00
+  (18, 11)   hit       1   -1  -1.00
+  (19, 3)    hit       1   -1  -1.00
+  (19, 4)    hold      1    1   1.00
+  (19, 11)   hit       1   -1  -1.00
+  (20, 2)    hold      1    1   1.00

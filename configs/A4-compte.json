@@ -1,0 +1,36 @@
+{
+  "configuration": "A4-compte",
+  "description": "Variante de A4 : état + niveau de comptage Hi-Lo (-2 à +2). A4-compte − A4 = effet du comptage avec le Q-learning (sans effet mesurable en Monte-Carlo, A3 − A3-as).",
+  "etat": "as+compte",
+  "methode": "q_learning",
+  "exploration_min_visites": 2000,
+  "epsilon": 0.25,
+  "recompenses": {
+    "win": 1,
+    "tie": 0,
+    "loss": -1
+  },
+  "points_mesure": [
+    0,
+    100000,
+    250000,
+    500000,
+    1000000,
+    1500000,
+    2000000
+  ],
+  "mains_mesure": 5000,
+  "paquets_mesure_communs": true,
+  "references": [
+    "fixe17",
+    "strategie_base"
+  ],
+  "graine": 2026,
+  "graine_mesure": 1116,
+  "bornes_seance": {
+    "max_hands": 50,
+    "max_seconds": 60,
+    "idle_seconds": 30,
+    "retention_seconds": 60
+  }
+}

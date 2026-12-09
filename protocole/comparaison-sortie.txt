@@ -1,0 +1,11 @@
+Joueur        │ moyenne gain/main ± é.-t. (min, max) │ global gain/main │ victoires │ G/A global
+A1            │   -4.30 ± 0.65 (  -5.19,   -3.63) │   -4.28 │  42.0 % │   3.3 %
+A2            │   -4.75 ± 0.65 (  -5.50,   -3.81) │   -4.70 │  41.5 % │   0.0 %
+B1            │   -3.48 ± 0.47 (  -4.05,   -3.00) │   -3.46 │  42.5 % │   1.7 %
+B2            │   -3.88 ± 1.09 (  -5.22,   -2.38) │   -3.83 │  42.3 % │   4.2 %
+ref-aleatoire │  -15.81 ± 0.58 ( -16.62,  -14.99) │  -15.79 │  32.1 % │   0.0 %
+ref-fixe17    │   -3.77 ± 0.69 (  -4.89,   -3.13) │   -3.75 │  41.4 % │   2.5 %
+Contraste B1-A1 (gain/main) : [+1.02, +1.77, -0.04, +0.71, +0.62] · moyenne   +0.82 ± 0.66
+Contraste A2-A1 (gain/main) : [-0.94, +1.38, -1.65, +0.31, -1.36] · moyenne   -0.45 ± 1.27
+Contraste B2-B1 (gain/main) : [-1.45, +0.04, -0.05, -1.17, +0.63] · moyenne   -0.40 ± 0.88
+Comparaison : C:\Users\arian\VSCodeProjects\ESC Blackjack\protocole\comparaison.json et C:\Users\arian\VSCodeProjects\ESC Blackjack\protocole\comparaison.csv

@@ -1,0 +1,12 @@
+{
+  "configuration": "B1-court",
+  "description": "Essai court du jalon J2 : configuration B1 (attribution Q-learning) sur 3 séances de 5 mains, affichée avec --details pour voir N,S avant/après de chaque couple.",
+  "methode": "q_learning",
+  "epsilon": 0.25,
+  "recompenses": {"win": 1, "tie": 0, "loss": -1},
+  "points_mesure": [0, 300],
+  "mains_mesure": 5,
+  "graine": 2026,
+  "graine_mesure": 1116,
+  "bornes_seance": {"max_hands": 50, "max_seconds": 60, "idle_seconds": 30, "retention_seconds": 60}
+}

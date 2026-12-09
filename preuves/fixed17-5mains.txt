@@ -1,0 +1,19 @@
+nouvelle main
+total 15 -> hit
+total 22, croupier 11 -> loss
+nouvelle main
+total 8 -> hit
+total 10 -> hit
+total 12 -> hit
+total 13 -> hit
+total 23, croupier 7 -> loss
+nouvelle main
+total 21, croupier 19 -> win
+nouvelle main
+total 12 -> hit
+total 13 -> hit
+total 23, croupier 13 -> loss
+nouvelle main
+total 16 -> hit
+total 26, croupier 19 -> loss
+{"session_status": "truncated", "end_reason": "hand_limit", "hands_settled": 5, "bankroll": 850, "results": ["loss", "loss", "win", "loss", "loss"]}

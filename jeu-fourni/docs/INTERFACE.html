@@ -1,0 +1,131 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Moteur local ESC Blackjack</title><style>body{margin:0;padding:20px;font-family:Aptos,Arial,sans-serif;color:#172033;line-height:1.6;overflow-wrap:anywhere}main{max-width:960px;margin:auto}h1{font-size:1.8rem}h2{font-size:1.4rem;border-bottom:2px solid #2F9E99;padding-bottom:.35rem;margin-top:2rem}h3{font-size:1.1rem}a{color:#176f70}pre{overflow:auto;padding:1rem;background:#223451;color:white}pre code{white-space:pre}code{font-family:Consolas,monospace}table{border-collapse:collapse;width:100%;min-width:560px}th,td{padding:.6rem;border:1px solid #ddd;text-align:left;vertical-align:top}th{background:#223451;color:white}.table{overflow-x:auto}.note{background:#eaf5f4;border-left:4px solid #2F9E99;padding:1rem}</style></head><body><main><h1 id="lire-une-observation-et-reprendre-une-commande">Lire une observation et reprendre une commande</h1>
+<p>Le client local applique <code>esc-api-v1</code> et les règles <code>esc-blackjack-a26-v1</code>. Le moteur est la source des règles; les choix d’action appartiennent au joueur. Les identifiants sont opaques.</p>
+<h2 id="1-appeler-les-cinq-opérations">1. Appeler les cinq opérations</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Méthode</th>
+<th>Résultat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>create_session(config_ref, model_ref, request_id)</code></td>
+<td>Réserve 1 000, main <code>ready</code>, révision 0.</td>
+</tr>
+<tr>
+<td><code>observe(session_id)</code></td>
+<td>Observation courante.</td>
+</tr>
+<tr>
+<td><code>start_hand(session_id, expected_revision, request_id, *, stake=None)</code></td>
+<td>Distribution avec mise optionnelle, parfois règlement immédiat.</td>
+</tr>
+<tr>
+<td><code>act(session_id, action, expected_revision, request_id)</code></td>
+<td><code>hit</code> ou <code>hold</code> en décision active.</td>
+</tr>
+<tr>
+<td><code>close_session(session_id, expected_revision, request_id)</code></td>
+<td>Interruption confirmée, ou état final déjà obtenu.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Le client ajoute <code>protocol_version</code> aux commandes JSON. Les noms <code>config_ref</code> et <code>model_ref</code> sont des références déclaratives de 1 à 128 caractères; ils ne modifient pas les règles ou les bornes du moteur. Un <code>request_id</code> contient de 1 à 128 lettres ASCII, chiffres, tirets ou soulignements. Il est unique parmi toutes les mutations de l'identité, y compris la création. Chaque révision attendue est un entier positif ou nul; les booléens et chaînes numériques sont refusés.</p>
+<p>Pour miser 75 GP avant la distribution, utiliser le même appel avec le client local ou HTTPS.</p>
+<pre><code class="language-python">observation = client.start_hand(session_id, revision, request_id, stake=75)
+</code></pre>
+<p><code>stake</code> accepte un entier de 25 à 100 GP inclusivement, dans la limite de la réserve disponible. La mise est fixée avant la distribution et s’applique à cette seule main. Une mise invalide donne <code>invalid_payload</code> sans débit ni distribution.</p>
+<p>Sans <code>stake</code>, la mise demandée est de 50 GP. Après une première mise explicite, la séance se poursuit tant que la réserve permet de miser au moins 25 GP. Avec une réserve de 25 à 49 GP, il faut donc indiquer le montant à miser.</p>
+<p>Pour un appel HTTP direct, ajouter <code>stake</code> uniquement au JSON de <code>POST /api/v1/sessions/{session_id}/hands</code>.</p>
+<p>Les champs inconnus, les autres actions, les graines et les données de paquet sont refusés.</p>
+<h2 id="lire-les-champs-publics">2. Lire les champs publics</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Champs</th>
+<th>Lecture</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>protocol_version</code>, <code>ruleset_id</code></td>
+<td>Versions du contrat et des règles.</td>
+</tr>
+<tr>
+<td><code>session_id</code>, <code>hand_id</code>, <code>revision</code></td>
+<td>Séance, main et révision courantes; la main est nulle avant distribution.</td>
+</tr>
+<tr>
+<td><code>session_status</code>, <code>end_reason</code>, <code>hand_status</code></td>
+<td>Séance active/finale, raison éventuelle, main <code>ready</code>, <code>decision</code> ou <code>hand_over</code>.</td>
+</tr>
+<tr>
+<td><code>bankroll</code>, <code>bankroll_before_hand</code>, <code>bet_pending</code></td>
+<td>Réserve disponible, réserve avant main et mise encore en attente.</td>
+</tr>
+<tr>
+<td><code>player_cards</code>, <code>player_total</code>, <code>player_usable_ace</code></td>
+<td>Cartes du joueur, total et présence d'un as utilisable à 11.</td>
+</tr>
+<tr>
+<td><code>dealer_upcard</code>, <code>dealer_cards</code>, <code>dealer_total</code></td>
+<td>Avant règlement : une seule carte visible, total nul. Après règlement normal : cartes complètes et total.</td>
+</tr>
+<tr>
+<td><code>legal_actions</code></td>
+<td><code>['hit','hold']</code> en décision active, liste vide autrement.</td>
+</tr>
+<tr>
+<td><code>shoe_id</code>, <code>shoe_reset</code>, <code>visible_events</code></td>
+<td>Génération du paquet et cartes devenues visibles dans la dernière transition.</td>
+</tr>
+<tr>
+<td><code>result</code></td>
+<td>Nul avant règlement; sinon résultat détaillé de la main.</td>
+</tr>
+<tr>
+<td><code>limits</code></td>
+<td>Bornes de mains, temps, inactivité et rétention, échéance effective et compteur de mains réglées.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Les cartes sont des objets <code>{rank, suit}</code>. Rangs : <code>2</code> à <code>10</code>, <code>J</code>, <code>Q</code>, <code>K</code>, <code>A</code>; couleurs : <code>clubs</code>, <code>diamonds</code>, <code>hearts</code>, <code>spades</code>. Les cartes invisibles n'ont aucun objet de remplacement contenant leur valeur.</p>
+<p>Chaque événement contient exactement <code>event_id</code>, <code>shoe_id</code>, <code>hand_id</code>, <code>owner</code> et <code>card</code>. Les identifiants d'événement sont des chaînes uniques dans la séance; ils n'ont pas de trou causé par une carte cachée. À la distribution : joueur, croupier visible, joueur. À la résolution : carte cachée puis tirages éventuels du croupier. Un tirage joueur précède ces révélations. <code>GET</code> restitue les événements de la dernière transition; les relire ne signifie pas qu'ils se sont produits de nouveau.</p>
+<p>Un résultat contient <code>outcome</code> (<code>win</code>, <code>tie</code>, <code>loss</code>), <code>reason</code>, <code>stake</code>, <code>credit</code>, <code>net_gain</code>, <code>bankroll_before</code>, <code>bankroll_after</code>. Les raisons sont <code>player_natural</code>, <code>dealer_natural</code>, <code>both_natural</code>, <code>player_bust</code>, <code>dealer_bust</code>, <code>higher_total</code>, <code>lower_total</code>, <code>equal_total</code>.</p>
+<p><code>limits</code> contient <code>max_hands</code>, <code>max_seconds</code>, <code>idle_seconds</code>, <code>retention_seconds</code>, <code>expires_at</code> (secondes Unix) et <code>hands_settled</code>. L'inactivité est mesurée depuis la dernière mutation acceptée; une lecture ou une répétition ne prolonge pas une séance. Une lecture peut constater et enregistrer l'expiration effective. Les heures et durées ne sont pas des entrées du modèle initial.</p>
+<h2 id="reprendre-sans-doubler-la-mise">3. Reprendre sans doubler la mise</h2>
+<p>Une commande acceptée augmente la révision une fois. Une répétition avec le même identifiant et le même contenu renvoie la réponse initiale, même si la révision a changé depuis. Un contenu différent sous le même identifiant provoque un conflit. Deux commandes différentes visant la même révision ne peuvent pas toutes deux être appliquées.</p>
+<p>Conserver la commande, sa révision et son <code>request_id</code> lorsqu’une réponse doit être reprise. Relire avec <code>observe</code> ou reprendre à l’identique, sans transformer la relecture en nouvelle visite ou en nouveau résultat. La réponse d’une mutation indique la transition réellement obtenue; une échéance peut avoir finalisé la séance avant l’action.</p>
+<p>La période de reprise finit <code>retention_seconds</code> après la fin effective de la séance. À l'accès suivant cette période, les états/cartes et réponses conservées sont purgés; une trace minimale identité–identifiant empêche de recréer une ancienne séance et provoque 410. Une interruption ou expiration conserve les seules mains réellement réglées.</p>
+<p>Le client local conserve l’état en mémoire pendant son exécution. Sauvegarder les traces avant de quitter le processus; un nouveau client ne restaure pas l’état de l’ancien.</p>
+<h2 id="interpreter-les-erreurs-locales">4. Interpréter les erreurs locales</h2>
+<p>Une erreur métier lève <code>GameError</code>; <code>error.as_dict()</code> donne son code et son message.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Code métier</th>
+<th>Réaction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>invalid_payload</code>, <code>unsupported_version</code></td>
+<td>Corriger les champs, types, valeurs ou la version.</td>
+</tr>
+<tr>
+<td><code>session_not_found</code></td>
+<td>Vérifier l’identifiant de séance.</td>
+</tr>
+<tr>
+<td><code>revision_conflict</code>, <code>invalid_transition</code>, <code>idempotency_conflict</code></td>
+<td>Relire et vérifier la commande; garder l’identifiant et le contenu d’une reprise.</td>
+</tr>
+<tr>
+<td><code>session_gone</code></td>
+<td>Rétention terminée; conserver l’incident, sans recréer silencieusement le même essai.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Une échéance peut finaliser la séance avant une action. Sa réponse porte alors la raison réelle, sans défaite inventée. Les champs privés du moteur, fixtures et accès de débogage ne sont jamais des observations autorisées du joueur.</p>
+</main></body></html>

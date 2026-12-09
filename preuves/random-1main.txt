@@ -1,0 +1,8 @@
+nouvelle main
+état (13, 7) -> hold
+main dd9d0056f28542b6b8be166890b2ad7e : total 13, croupier 18 -> loss
+  trajectoire [((13, 7), 'hold')], R = -1
+  ((13, 7), 'hold') : N,S (0, 0) -> (1, -1), Q = -1
+{"session_status": "truncated", "end_reason": "hand_limit", "hands_settled": 1, "bankroll": 950, "results": ["loss"]}
+bilans : état, action, N, S, Q
+  (13, 7) hold N=1 S=-1 Q=-1

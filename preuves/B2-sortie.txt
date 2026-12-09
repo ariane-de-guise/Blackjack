@@ -1,0 +1,12 @@
+══ Configuration B2 · epsilon = 0.25 · récompenses {'win': 1, 'tie': 0, 'loss': -1} ══
+   mesures à [0, 2000, 4000, 6000, 8000, 10000] · 500 mains par mesure · agent.py d89c445c147d
+  B2 │       0 mains │  165 V ·   18 N ·  317 D │  33.0 % │ gain net -15.20/main │ interruptions 0 │    0 couples │ table identique
+  B2 │    2000 mains │  209 V ·   32 N ·  259 D │  41.8 % │ gain net  -5.00/main │ interruptions 0 │  419 couples │ table identique
+  B2 │    4000 mains │  218 V ·   37 N ·  245 D │  43.6 % │ gain net  -2.70/main │ interruptions 0 │  475 couples │ table identique
+  B2 │    6000 mains │  213 V ·   48 N ·  239 D │  42.6 % │ gain net  -2.60/main │ interruptions 0 │  488 couples │ table identique
+  B2 │    8000 mains │  204 V ·   54 N ·  242 D │  40.8 % │ gain net  -3.80/main │ interruptions 0 │  501 couples │ table identique
+  B2 │   10000 mains │  217 V ·   43 N ·  240 D │  43.4 % │ gain net  -2.30/main │ interruptions 0 │  506 couples │ table identique
+
+CSV : C:\Users\arian\VSCodeProjects\ESC Blackjack\mes-resultats.csv
+Trace : C:\Users\arian\VSCodeProjects\ESC Blackjack\preuves\B2-trace.json
+Table : C:\Users\arian\VSCodeProjects\ESC Blackjack\preuves\B2-table.json (+12665 visites, 12665 au total, 506 couples)

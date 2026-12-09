@@ -1,0 +1,263 @@
+{
+ "protocole": "esc-a26-protocole-v2",
+ "reference": "aleatoire",
+ "empreinte_protocole": "a63f6749d1858826c8eb72e2ebcf3b2ce158c4f93ea1122fa5ed3edb8c32a731",
+ "parametres_protocole": {
+  "protocole": "esc-a26-protocole-v2",
+  "description": "Comparaison finale des consignes (p. 3) : 5 répétitions neuves de 80 séances d'entraînement (au plus 100 mains), un lot de 24 séances de mesure par modèle (au plus 300 mains), références sur 5 blocs de 24 séances. Graines : B + 100000 r + i (entraînement moteur), + 10000000 (entraînement politique), + 20000000 (mesure moteur), + 30000000 (mesure politique).",
+  "base": 2026,
+  "repetitions": 5,
+  "seances_entrainement": 80,
+  "max_mains_entrainement": 100,
+  "seances_mesure": 24,
+  "max_mains_mesure": 300,
+  "bornes_temps": {
+   "max_seconds": 120,
+   "idle_seconds": 30,
+   "retention_seconds": 60
+  },
+  "references": [
+   "aleatoire",
+   "fixe17"
+  ]
+ },
+ "version_agent_sha256": "d89c445c147d76d748830dc98f3a77adda2d8a275fdd9956e5fec1fbc6081aab",
+ "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+ "date": "2026-11-30T14:27:14",
+ "duree_s": 8.5,
+ "repetitions": [
+  {
+   "repetition": 0,
+   "mesure": {
+    "seances_prevues": 24,
+    "seances_jouees": 24,
+    "H": 1444,
+    "victoires": 450,
+    "nulles": 64,
+    "defaites": 930,
+    "proportion_victoires": 0.31163434903047094,
+    "proportion_nulles": 0.0443213296398892,
+    "proportion_defaites": 0.6440443213296398,
+    "gain_net_total": -24000,
+    "gain_net_par_main": -16.62049861495845,
+    "objectifs_G": 0,
+    "ruines": 24,
+    "troncatures_borne_mains": 0,
+    "A": 24,
+    "reussite_G_sur_A": 0.0,
+    "proportion_troncatures": 0.0,
+    "temps_depasse": 0,
+    "expirations": 0,
+    "incidents_moteur": 0,
+    "mains_interrompues": 0,
+    "incidents": 0,
+    "absences": 0,
+    "bornes_reussite": [
+     0.0,
+     0.0
+    ],
+    "fins": {
+     "ruin": 24
+    }
+   }
+  },
+  {
+   "repetition": 1,
+   "mesure": {
+    "seances_prevues": 24,
+    "seances_jouees": 24,
+    "H": 1601,
+    "victoires": 527,
+    "nulles": 67,
+    "defaites": 1007,
+    "proportion_victoires": 0.3291692692067458,
+    "proportion_nulles": 0.04184884447220487,
+    "proportion_defaites": 0.6289818863210493,
+    "gain_net_total": -24000,
+    "gain_net_par_main": -14.990630855715178,
+    "objectifs_G": 0,
+    "ruines": 24,
+    "troncatures_borne_mains": 0,
+    "A": 24,
+    "reussite_G_sur_A": 0.0,
+    "proportion_troncatures": 0.0,
+    "temps_depasse": 0,
+    "expirations": 0,
+    "incidents_moteur": 0,
+    "mains_interrompues": 0,
+    "incidents": 0,
+    "absences": 0,
+    "bornes_reussite": [
+     0.0,
+     0.0
+    ],
+    "fins": {
+     "ruin": 24
+    }
+   }
+  },
+  {
+   "repetition": 2,
+   "mesure": {
+    "seances_prevues": 24,
+    "seances_jouees": 24,
+    "H": 1522,
+    "victoires": 492,
+    "nulles": 58,
+    "defaites": 972,
+    "proportion_victoires": 0.3232588699080158,
+    "proportion_nulles": 0.03810775295663601,
+    "proportion_defaites": 0.6386333771353482,
+    "gain_net_total": -24000,
+    "gain_net_par_main": -15.768725361366624,
+    "objectifs_G": 0,
+    "ruines": 24,
+    "troncatures_borne_mains": 0,
+    "A": 24,
+    "reussite_G_sur_A": 0.0,
+    "proportion_troncatures": 0.0,
+    "temps_depasse": 0,
+    "expirations": 0,
+    "incidents_moteur": 0,
+    "mains_interrompues": 0,
+    "incidents": 0,
+    "absences": 0,
+    "bornes_reussite": [
+     0.0,
+     0.0
+    ],
+    "fins": {
+     "ruin": 24
+    }
+   }
+  },
+  {
+   "repetition": 3,
+   "mesure": {
+    "seances_prevues": 24,
+    "seances_jouees": 24,
+    "H": 1517,
+    "victoires": 487,
+    "nulles": 63,
+    "defaites": 967,
+    "proportion_victoires": 0.3210283454185893,
+    "proportion_nulles": 0.04152933421226104,
+    "proportion_defaites": 0.6374423203691496,
+    "gain_net_total": -24000,
+    "gain_net_par_main": -15.820698747528017,
+    "objectifs_G": 0,
+    "ruines": 24,
+    "troncatures_borne_mains": 0,
+    "A": 24,
+    "reussite_G_sur_A": 0.0,
+    "proportion_troncatures": 0.0,
+    "temps_depasse": 0,
+    "expirations": 0,
+    "incidents_moteur": 0,
+    "mains_interrompues": 0,
+    "incidents": 0,
+    "absences": 0,
+    "bornes_reussite": [
+     0.0,
+     0.0
+    ],
+    "fins": {
+     "ruin": 24
+    }
+   }
+  },
+  {
+   "repetition": 4,
+   "mesure": {
+    "seances_prevues": 24,
+    "seances_jouees": 24,
+    "H": 1514,
+    "victoires": 484,
+    "nulles": 66,
+    "defaites": 964,
+    "proportion_victoires": 0.31968295904887717,
+    "proportion_nulles": 0.043593130779392336,
+    "proportion_defaites": 0.6367239101717305,
+    "gain_net_total": -24000,
+    "gain_net_par_main": -15.852047556142669,
+    "objectifs_G": 0,
+    "ruines": 24,
+    "troncatures_borne_mains": 0,
+    "A": 24,
+    "reussite_G_sur_A": 0.0,
+    "proportion_troncatures": 0.0,
+    "temps_depasse": 0,
+    "expirations": 0,
+    "incidents_moteur": 0,
+    "mains_interrompues": 0,
+    "incidents": 0,
+    "absences": 0,
+    "bornes_reussite": [
+     0.0,
+     0.0
+    ],
+    "fins": {
+     "ruin": 24
+    }
+   }
+  }
+ ],
+ "agregat": {
+  "par_repetition": {
+   "gain_net_par_main": {
+    "valeurs": [
+     -16.62049861495845,
+     -14.990630855715178,
+     -15.768725361366624,
+     -15.820698747528017,
+     -15.852047556142669
+    ],
+    "n": 5,
+    "moyenne": -15.810520227142188,
+    "ecart_type": 0.577030870544368,
+    "min": -16.62049861495845,
+    "max": -14.990630855715178
+   },
+   "proportion_victoires": {
+    "valeurs": [
+     0.31163434903047094,
+     0.3291692692067458,
+     0.3232588699080158,
+     0.3210283454185893,
+     0.31968295904887717
+    ],
+    "n": 5,
+    "moyenne": 0.3209547585225398,
+    "ecart_type": 0.0063498038766945444,
+    "min": 0.31163434903047094,
+    "max": 0.3291692692067458
+   },
+   "reussite_G_sur_A": {
+    "valeurs": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "n": 5,
+    "moyenne": 0.0,
+    "ecart_type": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  "global": {
+   "H": 7598,
+   "victoires": 2440,
+   "nulles": 318,
+   "defaites": 4840,
+   "gain_net_par_main": -15.793629902605948,
+   "proportion_victoires": 0.32113714135298765,
+   "reussite_G_sur_A": 0.0,
+   "proportion_troncatures": 0.0,
+   "incidents": 0,
+   "absences": 0
+  }
+ }
+}

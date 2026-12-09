@@ -1,0 +1,41 @@
+{
+  "configuration": "A3-eps-fixe",
+  "description": "Isolation de A3 : même état que A3 mais epsilon constant 0,25. A3 − A3-eps-fixe = effet de la décroissance d'epsilon. Tout le reste est identique à configs/A3.json (graines, mesures, paquets communs, arrêt au plateau), budget limité à 2 000 000 de mains comme A3.",
+  "etat": "as+compte",
+  "epsilon": 0.25,
+  "recompenses": {
+    "win": 1,
+    "tie": 0,
+    "loss": -1
+  },
+  "points_mesure": [
+    0,
+    25000,
+    50000,
+    100000,
+    200000,
+    400000,
+    700000,
+    1000000,
+    1500000,
+    2000000
+  ],
+  "mains_mesure": 5000,
+  "paquets_mesure_communs": true,
+  "references": [
+    "fixe17",
+    "strategie_base"
+  ],
+  "arret_plateau": {
+    "points_sans_gain": 2,
+    "gain_min": 0.005
+  },
+  "graine": 2026,
+  "graine_mesure": 1116,
+  "bornes_seance": {
+    "max_hands": 50,
+    "max_seconds": 60,
+    "idle_seconds": 30,
+    "retention_seconds": 60
+  }
+}

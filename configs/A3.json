@@ -1,0 +1,16 @@
+{
+  "configuration": "A3",
+  "description": "Hors protocole A1/A2. Trois changements ensemble par rapport à A2-1M : état (total, croupier, as utilisable, niveau de comptage Hi-Lo de -2 à +2), epsilon décroissant 0,25 × 100 000 / (100 000 + k), paquets de mesure communs à tous les points. Récompenses +1/0/-1 inchangées (alignées sur le gain net par main des consignes). Références fixe17 et stratégie de base mesurées sur les mêmes paquets. Arrêt quand deux points de suite n'apportent pas +0,005 mise/main.",
+  "etat": "as+compte",
+  "epsilon": 0.25,
+  "epsilon_decroissance": {"constante": 100000},
+  "recompenses": {"win": 1, "tie": 0, "loss": -1},
+  "points_mesure": [0, 25000, 50000, 100000, 200000, 400000, 700000, 1000000, 1500000, 2000000, 3000000, 4000000],
+  "mains_mesure": 5000,
+  "paquets_mesure_communs": true,
+  "references": ["fixe17", "strategie_base"],
+  "arret_plateau": {"points_sans_gain": 2, "gain_min": 0.005},
+  "graine": 2026,
+  "graine_mesure": 1116,
+  "bornes_seance": {"max_hands": 50, "max_seconds": 60, "idle_seconds": 30, "retention_seconds": 60}
+}

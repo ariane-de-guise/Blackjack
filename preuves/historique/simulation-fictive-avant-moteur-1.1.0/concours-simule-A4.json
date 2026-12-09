@@ -1,0 +1,75 @@
+{
+ "table_jouee": "preuves/A4-table.json",
+ "empreinte_table_sha256": "7ec7360b0cb1",
+ "avantage": "preuves/A5-avantage.json",
+ "empreinte_avantage_sha256": "af68d7d63216",
+ "graine": "3033",
+ "processus": 6,
+ "duree_s": 593.2,
+ "partie": {
+  "solde_depart": 500,
+  "mains": 1000,
+  "mises": [
+   25,
+   50,
+   75,
+   100
+  ]
+ },
+ "version_mises_sha256": "661c7bfa8772",
+ "version_agent_sha256": "bc6ac4c62853",
+ "regles": {
+  "défaut 50 (sans mise explicite)": {
+   "parties": 3000,
+   "solde_final_moyen": 36.81666666666667,
+   "mediane": 0,
+   "part_ruine": 0.9706666666666667,
+   "part_500_ou_plus": 0.025333333333333333,
+   "part_1000_ou_plus": 0.018,
+   "part_2000_ou_plus": 0.0036666666666666666,
+   "centile_90": 0,
+   "centile_99": 1650,
+   "maximum": 3050,
+   "meilleur_de_10_attendu": 336.4164282997002
+  },
+  "fixe 25": {
+   "parties": 3000,
+   "solde_final_moyen": 56.03333333333333,
+   "mediane": 0,
+   "part_ruine": 0.9086666666666666,
+   "part_500_ou_plus": 0.050333333333333334,
+   "part_1000_ou_plus": 0.016666666666666666,
+   "part_2000_ou_plus": 0.0003333333333333333,
+   "centile_90": 0,
+   "centile_99": 1125,
+   "maximum": 2250,
+   "meilleur_de_10_attendu": 433.90631747714264
+  },
+  "fixe 100": {
+   "parties": 3000,
+   "solde_final_moyen": 22.933333333333334,
+   "mediane": 0,
+   "part_ruine": 0.99,
+   "part_500_ou_plus": 0.009666666666666667,
+   "part_1000_ou_plus": 0.008666666666666666,
+   "part_2000_ou_plus": 0.005666666666666667,
+   "centile_90": 0,
+   "centile_99": 300,
+   "maximum": 5000,
+   "meilleur_de_10_attendu": 222.1622570928406
+  },
+  "plan esperance": {
+   "parties": 3000,
+   "solde_final_moyen": 123.93333333333334,
+   "mediane": 0,
+   "part_ruine": 0.8963333333333333,
+   "part_500_ou_plus": 0.095,
+   "part_1000_ou_plus": 0.062,
+   "part_2000_ou_plus": 0.008333333333333333,
+   "centile_90": 325,
+   "centile_99": 1925,
+   "maximum": 3150,
+   "meilleur_de_10_attendu": 897.5161563945311
+  }
+ }
+}

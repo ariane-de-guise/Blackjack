@@ -1,0 +1,90 @@
+{
+ "table_jouee": "preuves/A5-table-fin-entrainement.json",
+ "empreinte_table_sha256": "a59469c01786",
+ "mains": 2000000,
+ "graine": "2026",
+ "processus": 8,
+ "duree_s": 708.8,
+ "version_mises_sha256": "661c7bfa8772",
+ "version_agent_sha256": "bc6ac4c62853",
+ "niveaux": [
+  {
+   "niveau": -6,
+   "victoires": 19750,
+   "nulles": 4057,
+   "defaites": 22524
+  },
+  {
+   "niveau": -5,
+   "victoires": 16138,
+   "nulles": 3186,
+   "defaites": 18308
+  },
+  {
+   "niveau": -4,
+   "victoires": 28517,
+   "nulles": 5649,
+   "defaites": 32449
+  },
+  {
+   "niveau": -3,
+   "victoires": 45222,
+   "nulles": 8480,
+   "defaites": 50139
+  },
+  {
+   "niveau": -2,
+   "victoires": 77040,
+   "nulles": 14722,
+   "defaites": 86158
+  },
+  {
+   "niveau": -1,
+   "victoires": 149711,
+   "nulles": 28398,
+   "defaites": 164240
+  },
+  {
+   "niveau": 0,
+   "victoires": 237083,
+   "nulles": 44966,
+   "defaites": 258000
+  },
+  {
+   "niveau": 1,
+   "victoires": 135225,
+   "nulles": 24670,
+   "defaites": 144502
+  },
+  {
+   "niveau": 2,
+   "victoires": 63654,
+   "nulles": 11719,
+   "defaites": 67525
+  },
+  {
+   "niveau": 3,
+   "victoires": 46376,
+   "nulles": 8700,
+   "defaites": 48275
+  },
+  {
+   "niveau": 4,
+   "victoires": 27083,
+   "nulles": 4943,
+   "defaites": 28038
+  },
+  {
+   "niveau": 5,
+   "victoires": 15072,
+   "nulles": 2745,
+   "defaites": 15073
+  },
+  {
+   "niveau": 6,
+   "victoires": 18955,
+   "nulles": 3768,
+   "defaites": 18940
+  }
+ ]
+}

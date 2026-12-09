@@ -1,0 +1,15 @@
+[1m══ Configuration A4-compte · epsilon = 0.25 · récompenses {'win': 1, 'tie': 0, 'loss': -1} ══[0m
+[90m   mesures à [0, 100000, 250000, 500000, 1000000, 1500000, 2000000] · 5000 mains par mesure · agent.py 3a0e0a1797e0[0m
+  A4-compte réf. fixe17 │       0 mains │ [32m2056 V[0m · [33m 475 N[0m · [31m2469 D[0m │ [1m 41.1 %[0m │ gain net  -4.13/main │ interruptions 0 │    0 couples │ [32mtable identique[0m
+  A4-compte réf. strategie_base │       0 mains │ [32m2181 V[0m · [33m 430 N[0m · [31m2389 D[0m │ [1m 43.6 %[0m │ gain net  -2.08/main │ interruptions 0 │    0 couples │ [32mtable identique[0m
+  A4-compte │       0 mains │ [32m1602 V[0m · [33m 210 N[0m · [31m3188 D[0m │ [1m 32.0 %[0m │ gain net -15.86/main │ interruptions 0 │    0 couples │ [32mtable identique[0m
+  A4-compte │  100000 mains │ [32m2178 V[0m · [33m 383 N[0m · [31m2439 D[0m │ [1m 43.6 %[0m │ gain net  -2.61/main │ interruptions 0 │ 2587 couples │ [32mtable identique[0m
+  A4-compte │  250000 mains │ [32m2174 V[0m · [33m 406 N[0m · [31m2420 D[0m │ [1m 43.5 %[0m │ gain net  -2.46/main │ interruptions 0 │ 2598 couples │ [32mtable identique[0m
+  A4-compte │  500000 mains │ [32m2206 V[0m · [33m 405 N[0m · [31m2389 D[0m │ [1m 44.1 %[0m │ gain net  -1.83/main │ interruptions 0 │ 2600 couples │ [32mtable identique[0m
+  A4-compte │ 1000000 mains │ [32m2204 V[0m · [33m 430 N[0m · [31m2366 D[0m │ [1m 44.1 %[0m │ gain net  -1.62/main │ interruptions 0 │ 2600 couples │ [32mtable identique[0m
+  A4-compte │ 1500000 mains │ [32m2201 V[0m · [33m 427 N[0m · [31m2372 D[0m │ [1m 44.0 %[0m │ gain net  -1.71/main │ interruptions 0 │ 2600 couples │ [32mtable identique[0m
+  A4-compte │ 2000000 mains │ [32m2182 V[0m · [33m 424 N[0m · [31m2394 D[0m │ [1m 43.6 %[0m │ gain net  -2.12/main │ interruptions 0 │ 2600 couples │ [32mtable identique[0m
+
+CSV : C:/Users/arian/AppData/Local/Temp/claude/9a8257f0c2a3aa05/c6296c9d-512d-439d-9354-cfa14f53ae60/scratchpad/A4-compte.csv
+Trace : C:\Users\arian\VSCodeProjects\ESC Blackjack\preuves\A4-compte-trace.json
+Table : C:\Users\arian\VSCodeProjects\ESC Blackjack\preuves\A4-compte-table.json (+2405965 visites, 2405965 au total, 2600 couples)
