@@ -1192,3 +1192,129 @@ de l'idée : il faudrait un budget d'entraînement plus grand pour la tester vra
 lancé l'essai court, l'essai habituel et le passage au protocole, ajouté B2 au graphique (`graphique.py`)
 et rédigé cette entrée. Vérifications : 83 tests réussis; le script indépendant recalcule les mesures de B2
 à partir des traces JSONL sans écart (graines conformes, bornes de 100 et 300 mains respectées).
+
+## Cours 15 — Remise finale : comparer A1, A2, B1 et B2 sur 100 000 mains
+
+### 2026-12-12 · Campagne finale et choix du modèle
+
+**Intention.** Comparer les quatre modèles dans les mêmes conditions, sur un entraînement beaucoup plus
+long que celui du protocole v2 (environ 7 000 mains), puis nommer le modèle retenu. Cette campagne
+complète le protocole v2; elle ne le remplace pas.
+
+**Changement.** Nouveau script `finale.py`. Il réutilise `play_session` et les fonctions d'apprentissage de
+`agent.py`, qui n'est pas modifié (`d89c445c147d`, la version du protocole). Les quatre configurations
+sont celles de `configs/A1.json`, `A2.json`, `B1.json` et `B2.json`, inchangées.
+
+| Élément | Valeur |
+|---|---|
+| Entraînement | table vide au départ, 100 000 mains réglées par configuration; séances d'au plus 100 mains (borne du protocole v2) |
+| Paliers | mesure à 0, puis toutes les 2 000 mains d'entraînement : 51 mesures par configuration |
+| Mesure | 500 mains réglées sur une copie du modèle (`copy.deepcopy`), epsilon = 0, apprentissage désactivé; les mains de mesure ne comptent pas dans l'entraînement |
+| Séance de mesure | au plus 500 mains; si elle finit avant (ruine, objectif), ses mains réglées restent dans le total et la séance suivante joue le reste |
+| Graines du moteur | entraînement : `count(30_261_116)`, créé au début de chaque modèle et gardé entre les paliers; mesure : `count(40_261_116)`, recréé à chaque palier, y compris à 0 |
+| Graines de la politique | flux séparé du moteur (`random.seed` au début de chaque séance) : entraînement `count(50_261_116)`, mesure `count(60_261_116)`, mêmes règles |
+| Réutilisation | les quatre configurations reçoivent les mêmes listes dans le même ordre; chaque nouvelle séance, même après une ruine, prend la graine suivante de sa phase |
+| Bornes de temps | 120 s, inactivité 30 s, rétention 60 s |
+| Versions | `finale.py` `f6364242421d`, `agent.py` `d89c445c147d` (inscrites dans chaque `resume.json`) |
+| Environnement | CPython 3.13.15, `PYTHONPATH` = `jeu-fourni/src`; quatre processus en parallèle, environ 160 s chacun |
+
+Commandes :
+
+```powershell
+py -3.13 .\finale.py A1
+py -3.13 .\finale.py A2
+py -3.13 .\finale.py B1
+py -3.13 .\finale.py B2
+& "..\Cours 10 - Demonstrations\.venv\Scripts\python.exe" .\finale.py --graphiques
+```
+
+**Preuves.** Dossier [finale/](finale/).
+- Modèles sauvegardés après 100 000 mains : [finale/A1/modele-100000.json](finale/A1/modele-100000.json),
+  [finale/A2/modele-100000.json](finale/A2/modele-100000.json),
+  [finale/B1/modele-100000.json](finale/B1/modele-100000.json),
+  [finale/B2/modele-100000.json](finale/B2/modele-100000.json) (N et S de chaque couple).
+- Par configuration, `resume.json` : pour chaque palier, les comptes, la somme des gains nets, les fins de
+  séance, l'empreinte du modèle et les graines réellement utilisées (moteur et politique, entraînement et
+  mesure).
+- Sorties du terminal : `finale/A1-sortie.txt`, `A2-sortie.txt`, `B1-sortie.txt`, `B2-sortie.txt`.
+- Toutes les mesures (facultatif) : [finale/resultats.csv](finale/resultats.csv).
+
+**Vérifications.** Un script indépendant a relu les quatre `resume.json` : 51 paliers par configuration,
+exactement 500 mains réglées par mesure et 2 000 par bloc d'entraînement, modèle identique après chacune
+des 204 mesures, aucune main interrompue. Chaque mesure commence par les graines 40 261 116 (moteur) et
+60 261 116 (politique); les graines d'entraînement se suivent sans trou à partir de 30 261 116 (1 094 à
+1 119 séances selon la configuration). À 0 main, les quatre configurations ont les mêmes comptes
+(181 / 21 / 298, en 7 séances) : même table vide, mêmes graines, donc la mesure est comparable. Les
+83 tests existants passent toujours.
+
+**Graphique 1 — Taux de victoire** (victoires / mains réglées de la mesure).
+
+![Taux de victoire de A1, A2, B1 et B2 selon le nombre de mains d'entraînement](finale/taux-victoire.png)
+
+**Graphique 2 — Gain net moyen par main** (somme des gains nets / mains réglées de la mesure, en crédits,
+mise de 50).
+
+![Gain net moyen par main de A1, A2, B1 et B2 selon le nombre de mains d'entraînement](finale/gain-net.png)
+
+Sur les deux graphiques, le trait fin relie les mesures réelles de 500 mains et le trait épais est leur
+moyenne mobile sur 5 paliers, ajoutée seulement pour faciliter la lecture.
+
+**Lecture aux mêmes paliers** (taux de victoire · gain net par main).
+
+| Mains d'entraînement | A1 | A2 | B1 | B2 |
+|---|---|---|---|---|
+| 0 | 36,2 % · −11,70 | 36,2 % · −11,70 | 36,2 % · −11,70 | 36,2 % · −11,70 |
+| 10 000 | 44,6 % · −2,00 | 43,4 % · −3,10 | 41,8 % · −4,50 | 45,0 % · −1,30 |
+| 20 000 | 44,8 % · −2,20 | 45,2 % · −1,00 | 43,2 % · −2,80 | 44,8 % · −1,70 |
+| 50 000 | 44,2 % · −2,40 | 44,8 % · −1,40 | 44,0 % · −1,80 | 44,6 % · −1,40 |
+| 80 000 | 44,0 % · −2,60 | 45,4 % · −0,90 | 44,0 % · −1,80 | 44,0 % · −2,20 |
+| **100 000** | 44,4 % · −2,20 | **45,0 % · −1,10** | 44,6 % · −1,40 | 44,2 % · −1,90 |
+
+Comptes à 100 000 mains (V / N / D, gain net total sur 500 mains) : A1 222 / 34 / 244, −1 100;
+A2 225 / 39 / 236, −550; B1 223 / 40 / 237, −700; B2 221 / 39 / 240, −950.
+
+**Constat.**
+- Les quatre modèles apprennent : de 36,2 % et −11,70 crédits par main avec une table vide à 44–45 % et
+  entre −1 et −2,5 crédits par main. L'essentiel du gain arrive avant 20 000 mains; ensuite les courbes
+  sont presque plates.
+- Au début, les rôles sont inversés : à 10 000 mains, B2 et A1 sont devant (−1,30 et −2,00), A2 et B1
+  derrière (−3,10 et −4,50). A2 explore moins (epsilon = 0,10) et met plus de temps à essayer les deux
+  actions de chaque état. C'est cohérent avec le protocole v2, entraîné sur environ 7 000 mains, où A2
+  ne faisait pas mieux qu'A1.
+- À partir de 20 000 mains, A2 passe devant. Il a le meilleur gain net par main à 39 des 50 paliers
+  d'entraînement (B2 : 9, B1 : 3, A1 : 0).
+- À 100 000 mains, A2 est premier sur les deux indicateurs : 45,0 % de victoires et −1,10 crédit par
+  main, contre −1,40 (B1), −1,90 (B2) et −2,20 (A1). L'écart avec B1, le deuxième, est de 0,4 point de
+  victoire (2 victoires sur 500) et de 0,30 crédit par main.
+- A1 et A2 ne diffèrent que par epsilon. Explication possible : en Monte-Carlo, Q estime la politique qui
+  explore encore; avec epsilon = 0,10, cette politique est plus proche de la politique gloutonne mesurée.
+  Le Q-learning de B1 corrige le même défaut autrement, et B1 finit deuxième. Cette explication n'est pas
+  vérifiée par cette campagne.
+- B2 (as utilisable) part plus vite que B1 mais ne le dépasse pas à la fin : 520 couples au lieu de 340,
+  sans gain mesurable à 100 000 mains.
+- Le gain net reste négatif pour tous : avec seulement tirer ou rester et une mise fixe, le jeu reste
+  défavorable au joueur.
+
+**Conclusion : je retiens A2.** Au palier de 100 000 mains d'entraînement, A2 obtient le meilleur gain net
+moyen par main, **−1,10 crédit** (225 victoires, 39 nulles et 236 défaites sur 500 mains, soit 45,0 % de
+victoires), contre −2,20 pour A1, −1,40 pour B1 et −1,90 pour B2. J'appuie mon choix sur le gain net par
+main, parce qu'il compte à la fois les victoires et les défaites : une nulle ne coûte rien, ce que le
+taux de victoire seul ne montre pas.
+Modèle retenu : [finale/A2/modele-100000.json](finale/A2/modele-100000.json).
+
+**Limite.** Les écarts sont plus petits que l'incertitude d'une mesure de 500 mains : environ ±4 points
+sur le taux de victoire et ±4 crédits par main sur le gain net (à 95 %). L'avance d'A2 sur B1 à
+100 000 mains tient à 2 victoires. De plus, tous les paliers rejouent les mêmes séances de mesure
+(graines 40 261 116 et suivantes) : qu'A2 soit devant à 39 paliers ne fait pas 39 confirmations
+indépendantes, c'est en grande partie le même tirage de cartes relu. Il n'y a aussi qu'un seul
+entraînement par configuration. Enfin, ce choix vaut pour un entraînement long : avec le budget court du
+protocole v2, c'est B1 qui était devant (B1 − A1 = +0,82 ± 0,66 crédit par main) et A2 n'apportait rien
+(A2 − A1 = −0,45 ± 1,27). Pour confirmer, il faudrait répéter la campagne avec d'autres graines
+d'entraînement et mesurer les modèles finaux sur beaucoup plus de mains.
+
+**Décision.** Retenir A2 après 100 000 mains d'entraînement. Proposée par l'IA à partir des résultats;
+confirmée par moi le 12 décembre 2026 après lecture des graphiques et du tableau.
+
+**Aide de l'IA (Claude).** À ma demande, l'IA a écrit `finale.py`, lancé les quatre campagnes, produit les
+deux graphiques et rédigé cette entrée à partir des fichiers `resume.json`. Vérifications : script
+indépendant de relecture des résumés (comptes, graines, modèle figé), 83 tests réussis, graphiques relus.

@@ -121,7 +121,28 @@ Sans cet environnement, installer d'abord matplotlib (`py -3.13 -m pip install m
 `py -3.13 .\graphique.py --sans-affichage`. Sans `--sans-affichage`, la fenêtre de la figure reste
 ouverte jusqu'à sa fermeture.
 
-## 5. Configuration → code → modèle → résultats
+## 5. Remise finale (cours 15) : A1, A2, B1 et B2 sur 100 000 mains
+
+`finale.py` entraîne chaque configuration à partir d'une table vide sur 100 000 mains réglées et la
+mesure à 0 puis toutes les 2 000 mains (500 mains sur une copie figée, epsilon = 0). Graines : moteur
+`count(30_261_116)` à l'entraînement et `count(40_261_116)` en mesure (recréé à chaque palier);
+politique `count(50_261_116)` et `count(60_261_116)`. Environ 160 s par configuration.
+
+```powershell
+py -3.13 .\finale.py A1 A2 B1 B2
+```
+
+CSV commun et les deux graphiques (demande matplotlib, voir la section 4) :
+
+```powershell
+& "..\Cours 10 - Demonstrations\.venv\Scripts\python.exe" .\finale.py --graphiques
+```
+
+Sorties dans [finale/](finale/) : `<configuration>/modele-100000.json` (modèle sauvegardé),
+`<configuration>/resume.json` (comptes, gains nets et graines de chaque palier), `resultats.csv`,
+`taux-victoire.png` et `gain-net.png`. Une nouvelle exécution remplace les fichiers de la configuration.
+
+## 6. Configuration → code → modèle → résultats
 
 | Configuration | Changement | Fichier | Modèles (protocole) | Résultats |
 |---|---|---|---|---|
